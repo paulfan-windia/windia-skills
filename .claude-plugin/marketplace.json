@@ -157,6 +157,21 @@
         "construction-ai"
       ],
       "source": "./plugins/elevator-tender-boq-lite"
+    },
+    {
+      "name": "landscape-boq-rate-build-up-lite",
+      "description": "Organize landscape BOQs and approved price sources. Flag missing inputs and draft a preliminary outline for rate benchmarking and tender pricing.",
+      "version": "1.0.0",
+      "keywords": [
+        "quantity-surveying",
+        "boq",
+        "landscape",
+        "rate-build-up",
+        "cost-benchmarking",
+        "tender-pricing",
+        "cost-estimating"
+      ],
+      "source": "./plugins/landscape-boq-rate-build-up-lite"
     }
   ]
 }
