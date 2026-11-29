@@ -1,0 +1,24 @@
+{
+  "name": "elevator-tender-boq-lite",
+  "description": "Plan an elevator tender bill of quantities (BOQ), organise civil, finishes and pricing inputs, and create a preliminary schedule outline and clarification checklist. Free Lite edition.",
+  "version": "1.0.0",
+  "keywords": [
+    "elevator-boq",
+    "lift-boq",
+    "tender-boq",
+    "bill-of-quantities",
+    "elevator-procurement",
+    "quantity-surveying",
+    "tender-preparation",
+    "technical-validation",
+    "mep",
+    "construction-ai"
+  ],
+  "author": {
+    "name": "WINDIA",
+    "email": "esofanwentao@gmail.com"
+  },
+  "homepage": "https://github.com/paulfan-windia/windia-skills/blob/main/docs/elevator-tender-boq-lite.md",
+  "repository": "https://github.com/paulfan-windia/windia-skills",
+  "license": "MIT"
+}
