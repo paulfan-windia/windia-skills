@@ -21,7 +21,7 @@ The free edition is for planning the structure and intake of an elevator tender 
 
 For a skills client that uses uploaded archives, import the appropriate download. In Claude Code use the installed skill name `windia-elevator-tender-boq-lite` or describe the pre-tender planning task.
 
-**Agensi submission status:** [Lite](https://agensi.io/skills/windia-qs-ai-tender-boq-skill-lite) and [Full](https://agensi.io/skills/windia-qs-ai-tender-boq-skill-full) are in review as of 2026-11-29.
+**Agensi listing status:** [Lite](https://agensi.io/skills/windia-qs-ai-tender-boq-skill-lite) and [Full](https://agensi.io/skills/windia-qs-ai-tender-boq-skill-full) are live as of 2026-11-29.
 
 ## Use the Lite edition
 
