@@ -1,0 +1,21 @@
+{
+  "name": "landscape-boq-rate-build-up-lite",
+  "description": "Organize landscape BOQs and approved price sources. Flag missing inputs and draft a preliminary outline for rate benchmarking and tender pricing.",
+  "version": "1.0.0",
+  "keywords": [
+    "quantity-surveying",
+    "boq",
+    "landscape",
+    "rate-build-up",
+    "cost-benchmarking",
+    "tender-pricing",
+    "cost-estimating"
+  ],
+  "author": {
+    "name": "WINDIA",
+    "email": "esofanwentao@gmail.com"
+  },
+  "homepage": "https://github.com/paulfan-windia/windia-skills/blob/main/docs/landscape-boq-rate-build-up-lite.md",
+  "repository": "https://github.com/paulfan-windia/windia-skills",
+  "license": "MIT"
+}

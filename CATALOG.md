@@ -22,6 +22,8 @@
 | [WINDIA QS AI Change Order Valuation Tool (Full)](https://agensi.io/skills/windia-qs-ai-change-order-valuation-tool-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-11-27 |
 | [WINDIA QS AI Tender BOQ Skill (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/elevator-tender-boq-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-ai-tender-boq-skill-lite) | 2026-11-29 |
 | [WINDIA QS AI Tender BOQ Skill (Full)](https://agensi.io/skills/windia-qs-ai-tender-boq-skill-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-11-29 |
+| [WINDIA QS AI BOQ Rate Build-Up Skill (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/landscape-boq-rate-build-up-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-ai-boq-rate-build-up-skill-lite) | 2026-11-29 |
+| [WINDIA QS AI BOQ Rate Build-Up Skill (Full)](https://agensi.io/skills/windia-qs-ai-boq-rate-build-up-skill-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-11-29 |
 
 Platform status and prices are recorded from the latest verified listing information. Planned and Pending Review entries are not live offers. Agensi product links are provided when verified; use the search terms below when needed.
 
@@ -45,6 +47,8 @@ Platform status and prices are recorded from the latest verified listing informa
 - **WINDIA QS AI Change Order Valuation Tool (Full)**: `WINDIA QS AI Change Order Valuation Tool (Full)`
 - **WINDIA QS AI Tender BOQ Skill (Lite)**: `WINDIA QS AI Tender BOQ Skill (Lite)`
 - **WINDIA QS AI Tender BOQ Skill (Full)**: `WINDIA QS AI Tender BOQ Skill (Full)`
+- **WINDIA QS AI BOQ Rate Build-Up Skill (Lite)**: `WINDIA QS AI BOQ Rate Build-Up Skill (Lite)`
+- **WINDIA QS AI BOQ Rate Build-Up Skill (Full)**: `WINDIA QS AI BOQ Rate Build-Up Skill (Full)`
 
 ## Planned skills
 
