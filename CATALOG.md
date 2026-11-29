@@ -20,8 +20,8 @@
 | [WINDIA QS Common-Area Takeoff & BOQ Tool (Full)](https://agensi.io/skills/windia-qs-common-area-takeoff-boq-tool-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-11-27 |
 | [WINDIA QS AI Change Order Valuation Tool (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/structural-change-valuation-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-ai-change-order-valuation-tool-lite) | 2026-11-27 |
 | [WINDIA QS AI Change Order Valuation Tool (Full)](https://agensi.io/skills/windia-qs-ai-change-order-valuation-tool-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-11-27 |
-| [WINDIA QS AI Tender BOQ Skill (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/elevator-tender-boq-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Pending Review](https://agensi.io/skills/windia-qs-ai-tender-boq-skill-lite) | 2026-11-29 |
-| [WINDIA QS AI Tender BOQ Skill (Full)](https://agensi.io/skills/windia-qs-ai-tender-boq-skill-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Pending Review | 2026-11-29 |
+| [WINDIA QS AI Tender BOQ Skill (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/elevator-tender-boq-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-ai-tender-boq-skill-lite) | 2026-11-29 |
+| [WINDIA QS AI Tender BOQ Skill (Full)](https://agensi.io/skills/windia-qs-ai-tender-boq-skill-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-11-29 |
 
 Platform status and prices are recorded from the latest verified listing information. Planned and Pending Review entries are not live offers. Agensi product links are provided when verified; use the search terms below when needed.
 
