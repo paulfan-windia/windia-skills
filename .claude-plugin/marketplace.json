@@ -172,6 +172,23 @@
         "cost-estimating"
       ],
       "source": "./plugins/landscape-boq-rate-build-up-lite"
+    },
+    {
+      "name": "windia-precast-slab-takeoff-lite",
+      "description": "Organize precast concrete slab takeoff inputs, identify missing evidence, and draft a BOQ pricing outline. The free edition provides a framework and blank templates for preliminary planning.",
+      "version": "1.0.0",
+      "keywords": [
+        "precast-concrete-quantity-takeoff",
+        "precast-slab-takeoff",
+        "boq-pricing",
+        "ai-quantity-takeoff",
+        "precast-concrete-estimating",
+        "bill-of-quantities",
+        "unit-rate-build-up",
+        "quantity-surveying",
+        "precast-concrete-composite-slabs"
+      ],
+      "source": "./plugins/windia-precast-slab-takeoff-lite"
     }
   ]
 }
