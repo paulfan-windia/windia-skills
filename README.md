@@ -32,6 +32,8 @@ Practical AI skills for quantity surveyors, engineering consultants and business
 | [WINDIA QS AI Tender BOQ Skill (Full)](https://agensi.io/skills/windia-qs-ai-tender-boq-skill-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-11-29 |
 | [WINDIA QS AI BOQ Pricing Skill (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/landscape-boq-rate-build-up-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-ai-boq-pricing-skill-lite) | 2026-11-30 |
 | [WINDIA QS AI BOQ Pricing Skill (Full)](https://agensi.io/skills/windia-qs-ai-boq-pricing-skill-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-11-30 |
+| [WINDIA QS AI Quantity Takeoff & BOQ Pricing Skill (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/precast-slab-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-ai-quantity-takeoff-boq-pricing-skill-lite) | 2026-11-30 |
+| [WINDIA QS AI Quantity Takeoff & BOQ Pricing Skill (Full)](https://agensi.io/skills/windia-qs-ai-quantity-takeoff-boq-pricing-skill-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-11-30 |
 
 <!-- WINDIA-CATALOG:END -->
 
@@ -41,6 +43,17 @@ Prices and platform statuses reflect the verification dates shown. See the [full
 
 
 
+
+## Install Precast Slab Takeoff & BOQ Pricing Lite
+
+**WINDIA QS AI Quantity Takeoff & BOQ Pricing Skill (Lite)** organizes precast concrete slab takeoff inputs and creates an unpriced BOQ outline.
+
+This is the free Lite edition. For the complete rules, working papers, detailed review logic and formal deliverables, search for WINDIA QS on Agensi.io. Contact: esofanwentao@gmail.com.
+
+    /plugin marketplace add paulfan-windia/windia-skills
+    /plugin install windia-precast-slab-takeoff-lite@windia-skills
+
+[Installation guide](docs/precast-slab-takeoff-lite.md) · [ZIP](downloads/windia-precast-slab-takeoff-lite-v1.0.0.zip) · [.skill](downloads/windia-precast-slab-takeoff-lite-v1.0.0.skill) · [Agensi Lite](https://agensi.io/skills/windia-qs-ai-quantity-takeoff-boq-pricing-skill-lite) · [Agensi Full](https://agensi.io/skills/windia-qs-ai-quantity-takeoff-boq-pricing-skill-full)
 
 ## Install Landscape BOQ Pricing Lite
 
