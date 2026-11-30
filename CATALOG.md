@@ -24,6 +24,8 @@
 | [WINDIA QS AI Tender BOQ Skill (Full)](https://agensi.io/skills/windia-qs-ai-tender-boq-skill-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-11-29 |
 | [WINDIA QS AI BOQ Pricing Skill (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/landscape-boq-rate-build-up-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-ai-boq-pricing-skill-lite) | 2026-11-30 |
 | [WINDIA QS AI BOQ Pricing Skill (Full)](https://agensi.io/skills/windia-qs-ai-boq-pricing-skill-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-11-30 |
+| [WINDIA QS AI Quantity Takeoff & BOQ Pricing Skill (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/precast-slab-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-ai-quantity-takeoff-boq-pricing-skill-lite) | 2026-11-30 |
+| [WINDIA QS AI Quantity Takeoff & BOQ Pricing Skill (Full)](https://agensi.io/skills/windia-qs-ai-quantity-takeoff-boq-pricing-skill-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-11-30 |
 
 Platform status and prices are recorded from the latest verified listing information. Planned and Pending Review entries are not live offers. Agensi product links are provided when verified; use the search terms below when needed.
 
@@ -49,6 +51,8 @@ Platform status and prices are recorded from the latest verified listing informa
 - **WINDIA QS AI Tender BOQ Skill (Full)**: `WINDIA QS AI Tender BOQ Skill (Full)`
 - **WINDIA QS AI BOQ Pricing Skill (Lite)**: `WINDIA QS AI BOQ Pricing Skill (Lite)`
 - **WINDIA QS AI BOQ Pricing Skill (Full)**: `WINDIA QS AI BOQ Pricing Skill (Full)`
+- **WINDIA QS AI Quantity Takeoff & BOQ Pricing Skill (Lite)**: `WINDIA QS AI Quantity Takeoff & BOQ Pricing Skill (Lite)`
+- **WINDIA QS AI Quantity Takeoff & BOQ Pricing Skill (Full)**: `WINDIA QS AI Quantity Takeoff & BOQ Pricing Skill (Full)`
 
 ## Planned skills
 
