@@ -1,12 +1,14 @@
 This is the free Lite edition. For the complete rules, working papers, detailed review logic and formal deliverables, search for WINDIA QS on Agensi.io. Contact: esofanwentao@gmail.com.
 
-# WINDIA QS AI BOQ Rate Build-Up Skill (Lite)
+# WINDIA QS AI BOQ Pricing Skill (Lite)
+
+**WINDIA QS Landscape BOQ Benchmarking and Tender Price Ceiling Preparation**
 
 **Intelligently match historical landscape BOQs and pricing, automatically benchmark and apply rates, trace price sources, and efficiently deliver auditable tender control price outputs.**
 
 Benchmark landscape BOQs and build traceable rates for a pre-tender estimate or a client-set tender control price.
 
-[WINDIA Skill catalogue](https://github.com/paulfan-windia/windia-skills/blob/main/CATALOG.md) · [Agensi Lite](https://agensi.io/skills/windia-qs-ai-boq-rate-build-up-skill-lite) · [Agensi Full](https://agensi.io/skills/windia-qs-ai-boq-rate-build-up-skill-full)
+[WINDIA Skill catalogue](https://github.com/paulfan-windia/windia-skills/blob/main/CATALOG.md) · [Agensi Lite](https://agensi.io/skills/windia-qs-ai-boq-pricing-skill-lite) · [Agensi Full](https://agensi.io/skills/windia-qs-ai-boq-pricing-skill-full)
 
 | Free Lite on GitHub | Full on Agensi.io |
 | --- | --- |
@@ -25,11 +27,11 @@ In ChatGPT workspaces with Skills enabled, import the ZIP in Skills and invoke t
 
 ## Try Lite
 
-> Use WINDIA QS AI BOQ Rate Build-Up Skill Lite. List the inputs needed for a landscape pre-tender estimate and draft a blank BOQ benchmarking outline. Flag missing documents.
+> Use WINDIA QS AI BOQ Pricing Skill Lite. List the inputs needed for a landscape pre-tender estimate and draft a blank BOQ benchmarking outline. Flag missing documents.
 
 A QS is preparing a landscape tender for a fictional residential courtyard. Lite drafts a source checklist, flags an unclear supply boundary and creates a blank pricing outline for hardscape, softscape and irrigation.
 
-Read the [Full listing](https://agensi.io/skills/windia-qs-ai-boq-rate-build-up-skill-full) for rate build-up, executable pricing and an editable Excel deliverable.
+Read the [Full listing](https://agensi.io/skills/windia-qs-ai-boq-pricing-skill-full) for rate build-up, executable pricing and an editable Excel deliverable.
 
 ## About WINDIA
 
