@@ -2,7 +2,7 @@
   "brand": "WINDIA",
   "contact_email": "esofanwentao@gmail.com",
   "repository": "https://github.com/paulfan-windia/windia-skills",
-  "last_verified": "2026-11-29",
+  "last_verified": "2026-11-30",
   "products": [
     {
       "id": "corporate-vi-lite",
@@ -438,15 +438,15 @@
     },
     {
       "id": "landscape-boq-rate-build-up-lite",
-      "name": "WINDIA QS AI BOQ Rate Build-Up Skill (Lite)",
+      "name": "WINDIA QS AI BOQ Pricing Skill (Lite)",
       "edition": "Lite",
       "version": "1.0.0",
       "price_usd": 0,
       "platform": "GitHub / Agensi.io",
       "status": "Available",
       "url": "https://github.com/paulfan-windia/windia-skills/blob/main/docs/landscape-boq-rate-build-up-lite.md",
-      "search_term": "WINDIA QS AI BOQ Rate Build-Up Skill (Lite)",
-      "verified_on": "2026-11-29",
+      "search_term": "WINDIA QS AI BOQ Pricing Skill (Lite)",
+      "verified_on": "2026-11-30",
       "product_line": "Rate Build-Up & Tender Control Pricing",
       "keywords": [
         "WINDIA QS",
@@ -472,21 +472,22 @@
         "Construction AI"
       ],
       "github_url": "https://github.com/paulfan-windia/windia-skills/blob/main/docs/landscape-boq-rate-build-up-lite.md",
-      "agensi_url": "https://agensi.io/skills/windia-qs-ai-boq-rate-build-up-skill-lite",
+      "agensi_url": "https://agensi.io/skills/windia-qs-ai-boq-pricing-skill-lite",
       "agensi_status": "Live",
-      "license": "MIT"
+      "license": "MIT",
+      "subtitle": "WINDIA QS Landscape BOQ Benchmarking and Tender Price Ceiling Preparation"
     },
     {
       "id": "landscape-boq-rate-build-up-full",
-      "name": "WINDIA QS AI BOQ Rate Build-Up Skill (Full)",
+      "name": "WINDIA QS AI BOQ Pricing Skill (Full)",
       "edition": "Full",
       "version": "1.0.0",
       "price_usd": 9.99,
       "platform": "Agensi.io",
       "status": "Live",
-      "url": "https://agensi.io/skills/windia-qs-ai-boq-rate-build-up-skill-full",
-      "search_term": "WINDIA QS AI BOQ Rate Build-Up Skill (Full)",
-      "verified_on": "2026-11-29",
+      "url": "https://agensi.io/skills/windia-qs-ai-boq-pricing-skill-full",
+      "search_term": "WINDIA QS AI BOQ Pricing Skill (Full)",
+      "verified_on": "2026-11-30",
       "product_line": "Rate Build-Up & Tender Control Pricing",
       "keywords": [
         "WINDIA QS",
@@ -511,7 +512,8 @@
         "FIDIC",
         "Construction AI"
       ],
-      "pricing_model": "one_time"
+      "pricing_model": "one_time",
+      "subtitle": "WINDIA QS Landscape BOQ Benchmarking and Tender Price Ceiling Preparation"
     }
   ],
   "roadmap": [

@@ -30,8 +30,8 @@ Practical AI skills for quantity surveyors, engineering consultants and business
 | [WINDIA QS AI Change Order Valuation Tool (Full)](https://agensi.io/skills/windia-qs-ai-change-order-valuation-tool-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-11-27 |
 | [WINDIA QS AI Tender BOQ Skill (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/elevator-tender-boq-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-ai-tender-boq-skill-lite) | 2026-11-29 |
 | [WINDIA QS AI Tender BOQ Skill (Full)](https://agensi.io/skills/windia-qs-ai-tender-boq-skill-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-11-29 |
-| [WINDIA QS AI BOQ Rate Build-Up Skill (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/landscape-boq-rate-build-up-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-ai-boq-rate-build-up-skill-lite) | 2026-11-29 |
-| [WINDIA QS AI BOQ Rate Build-Up Skill (Full)](https://agensi.io/skills/windia-qs-ai-boq-rate-build-up-skill-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-11-29 |
+| [WINDIA QS AI BOQ Pricing Skill (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/landscape-boq-rate-build-up-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-ai-boq-pricing-skill-lite) | 2026-11-30 |
+| [WINDIA QS AI BOQ Pricing Skill (Full)](https://agensi.io/skills/windia-qs-ai-boq-pricing-skill-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-11-30 |
 
 <!-- WINDIA-CATALOG:END -->
 
@@ -42,14 +42,16 @@ Prices and platform statuses reflect the verification dates shown. See the [full
 
 
 
-## Install Landscape BOQ Rate Build-Up Lite
+## Install Landscape BOQ Pricing Lite
 
-**WINDIA QS AI BOQ Rate Build-Up Skill (Lite)** organises the inputs for a landscape BOQ comparison and pre-tender estimate. The Lite edition is released under the MIT License. The commercial Full edition is available separately on Agensi.io under its applicable purchase terms.
+**WINDIA QS Landscape BOQ Benchmarking and Tender Price Ceiling Preparation**
+
+**WINDIA QS AI BOQ Pricing Skill (Lite)** organises the inputs for a landscape BOQ comparison and pre-tender estimate. The Lite edition is released under the MIT License. The commercial Full edition is available separately on Agensi.io under its applicable purchase terms.
 
     /plugin marketplace add paulfan-windia/windia-skills
     /plugin install landscape-boq-rate-build-up-lite@windia-skills
 
-[Installation guide](docs/landscape-boq-rate-build-up-lite.md) · [ZIP](downloads/windia-landscape-boq-rate-build-up-lite-v1.0.0.zip) · [.skill](downloads/windia-landscape-boq-rate-build-up-lite-v1.0.0.skill) · [Agensi Lite](https://agensi.io/skills/windia-qs-ai-boq-rate-build-up-skill-lite) · [Agensi Full](https://agensi.io/skills/windia-qs-ai-boq-rate-build-up-skill-full)
+[Installation guide](docs/landscape-boq-rate-build-up-lite.md) · [ZIP](downloads/windia-landscape-boq-rate-build-up-lite-v1.0.0.zip) · [.skill](downloads/windia-landscape-boq-rate-build-up-lite-v1.0.0.skill) · [Agensi Lite](https://agensi.io/skills/windia-qs-ai-boq-pricing-skill-lite) · [Agensi Full](https://agensi.io/skills/windia-qs-ai-boq-pricing-skill-full)
 
 ## Install Elevator Tender BOQ Lite
 
