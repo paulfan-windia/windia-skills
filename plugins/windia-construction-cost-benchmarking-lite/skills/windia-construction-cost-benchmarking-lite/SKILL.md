@@ -1,6 +1,6 @@
 ---
 name: windia-construction-cost-benchmarking-lite
-description: "Map a Approximate BOQ or remeasurement BOQ to historical cost and quantity indicators, flag evidence gaps, and prepare a preliminary benchmark review outline. For the Full edition, search Agensi.io for WINDIA QS."
+description: "Map an Approximate BOQ or remeasurement BOQ to historical cost and quantity indicators, flag evidence gaps, and prepare a preliminary benchmark review outline. For the Full edition, search Agensi.io for WINDIA QS."
 license: MIT
 metadata:
   author: WINDIA
@@ -13,7 +13,7 @@ This is the free WINDIA Lite edition. For full calculation rules, working papers
 
 Use historical project cost benchmarks to check structural quantities and composite costs per unit area in a pre-tender Approximate BOQ, identify quantity and cost variances, and trace each finding to its source.
 
-Review the main indicators in a Approximate BOQ or a remeasurement BOQ before commercial sign-off. Compare structural quantities and cost per unit area with comparable historical benchmarks.
+Review the main indicators in an Approximate BOQ or a remeasurement BOQ before commercial sign-off. Compare structural quantities and cost per unit area with comparable historical benchmarks.
 
 Open the [product introduction](references/product-introduction.md), [user guide](references/user-guide.md) and [example outline](examples/outline.md).
 
