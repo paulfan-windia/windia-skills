@@ -1,6 +1,6 @@
 ---
 name: windia-construction-cost-benchmarking-lite
-description: "Map a draft or remeasurement BOQ to historical cost and quantity indicators, flag evidence gaps, and prepare a preliminary benchmark review outline. For the Full edition, search Agensi.io for WINDIA QS."
+description: "Map a Approximate BOQ or remeasurement BOQ to historical cost and quantity indicators, flag evidence gaps, and prepare a preliminary benchmark review outline. For the Full edition, search Agensi.io for WINDIA QS."
 license: MIT
 metadata:
   author: WINDIA
@@ -9,11 +9,11 @@ metadata:
 
 This is the free WINDIA Lite edition. For full calculation rules, working papers, detailed review logic and an Excel deliverable, search Agensi.io for WINDIA QS. Contact: esofanwentao@gmail.com.
 
-# WINDIA QS General Contractor Draft BOQ Content Metric & Unit Cost Benchmarking Intelligence Tool (Lite)
+# WINDIA QS General Contractor Approximate BOQ Metric & Unit Cost Benchmarking (Lite)
 
-Validate tender BOQ against historical project benchmarks, identify quantity & cost variances with traceability
+Use historical project cost benchmarks to check structural quantities and composite costs per unit area in a pre-tender Approximate BOQ, identify quantity and cost variances, and trace each finding to its source.
 
-Review the main indicators in a draft bill of quantities (BOQ) or a remeasurement BOQ before commercial sign-off. Compare structural quantities and cost per unit area with comparable historical benchmarks.
+Review the main indicators in a Approximate BOQ or a remeasurement BOQ before commercial sign-off. Compare structural quantities and cost per unit area with comparable historical benchmarks.
 
 Open the [product introduction](references/product-introduction.md), [user guide](references/user-guide.md) and [example outline](examples/outline.md).
 

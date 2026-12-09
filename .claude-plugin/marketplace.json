@@ -193,12 +193,13 @@
     {
       "name": "windia-construction-cost-benchmarking-lite",
       "source": "./plugins/windia-construction-cost-benchmarking-lite",
-      "description": "Validate tender BOQ against historical project benchmarks, identify quantity & cost variances with traceability",
+      "description": "Use historical project cost benchmarks to check structural quantities and composite costs per unit area in a pre-tender Approximate BOQ, identify quantity and cost variances, and trace each finding to its source.",
       "version": "1.0.0",
       "keywords": [
         "construction-cost-benchmarking",
         "pre-tender-cost-benchmarking",
-        "draft-boq-review",
+        "approximate-boq-review",
+        "notional-boq-review",
         "remeasurement-boq-review",
         "construction-cost-per-square-foot",
         "construction-cost-per-square-metre",
