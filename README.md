@@ -34,8 +34,8 @@ WINDIA's official skill and product hub. Public Lite skills are released under t
 | [WINDIA QS AI BOQ Pricing Skill (Full)](https://agensi.io/skills/windia-qs-ai-boq-pricing-skill-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-11-30 |
 | [WINDIA QS AI Quantity Takeoff & BOQ Pricing Skill (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/precast-slab-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-ai-quantity-takeoff-boq-pricing-skill-lite) | 2026-11-30 |
 | [WINDIA QS AI Quantity Takeoff & BOQ Pricing Skill (Full)](https://agensi.io/skills/windia-qs-ai-quantity-takeoff-boq-pricing-skill-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-11-30 |
-| [WINDIA QS General Contractor Draft BOQ Content Metric & Unit Cost Benchmarking Intelligence Tool (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/construction-cost-benchmarking-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-draft-boq-unit-cost-benchmarking-tool-lite) | 2026-12-09 |
-| [WINDIA QS General Contractor Draft BOQ Content Metric & Unit Cost Benchmarking Intelligence Tool (Full)](https://agensi.io/skills/windia-qs-draft-boq-unit-cost-benchmarking-tool-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-09 |
+| [WINDIA QS General Contractor Approximate BOQ Metric & Unit Cost Benchmarking (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/construction-cost-benchmarking-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-approximate-boq-unit-cost-benchmarking-lite) | 2026-12-09 |
+| [WINDIA QS General Contractor Approximate BOQ Metric & Unit Cost Benchmarking (Full)](https://agensi.io/skills/windia-qs-approximate-boq-unit-cost-benchmarking-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-09 |
 
 <!-- WINDIA-CATALOG:END -->
 
@@ -46,18 +46,18 @@ Prices and platform statuses reflect the verification dates shown. See the [full
 
 
 
-## Install Draft BOQ & Unit Cost Benchmarking Lite
+## Install Approximate BOQ & Unit Cost Benchmarking Lite
 
-**WINDIA QS General Contractor Draft BOQ Content Metric & Unit Cost Benchmarking Intelligence Tool (Lite)**
+**WINDIA QS General Contractor Approximate BOQ Metric & Unit Cost Benchmarking (Lite)**
 
-Validate tender BOQ against historical project benchmarks, identify quantity & cost variances with traceability
+Use historical project cost benchmarks to check structural quantities and composite costs per unit area in a pre-tender Approximate BOQ, identify quantity and cost variances, and trace each finding to its source.
 
 The Lite edition is released under the MIT License. The commercial Full edition is available separately on Agensi.io under its applicable purchase terms.
 
     /plugin marketplace add paulfan-windia/windia-skills
     /plugin install windia-construction-cost-benchmarking-lite@windia-skills
 
-[Installation guide](docs/construction-cost-benchmarking-lite.md) · [ZIP](downloads/windia-construction-cost-benchmarking-lite-v1.0.0.zip) · [.skill](downloads/windia-construction-cost-benchmarking-lite-v1.0.0.skill) · [Agensi Lite](https://agensi.io/skills/windia-qs-draft-boq-unit-cost-benchmarking-tool-lite) · [Agensi Full](https://agensi.io/skills/windia-qs-draft-boq-unit-cost-benchmarking-tool-full)
+[About this skill](docs/construction-cost-benchmarking-lite.md#about-this-skill) · [Installation guide](docs/construction-cost-benchmarking-lite.md#install-lite) · [ZIP](downloads/windia-construction-cost-benchmarking-lite-v1.0.0.zip) · [.skill](downloads/windia-construction-cost-benchmarking-lite-v1.0.0.skill) · [Agensi Lite](https://agensi.io/skills/windia-qs-approximate-boq-unit-cost-benchmarking-lite) · [Agensi Full](https://agensi.io/skills/windia-qs-approximate-boq-unit-cost-benchmarking-full)
 
 ## Install Precast Slab Takeoff & BOQ Pricing Lite
 

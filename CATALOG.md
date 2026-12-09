@@ -26,8 +26,8 @@
 | [WINDIA QS AI BOQ Pricing Skill (Full)](https://agensi.io/skills/windia-qs-ai-boq-pricing-skill-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-11-30 |
 | [WINDIA QS AI Quantity Takeoff & BOQ Pricing Skill (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/precast-slab-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-ai-quantity-takeoff-boq-pricing-skill-lite) | 2026-11-30 |
 | [WINDIA QS AI Quantity Takeoff & BOQ Pricing Skill (Full)](https://agensi.io/skills/windia-qs-ai-quantity-takeoff-boq-pricing-skill-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-11-30 |
-| [WINDIA QS General Contractor Draft BOQ Content Metric & Unit Cost Benchmarking Intelligence Tool (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/construction-cost-benchmarking-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-draft-boq-unit-cost-benchmarking-tool-lite) | 2026-12-09 |
-| [WINDIA QS General Contractor Draft BOQ Content Metric & Unit Cost Benchmarking Intelligence Tool (Full)](https://agensi.io/skills/windia-qs-draft-boq-unit-cost-benchmarking-tool-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-09 |
+| [WINDIA QS General Contractor Approximate BOQ Metric & Unit Cost Benchmarking (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/construction-cost-benchmarking-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-approximate-boq-unit-cost-benchmarking-lite) | 2026-12-09 |
+| [WINDIA QS General Contractor Approximate BOQ Metric & Unit Cost Benchmarking (Full)](https://agensi.io/skills/windia-qs-approximate-boq-unit-cost-benchmarking-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-09 |
 
 Platform status and prices are recorded from the latest verified listing information. Planned and Pending Review entries are not live offers. Agensi product links are provided when verified; use the search terms below when needed.
 
@@ -55,8 +55,8 @@ Platform status and prices are recorded from the latest verified listing informa
 - **WINDIA QS AI BOQ Pricing Skill (Full)**: `WINDIA QS AI BOQ Pricing Skill (Full)`
 - **WINDIA QS AI Quantity Takeoff & BOQ Pricing Skill (Lite)**: `WINDIA QS AI Quantity Takeoff & BOQ Pricing Skill (Lite)`
 - **WINDIA QS AI Quantity Takeoff & BOQ Pricing Skill (Full)**: `WINDIA QS AI Quantity Takeoff & BOQ Pricing Skill (Full)`
-- **WINDIA QS General Contractor Draft BOQ Content Metric & Unit Cost Benchmarking Intelligence Tool (Lite)**: `WINDIA QS Draft BOQ & Unit Cost Benchmarking Tool (Lite)`
-- **WINDIA QS General Contractor Draft BOQ Content Metric & Unit Cost Benchmarking Intelligence Tool (Full)**: `WINDIA QS Draft BOQ & Unit Cost Benchmarking Tool (Full)`
+- **WINDIA QS General Contractor Approximate BOQ Metric & Unit Cost Benchmarking (Lite)**: `WINDIA QS Approximate BOQ & Unit Cost Benchmarking (Lite)`
+- **WINDIA QS General Contractor Approximate BOQ Metric & Unit Cost Benchmarking (Full)**: `WINDIA QS Approximate BOQ & Unit Cost Benchmarking (Full)`
 
 ## Planned skills
 
