@@ -1,0 +1,35 @@
+{
+  "name": "windia-construction-cost-benchmarking-lite",
+  "description": "Validate tender BOQ against historical project benchmarks, identify quantity & cost variances with traceability",
+  "version": "1.0.0",
+  "author": {
+    "name": "WINDIA",
+    "email": "esofanwentao@gmail.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "construction-cost-benchmarking",
+    "pre-tender-cost-benchmarking",
+    "draft-boq-review",
+    "remeasurement-boq-review",
+    "construction-cost-per-square-foot",
+    "construction-cost-per-square-metre",
+    "structural-quantity-benchmarking",
+    "construction-cost-variance-analysis",
+    "general-contractor-cost-benchmarking",
+    "historical-construction-cost-benchmarks",
+    "quantity-surveying",
+    "bill-of-quantities",
+    "tender-estimate-review",
+    "rics-nrm-2",
+    "fidic",
+    "tender-boq-benchmarking",
+    "general-contract-boq-analysis",
+    "cost-metric-validation",
+    "reinforcement-concrete-content",
+    "traceable-cost-variance",
+    "composite-unit-cost-benchmarking",
+    "element-content-analysis"
+  ],
+  "homepage": "https://github.com/paulfan-windia/windia-skills/blob/main/docs/construction-cost-benchmarking-lite.md"
+}
