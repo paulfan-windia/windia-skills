@@ -220,6 +220,24 @@
         "composite-unit-cost-benchmarking",
         "element-content-analysis"
       ]
+    },
+    {
+      "name": "windia-floodlighting-boq-lite",
+      "source": "./plugins/windia-floodlighting-boq-lite",
+      "description": "Plan a floodlighting takeoff from DXF for façade and landscape lighting, with a drawing checklist and tender BOQ outline.",
+      "version": "1.0.0",
+      "keywords": [
+        "floodlighting-quantity-takeoff",
+        "lighting-takeoff",
+        "lighting-tender-boq",
+        "facade-lighting-takeoff",
+        "dxf-quantity-takeoff",
+        "electrical-quantity-takeoff",
+        "landscape-lighting-takeoff",
+        "exterior-lighting-boq",
+        "lighting-bill-of-quantities",
+        "cad-quantity-takeoff"
+      ]
     }
   ]
 }

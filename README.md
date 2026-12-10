@@ -36,6 +36,8 @@ WINDIA's official skill and product hub. Public Lite skills are released under t
 | [WINDIA QS AI Quantity Takeoff & BOQ Pricing Skill (Full)](https://agensi.io/skills/windia-qs-ai-quantity-takeoff-boq-pricing-skill-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-11-30 |
 | [WINDIA QS General Contractor Approximate BOQ Metric & Unit Cost Benchmarking (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/construction-cost-benchmarking-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-approximate-boq-unit-cost-benchmarking-lite) | 2026-12-09 |
 | [WINDIA QS General Contractor Approximate BOQ Metric & Unit Cost Benchmarking (Full)](https://agensi.io/skills/windia-qs-approximate-boq-unit-cost-benchmarking-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-09 |
+| [WINDIA QS AI Floodlighting Takeoff & Tender BOQ Tool (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/floodlighting-boq-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-ai-floodlighting-takeoff-tender-boq-tool-lite) | 2026-12-10 |
+| [WINDIA QS AI Floodlighting Takeoff & Tender BOQ Tool (Full)](https://agensi.io/skills/windia-qs-ai-floodlighting-takeoff-tender-boq-tool-full) | 1.0.0 | USD 19.99 one-time | Agensi.io | Live | 2026-12-10 |
 
 <!-- WINDIA-CATALOG:END -->
 
@@ -45,6 +47,40 @@ Prices and platform statuses reflect the verification dates shown. See the [full
 
 
 
+
+## Install Floodlighting Takeoff & Tender BOQ Lite
+
+```text
+/plugin marketplace add paulfan-windia/windia-skills
+/plugin install windia-floodlighting-boq-lite@windia-skills
+/windia-floodlighting-boq-lite:windia-floodlighting-boq-lite
+```
+
+[Lite details](docs/floodlighting-boq-lite.md) · [ZIP](downloads/windia-floodlighting-boq-lite-v1.0.0.zip) · [.skill](downloads/windia-floodlighting-boq-lite-v1.0.0.skill) · [Agensi Lite](https://agensi.io/skills/windia-qs-ai-floodlighting-takeoff-tender-boq-tool-lite) · [Agensi Full](https://agensi.io/skills/windia-qs-ai-floodlighting-takeoff-tender-boq-tool-full)
+
+### About this skill
+
+**Turn façade and landscape lighting DXF construction drawings into a tender bill of quantities with circuit-level takeoff.**
+
+**From floodlighting and nightscape DXF drawings to a traceable tender bill of quantities.**
+
+Prepare a floodlighting tender BOQ after locking the drawings and measurement basis. Check quantities and circuit allocation against valid drawings, single-line diagrams, legends and luminaire schedules. Use common source records for BOQ compilation, internal review and confirmed revisions.
+
+- **Product line**  Tender Procurement and BOQ Preparation.
+- **Project stage**  Pre-tender procurement, after drawing and measurement-basis approval and before the tender package is issued.
+- **Required inputs**  Use revision-controlled ASCII DXF drawings exported from AutoCAD 2004 or later, drawings and system diagrams that match the tender issue, legends, luminaire schedules, and the agreed measurement and scope basis. For revisions, supply the confirmed baseline BOQ and authorised changes.
+- **Edition deliverables**  Lite provides an intake checklist and a BOQ outline. Full provides editable Excel tender BOQ, calculation and circuit schedules, evidence index, open-items register, annotated CAD DXF, offline 3D HTML viewer and 3D DXF. PDF previews are optional where the rendering dependencies are available.
+- **Comparison objects**  Compare the approved ASCII DXF plans and elevations, system diagrams, legend and luminaire schedule with the draft BOQ or agreed revision baseline. A reference BOQ supplies item structure and formatting only.
+- **Review decisions**  Check fixture types, ratings, counts, route lengths, conduit, equipment and circuits. Flag duplicate plan/elevation geometry, omissions, owner-supplied scope, shared routes, vertical estimates and schedule conflicts.
+- **Deliverable use**  Pre-tender BOQ preparation, internal quantity review and controlled revisions. Route design selection, bid levelling, rate build-ups and final-account certification through the project’s corresponding processes.
+- **Scope**  Façade, landscape and nightscape lighting for development show areas, residential lobbies, entrance canopies, commercial areas, sunken courtyards and pergolas. Covers luminaires, LED strips, cables, conduit, power supplies and distribution equipment. Record undocumented control systems as open items or separately approved provisional items.
+- **Traceability**  Lite records drawing references in a blank review outline. Full traces every quantity to its drawing revision, CAD handle, component ID, circuit, measurement rule and recorded approval.
+
+Use the adopted measurement rules and tender requirements, including RICS NRM 2 where specified. Check the applicable FIDIC contract conditions when relevant to scope allocation, BOQ status or downstream variation and payment procedures. The project’s actual documents govern.
+
+WINDIA skills are developed by a team led by an MRICS member and backed by an engineering consultancy group with more than 20 years of experience. The group operates in mainland China through Wanzhonglong, with its overseas headquarters in Hong Kong and Southeast Asian operations centre in Thailand. It has provided engineering consultancy and project management services on more than 6,000 projects for clients including leading developers and manufacturers.
+
+The Lite edition is released under the MIT License. The commercial Full edition is available separately on Agensi.io under its applicable purchase terms.
 
 ## Install Approximate BOQ & Unit Cost Benchmarking Lite
 
