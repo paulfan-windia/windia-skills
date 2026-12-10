@@ -1,0 +1,10 @@
+{
+  "name": "windia-floodlighting-boq-lite",
+  "description": "Plan a floodlighting takeoff from DXF for fa\u00e7ade and landscape lighting, with a drawing checklist and tender BOQ outline.",
+  "version": "1.0.0",
+  "author": {
+    "name": "WINDIA",
+    "email": "esofanwentao@gmail.com"
+  },
+  "license": "MIT"
+}
