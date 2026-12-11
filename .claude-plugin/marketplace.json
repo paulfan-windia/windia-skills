@@ -238,6 +238,24 @@
         "lighting-bill-of-quantities",
         "cad-quantity-takeoff"
       ]
+    },
+    {
+      "name": "windia-panelboard-pricing-lite",
+      "source": "./plugins/windia-panelboard-pricing-lite",
+      "description": "Plan an electrical panelboard tender estimate with a source checklist and a blank review outline.",
+      "version": "1.0.0",
+      "keywords": [
+        "electrical-panelboard-pricing",
+        "panelboard-cost-estimating",
+        "electrical-tender-estimate",
+        "electrical-panel-cost-breakdown",
+        "low-voltage-switchboard-pricing",
+        "distribution-board-pricing",
+        "control-panel-cost-estimating",
+        "electrical-boq-pricing",
+        "single-line-diagram-review",
+        "supplier-quote-review"
+      ]
     }
   ]
 }
