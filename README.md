@@ -74,8 +74,8 @@ This is the free Lite edition. For the full rules, working papers, detailed chec
 | [WINDIA QS Electrical Panelboard Pricing Tool (Full)](https://agensi.io/skills/windia-qs-electrical-panelboard-pricing-tool-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-11 |
 | [WINDIA QS Lighting Supply Final Account Review (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/lighting-supply-final-account-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-lighting-supply-final-account-review-lite) | 2026-12-11 |
 | [WINDIA QS Lighting Supply Final Account Review (Full)](https://agensi.io/skills/windia-qs-lighting-supply-final-account-review-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-11 |
-| [WINDIA QS Vietnam Electrical Takeoff & Review (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/vietnam-electrical-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Pending Review](https://agensi.io/skills/windia-qs-vietnam-electrical-takeoff-review-lite) | 2026-12-12 |
-| [WINDIA QS Vietnam Electrical Takeoff & Review (Full)](https://agensi.io/skills/windia-qs-vietnam-electrical-takeoff-review-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Pending Review | 2026-12-12 |
+| [WINDIA QS Vietnam Electrical Takeoff & Review (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/vietnam-electrical-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-vietnam-electrical-takeoff-review-lite) | 2026-12-12 |
+| [WINDIA QS Vietnam Electrical Takeoff & Review (Full)](https://agensi.io/skills/windia-qs-vietnam-electrical-takeoff-review-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-12 |
 
 <!-- WINDIA-CATALOG:END -->
 
