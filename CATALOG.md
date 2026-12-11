@@ -30,6 +30,8 @@
 | [WINDIA QS General Contractor Approximate BOQ Metric & Unit Cost Benchmarking (Full)](https://agensi.io/skills/windia-qs-approximate-boq-unit-cost-benchmarking-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-09 |
 | [WINDIA QS AI Floodlighting Takeoff & Tender BOQ Tool (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/floodlighting-boq-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-ai-floodlighting-takeoff-tender-boq-tool-lite) | 2026-12-10 |
 | [WINDIA QS AI Floodlighting Takeoff & Tender BOQ Tool (Full)](https://agensi.io/skills/windia-qs-ai-floodlighting-takeoff-tender-boq-tool-full) | 1.0.0 | USD 19.99 one-time | Agensi.io | Live | 2026-12-10 |
+| [WINDIA QS Electrical Panelboard Pricing Tool (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/electrical-panelboard-pricing-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-electrical-panelboard-pricing-tool-lite) | 2026-12-11 |
+| [WINDIA QS Electrical Panelboard Pricing Tool (Full)](https://agensi.io/skills/windia-qs-electrical-panelboard-pricing-tool-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-11 |
 
 Platform status and prices are recorded from the latest verified listing information. Planned and Pending Review entries are not live offers. Agensi product links are provided when verified; use the search terms below when needed.
 
@@ -61,6 +63,8 @@ Platform status and prices are recorded from the latest verified listing informa
 - **WINDIA QS General Contractor Approximate BOQ Metric & Unit Cost Benchmarking (Full)**: `WINDIA QS Approximate BOQ & Unit Cost Benchmarking (Full)`
 - **WINDIA QS AI Floodlighting Takeoff & Tender BOQ Tool (Lite)**: `WINDIA QS AI Floodlighting Takeoff & Tender BOQ Tool (Lite)`
 - **WINDIA QS AI Floodlighting Takeoff & Tender BOQ Tool (Full)**: `WINDIA QS AI Floodlighting Takeoff & Tender BOQ Tool (Full)`
+- **WINDIA QS Electrical Panelboard Pricing Tool (Lite)**: `WINDIA QS Electrical Panelboard Pricing Tool (Lite)`
+- **WINDIA QS Electrical Panelboard Pricing Tool (Full)**: `WINDIA QS Electrical Panelboard Pricing Tool (Full)`
 
 ## Planned skills
 
@@ -95,6 +99,52 @@ Use the adopted measurement rules and tender requirements, including RICS NRM 2 
 WINDIA skills are developed by a team led by an MRICS member and backed by an engineering consultancy group with more than 20 years of experience. The group operates in mainland China through Wanzhonglong, with its overseas headquarters in Hong Kong and Southeast Asian operations centre in Thailand. It has provided engineering consultancy and project management services on more than 6,000 projects for clients including leading developers and manufacturers.
 
 The Lite edition is released under the MIT License. The commercial Full edition is available separately on Agensi.io under its applicable purchase terms.
+
+### WINDIA QS Electrical Panelboard Pricing Tool (Lite)
+
+This is the free Lite edition. For the full rules, working papers, detailed checks and formal deliverables, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+
+**Verify each circuit, trace the supplier rate and build up the tender price panel by panel.**
+
+A quantity surveying tool for pricing complete low-voltage panelboards, distribution boards, switchboards and control panels during equipment procurement and tender estimating. It helps QS teams avoid missing circuits, unsupported prices and inconsistent tax or assembly assumptions.
+
+- **Project stage**  Pre-tender estimating and procurement, including supplier enquiries, rate build-up and estimate review.
+- **Inputs**  Use current single-line diagrams or a signed circuit schedule, the equipment specification and tender revision, cabinet quantities, approved component mappings, supplier quotes and discounts, the enclosure and assembly scope, agreed allowances, currency and tax basis.
+- **Standard delivery**  A document intake checklist, an outline for panel pricing and review, draft clarification questions and an example with blank columns for scope, rate source and evidence.
+- **Comparison basis**  Match the approved single-line diagrams, panel and circuit schedules and equipment specifications to proposed part selections and current, approved supplier quotes.
+- **Review checks**  Outline the circuit, scope and pricing checks for a qualified reviewer.
+- **Use of outputs**  Plan the review and prepare questions for suppliers.
+- **Scope**  Low-voltage distribution, switchboard and control panel packages for project-approved supply or supply-and-install boundaries. Review incoming and outgoing circuits, common accessories, enclosures, assembly, tests and separately authorised fees.
+- **Evidence**  Outline the evidence each result would require, including the panel or circuit label, drawing revision and intended quote reference.
+
+Use the electrical-services measurement basis and tender documents adopted for the project. Where specified, RICS NRM 2 supports BOQ item descriptions and scope checks. The applicable FIDIC form, Particular Conditions and tender addenda govern contractual boundaries and approvals.
+
+WINDIA Skills are developed by a team led by an MRICS member. The team is backed by an engineering consultancy group with more than 20 years of experience. The group operates in mainland China through Wanzhonglong, with its overseas headquarters in Hong Kong and Southeast Asian operations centre in Thailand. It has provided engineering consultancy and project management services on more than 6,000 projects for clients including leading developers and manufacturers.
+
+WINDIA QS turns engineering experience into reusable AI skills for buildings, real estate, commercial developments and manufacturing projects. Planned tools cover takeoff, BOQ preparation and formatting, rate build-ups, estimate checks, bid levelling, contract review, interim valuations, final accounts, cost benchmarking and cross-border measurement, including Chinese–Thai measurement and multilingual BOQs.
+
+This is the free Lite edition. For the full rules, working papers, detailed checks and formal deliverables, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+
+### WINDIA QS Electrical Panelboard Pricing Tool (Full)
+
+**Verify each circuit, trace the supplier rate and build up the tender price panel by panel.**
+
+A quantity surveying tool for pricing complete low-voltage panelboards, distribution boards, switchboards and control panels during equipment procurement and tender estimating. It helps QS teams avoid missing circuits, unsupported prices and inconsistent tax or assembly assumptions.
+
+- **Project stage**  Pre-tender estimating and procurement, including supplier enquiries, rate build-up and estimate review.
+- **Inputs**  Use current single-line diagrams or a signed circuit schedule, the equipment specification and tender revision, cabinet quantities, approved component mappings, supplier quotes and discounts, the enclosure and assembly scope, agreed allowances, currency and tax basis.
+- **Standard delivery**  A formula-based Excel workbook with panel summary, cost build-up, circuit reconciliation, evidence register, open items and pricing basis. Includes executable pricing logic, editable input templates and worked synthetic cases.
+- **Comparison basis**  Match the approved single-line diagrams, panel and circuit schedules and equipment specifications to proposed part selections and current, approved supplier quotes.
+- **Review checks**  Reconcile circuit and part quantities, assess scope and pricing assumptions, and record missing quotations, exceptions and approvals.
+- **Use of outputs**  Prepare equipment RFQs and support QS tender pricing and estimate review. Project authorities sign off design, protection coordination and any formal estimate release.
+- **Scope**  Low-voltage distribution, switchboard and control panel packages for project-approved supply or supply-and-install boundaries. Review incoming and outgoing circuits, common accessories, enclosures, assembly, tests and separately authorised fees.
+- **Evidence**  Link each priced line to panel and circuit identifiers, the approved drawing revision, supplier quote and location, part number, tax and discount basis, and selection approval. Retain the signed input hash and independent calculation check.
+
+Use the electrical-services measurement basis and tender documents adopted for the project. Where specified, RICS NRM 2 supports BOQ item descriptions and scope checks. The applicable FIDIC form, Particular Conditions and tender addenda govern contractual boundaries and approvals.
+
+WINDIA Skills are developed by a team led by an MRICS member. The team is backed by an engineering consultancy group with more than 20 years of experience. The group operates in mainland China through Wanzhonglong, with its overseas headquarters in Hong Kong and Southeast Asian operations centre in Thailand. It has provided engineering consultancy and project management services on more than 6,000 projects for clients including leading developers and manufacturers.
+
+WINDIA QS turns engineering experience into reusable AI skills for buildings, real estate, commercial developments and manufacturing projects. Planned tools cover takeoff, BOQ preparation and formatting, rate build-ups, estimate checks, bid levelling, contract review, interim valuations, final accounts, cost benchmarking and cross-border measurement, including Chinese–Thai measurement and multilingual BOQs.
 
 ## Maintenance
 
