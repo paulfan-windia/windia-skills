@@ -34,6 +34,8 @@
 | [WINDIA QS Electrical Panelboard Pricing Tool (Full)](https://agensi.io/skills/windia-qs-electrical-panelboard-pricing-tool-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-11 |
 | [WINDIA QS Lighting Supply Final Account Review (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/lighting-supply-final-account-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-lighting-supply-final-account-review-lite) | 2026-12-11 |
 | [WINDIA QS Lighting Supply Final Account Review (Full)](https://agensi.io/skills/windia-qs-lighting-supply-final-account-review-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-11 |
+| [WINDIA QS Vietnam Electrical Takeoff & Review (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/vietnam-electrical-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Pending Review](https://agensi.io/skills/windia-qs-vietnam-electrical-takeoff-review-lite) | 2026-12-12 |
+| [WINDIA QS Vietnam Electrical Takeoff & Review (Full)](https://agensi.io/skills/windia-qs-vietnam-electrical-takeoff-review-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Pending Review | 2026-12-12 |
 
 Platform status and prices are recorded from the latest verified listing information. Planned and Pending Review entries are not live offers. Agensi product links are provided when verified; use the search terms below when needed.
 
@@ -69,6 +71,8 @@ Platform status and prices are recorded from the latest verified listing informa
 - **WINDIA QS Electrical Panelboard Pricing Tool (Full)**: `WINDIA QS Electrical Panelboard Pricing Tool (Full)`
 - **WINDIA QS Lighting Supply Final Account Review (Lite)**: `WINDIA QS Lighting Supply Final Account Review (Lite)`
 - **WINDIA QS Lighting Supply Final Account Review (Full)**: `WINDIA QS Lighting Supply Final Account Review (Full)`
+- **WINDIA QS Vietnam Electrical Takeoff & Review (Lite)**: `WINDIA QS Vietnam Electrical Takeoff & Review (Lite)`
+- **WINDIA QS Vietnam Electrical Takeoff & Review (Full)**: `WINDIA QS Vietnam Electrical Takeoff & Review (Full)`
 
 ## Planned skills
 
@@ -195,6 +199,98 @@ The signed contract, accepted records and applicable rules govern this supply fi
 WINDIA Skills are developed by a team led by an MRICS member. The team is backed by an engineering consultancy group with more than 20 years of experience. The group operates in mainland China through Wanzhonglong, with its overseas headquarters in Hong Kong and Southeast Asian operations centre in Thailand. It has provided engineering consultancy and project management services on more than 6,000 projects for clients including leading developers and manufacturers.
 
 WINDIA QS develops practical AI skills for buildings, real estate, commercial developments and manufacturing projects. Upcoming work covers takeoff, BOQ preparation and formatting, rate build-ups, estimate checks, bid levelling, contract review, interim valuations, final accounts, cost benchmarking and cross-border measurement, including Chinese–Thai measurement and multilingual BOQs. Watch or star the WINDIA Skills repository for releases.
+
+### WINDIA QS Vietnam Electrical Takeoff & Review (Lite)
+
+This is the free Lite edition. For the complete version, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+
+Plan electrical quantity takeoff and BOQ review for Vietnam projects with a drawing checklist, circuit review outline and evidence headings. Trace every measured electrical quantity to a drawing, circuit or physical route.
+
+## How it works
+
+**Positioning.** AI-assisted electrical quantity takeoff and review for Vietnam projects with a documented local or international measurement basis.
+
+**Product line.** Overseas QS | China–Vietnam Cross-Border.
+
+**Stage.** After the effective electrical drawings are identified and before BOQ, estimate or purchasing quantities are issued for review. Repeat after authorised revisions.
+
+**Inputs.** Effective drawings (readable DWG, ASCII DXF or scale-verified PDF and extracts), panel schedules, symbols, scope and supply boundaries, project measurement rules, allowances and document precedence.
+
+**Standard deliverables.** A draft intake checklist, discipline headings, evidence placeholders and a blank scenario outline.
+
+**What to compare.** Compare revision-controlled single-line diagrams, panel and circuit schedules, layouts, symbols and the takeoff or BOQ. For changes, compare approved drawing revisions and retain the variance basis.
+
+**What to judge.** Check routing and circuit assignments, units, verticals, shared containment, conductor counts, end allowances, equipment interfaces, duplicate points and incomplete evidence.
+
+**How to use the result.** Support measurement, BOQ review, procurement quantity preparation and revision comparisons. Assign design, protection settings, pricing, contract certification and acceptance to the corresponding authorised project process.
+
+## Frameworks and tools
+
+Use project-approved measurement and contract rules. Where the project adopts RICS NRM 2, map relevant BOQ rows to Work Section 39, Electrical Services, and record any agreed departures. Where FIDIC applies, record the signed form, edition, Particular Conditions, scope and relevant procedure. Tender handover should keep base scope, alternatives and exclusions identifiable.
+
+## Why use this skill
+
+Use the same headings and evidence plan across estimators and drawing revisions.
+
+## Use cases and known limitations
+
+Low-voltage building electrical installations in Vietnam, including cold storage, warehouses, adjacent plant rooms and comparable facilities with traceable lighting, sockets, ventilation points, distribution boards, conduits, trays, conductors and cables.
+
+Lite produces an outline and intake questions. The complete calculation model, rules library, detailed evidence and project packages are available in Full.
+
+## About WINDIA
+
+WINDIA Skills are developed by a team led by a Member of the Royal Institution of Chartered Surveyors (MRICS). An engineering consultancy and quantity surveying group with over 20 years of experience supports the team. The group operates in mainland China through Wanzhonglong, with its overseas headquarters in Hong Kong and its Southeast Asia operations centre in Thailand. It has provided engineering consultancy and project management on more than 6,000 projects, including work for leading developers and manufacturers. WINDIA turns field experience into reusable AI skills for global consultancies, independent QS professionals and project owners.
+
+The WINDIA QS roadmap covers buildings, real estate, commercial and manufacturing projects. Planned tools span tender and bid levelling, contract risk, interim and final accounts, AI takeoff, BOQ preparation and formatting, rate build-ups, estimate checks, cost benchmarking and operations. Planned cross-border work includes China–Thailand measurement comparisons and multilingual bills of quantities. Where adopted, future workflows will support RICS NRM 2 measurement and FIDIC variation and payment review, with traceability for quantities, rates and decisions. Watch or star the WINDIA Skills repository for updates.
+
+Contact esofanwentao@gmail.com.
+
+This is the free Lite edition. For the complete version, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+
+### WINDIA QS Vietnam Electrical Takeoff & Review (Full)
+
+Measure and verify Vietnam electrical works from reviewed circuit and route records, then issue Excel BOQ checks, exceptions, revision comparisons and a source index. Trace every measured electrical quantity to a drawing, circuit or physical route.
+
+## How it works
+
+**Positioning.** AI-assisted electrical quantity takeoff and review for Vietnam projects with a documented local or international measurement basis.
+
+**Product line.** Overseas QS | China–Vietnam Cross-Border.
+
+**Stage.** After the effective electrical drawings are identified and before BOQ, estimate or purchasing quantities are issued for review. Repeat after authorised revisions.
+
+**Inputs.** Effective drawings (readable DWG, ASCII DXF or scale-verified PDF and extracts), panel schedules, symbols, scope and supply boundaries, project measurement rules, allowances and document precedence.
+
+**Standard deliverables.** An Excel takeoff pack, measured BOQ quantities, circuit and segment schedules, rules and evidence registers, open-item log, handover summary and revision comparison.
+
+**What to compare.** Compare revision-controlled single-line diagrams, panel and circuit schedules, layouts, symbols and the takeoff or BOQ. For changes, compare approved drawing revisions and retain the variance basis.
+
+**What to judge.** Check routing and circuit assignments, units, verticals, shared containment, conductor counts, end allowances, equipment interfaces, duplicate points and incomplete evidence.
+
+**How to use the result.** Support measurement, BOQ review, procurement quantity preparation and revision comparisons. Assign design, protection settings, pricing, contract certification and acceptance to the corresponding authorised project process.
+
+## Frameworks and tools
+
+Use project-approved measurement and contract rules. Where the project adopts RICS NRM 2, map relevant BOQ rows to Work Section 39, Electrical Services, and record any agreed departures. Where FIDIC applies, record the signed form, edition, Particular Conditions, scope and relevant procedure. Tender handover should keep base scope, alternatives and exclusions identifiable.
+
+## Why use this skill
+
+Separate physical routes from the circuits that use them. An auditable chain connects review quantities to their route and drawing revision, with unresolved quantities shown separately.
+
+## Use cases and known limitations
+
+Low-voltage building electrical installations in Vietnam, including cold storage, warehouses, adjacent plant rooms and comparable facilities with traceable lighting, sockets, ventilation points, distribution boards, conduits, trays, conductors and cables.
+
+The calculator uses reviewed structured inputs. A suitable CAD viewer or export is needed for native drawings. Quantity and contract decisions depend on project-specific authority, evidence and professional review.
+
+## About WINDIA
+
+WINDIA Skills are developed by a team led by a Member of the Royal Institution of Chartered Surveyors (MRICS). An engineering consultancy and quantity surveying group with over 20 years of experience supports the team. The group operates in mainland China through Wanzhonglong, with its overseas headquarters in Hong Kong and its Southeast Asia operations centre in Thailand. It has provided engineering consultancy and project management on more than 6,000 projects, including work for leading developers and manufacturers. WINDIA turns field experience into reusable AI skills for global consultancies, independent QS professionals and project owners.
+
+The WINDIA QS roadmap covers buildings, real estate, commercial and manufacturing projects. Planned tools span tender and bid levelling, contract risk, interim and final accounts, AI takeoff, BOQ preparation and formatting, rate build-ups, estimate checks, cost benchmarking and operations. Planned cross-border work includes China–Thailand measurement comparisons and multilingual bills of quantities. Where adopted, future workflows will support RICS NRM 2 measurement and FIDIC variation and payment review, with traceability for quantities, rates and decisions. Watch or star the WINDIA Skills repository for updates.
+
+Contact esofanwentao@gmail.com.
 
 ## Maintenance
 
