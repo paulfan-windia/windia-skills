@@ -256,6 +256,24 @@
         "single-line-diagram-review",
         "supplier-quote-review"
       ]
+    },
+    {
+      "name": "windia-lighting-supply-final-account-lite",
+      "source": "./plugins/windia-lighting-supply-final-account-lite",
+      "description": "Plan a traceable closeout of owner-furnished lighting with a document checklist, scope prompts and blank review headings.",
+      "version": "1.0.0",
+      "keywords": [
+        "lighting-supply-contract-closeout",
+        "lighting-supply-final-account",
+        "lighting-fixtures-and-accessories",
+        "supplier-settlement-review",
+        "owner-furnished-lighting",
+        "owner-supplied-materials",
+        "goods-receipt-reconciliation",
+        "supplier-final-payment-review",
+        "procurement-closeout",
+        "purchase-order-closeout"
+      ]
     }
   ]
 }
