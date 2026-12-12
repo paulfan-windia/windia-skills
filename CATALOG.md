@@ -36,8 +36,8 @@
 | [WINDIA QS Lighting Supply Final Account Review (Full)](https://agensi.io/skills/windia-qs-lighting-supply-final-account-review-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-11 |
 | [WINDIA QS Vietnam Electrical Takeoff & Review (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/vietnam-electrical-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-vietnam-electrical-takeoff-review-lite) | 2026-12-12 |
 | [WINDIA QS Vietnam Electrical Takeoff & Review (Full)](https://agensi.io/skills/windia-qs-vietnam-electrical-takeoff-review-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-12 |
-| [WINDIA QS Civil Works Bid Levelling & Commercial Review Tool (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/civil-works-bid-levelling-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Pending Review](https://agensi.io/skills/windia-qs-civil-works-bid-levelling-commercial-review-tool-lite) | 2026-12-12 |
-| [WINDIA QS Civil Works Bid Levelling & Commercial Review Tool (Full)](https://agensi.io/skills/windia-qs-civil-works-bid-levelling-commercial-review-tool-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Pending Review | 2026-12-12 |
+| [WINDIA QS Civil Works Bid Levelling Tool (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/civil-works-bid-levelling-lite.md) | 1.0.1 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-civil-works-bid-levelling-tool-lite) | 2026-12-12 |
+| [WINDIA QS Civil Works Bid Levelling Tool (Full)](https://agensi.io/skills/windia-qs-civil-works-bid-levelling-tool-full) | 1.0.1 | USD 9.99 one-time | Agensi.io | Live | 2026-12-12 |
 
 Platform status and prices are recorded from the latest verified listing information. Planned and Pending Review entries are not live offers. Agensi product links are provided when verified; use the search terms below when needed.
 
@@ -75,8 +75,8 @@ Platform status and prices are recorded from the latest verified listing informa
 - **WINDIA QS Lighting Supply Final Account Review (Full)**: `WINDIA QS Lighting Supply Final Account Review (Full)`
 - **WINDIA QS Vietnam Electrical Takeoff & Review (Lite)**: `WINDIA QS Vietnam Electrical Takeoff & Review (Lite)`
 - **WINDIA QS Vietnam Electrical Takeoff & Review (Full)**: `WINDIA QS Vietnam Electrical Takeoff & Review (Full)`
-- **WINDIA QS Civil Works Bid Levelling & Commercial Review Tool (Lite)**: `WINDIA QS Civil Works Bid Levelling & Commercial Review Tool (Lite)`
-- **WINDIA QS Civil Works Bid Levelling & Commercial Review Tool (Full)**: `WINDIA QS Civil Works Bid Levelling & Commercial Review Tool (Full)`
+- **WINDIA QS Civil Works Bid Levelling Tool (Lite)**: `WINDIA QS Civil Works Bid Levelling & Commercial Review Tool (Lite)`
+- **WINDIA QS Civil Works Bid Levelling Tool (Full)**: `WINDIA QS Civil Works Bid Levelling & Commercial Review Tool (Full)`
 
 ## Planned skills
 
@@ -296,7 +296,7 @@ The WINDIA QS roadmap covers buildings, real estate, commercial and manufacturin
 
 Contact esofanwentao@gmail.com.
 
-### WINDIA QS Civil Works Bid Levelling & Commercial Review Tool (Lite)
+### WINDIA QS Civil Works Bid Levelling Tool (Lite)
 
 This is the free Lite edition. For the complete version, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
@@ -333,11 +333,15 @@ Apply the issued bid rules and contract documents for the jurisdiction and lot. 
 
 WINDIA QS is developing tools for buildings, real estate, commercial and manufacturing projects, spanning bid levelling, contract risk, interim and final accounts, AI takeoff, BOQ preparation and formatting, rate build-ups, estimate checks, cost benchmarking and operations. The roadmap includes China–Thailand measurement comparisons and Chinese–English–Thai BOQs. Where adopted, project workflows can use RICS NRM 2 measurement and the applicable FIDIC variation and payment provisions. Watch or star the WINDIA Skills repository for version updates.
 
+## Search keywords
+
+civil works bid levelling, civil construction bid leveling, construction bid comparison, civil works tender analysis, commercial tender evaluation, bill of quantities comparison, construction bid tabulation, unbalanced bid pricing analysis, roadworks tender review, bid arithmetic check, unit price variance analysis, tender scope gap analysis, BOQ quantity reconciliation, tender clarification register, tender comparison workbook, engineer’s estimate comparison, bid evidence trail, earthworks tender review, drainage and utilities bid review, siteworks procurement, bid exclusions and qualifications, quantity surveying tender review, RICS NRM 2 BOQ review, FIDIC tender commercial review
+
 Contact esofanwentao@gmail.com.
 
 This is the free Lite edition. For the complete version, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
-### WINDIA QS Civil Works Bid Levelling & Commercial Review Tool (Full)
+### WINDIA QS Civil Works Bid Levelling Tool (Full)
 
 Compare civil works bids, verify quantities and rates, flag potentially unbalanced prices and generate traceable commercial review workbooks. Compare civil works bids on an equal basis and trace every commercial finding to its source.
 
@@ -371,6 +375,10 @@ Apply the issued bid rules and contract documents for the jurisdiction and lot. 
 **Our team.** WINDIA Skills was developed by Wanzhonglong and WINDIA International Engineering Consulting. The team is led by a Member of the Royal Institution of Chartered Surveyors (MRICS) and backed by a consultancy and quantity surveying group with over 20 years of experience and more than 6,000 projects for clients including leading developers and manufacturers. Wanzhonglong operates in mainland China, Hong Kong houses the overseas headquarters, Thailand is the Southeast Asia operations centre, and Shenzhen and Changsha support mainland operations.
 
 WINDIA QS is developing tools for buildings, real estate, commercial and manufacturing projects, spanning bid levelling, contract risk, interim and final accounts, AI takeoff, BOQ preparation and formatting, rate build-ups, estimate checks, cost benchmarking and operations. The roadmap includes China–Thailand measurement comparisons and Chinese–English–Thai BOQs. Where adopted, project workflows can use RICS NRM 2 measurement and the applicable FIDIC variation and payment provisions. Watch or star the WINDIA Skills repository for version updates.
+
+## Search keywords
+
+civil works bid levelling, civil construction bid leveling, construction bid comparison, civil works tender analysis, commercial tender evaluation, bill of quantities comparison, construction bid tabulation, unbalanced bid pricing analysis, roadworks tender review, bid arithmetic check, unit price variance analysis, tender scope gap analysis, BOQ quantity reconciliation, tender clarification register, tender comparison workbook, engineer’s estimate comparison, bid evidence trail, earthworks tender review, drainage and utilities bid review, siteworks procurement, bid exclusions and qualifications, quantity surveying tender review, RICS NRM 2 BOQ review, FIDIC tender commercial review
 
 Contact esofanwentao@gmail.com.
 
