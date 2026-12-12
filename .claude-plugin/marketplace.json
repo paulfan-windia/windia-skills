@@ -274,6 +274,22 @@
         "procurement-closeout",
         "purchase-order-closeout"
       ]
+    },
+    {
+      "name": "windia-vietnam-electrical-takeoff-lite",
+      "source": "./plugins/windia-vietnam-electrical-takeoff-lite",
+      "description": "Plan electrical quantity takeoff and BOQ review for Vietnam projects with a drawing checklist, circuit review outline and evidence headings.",
+      "version": "1.0.0",
+      "keywords": [
+        "electrical quantity takeoff",
+        "electrical takeoff and review",
+        "Vietnam electrical quantity takeoff",
+        "electrical bill of quantities",
+        "MEP quantity takeoff",
+        "cable and conduit takeoff",
+        "electrical BOQ review",
+        "circuit-based takeoff"
+      ]
     }
   ]
 }
