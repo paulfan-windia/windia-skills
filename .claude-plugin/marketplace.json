@@ -290,6 +290,22 @@
         "electrical BOQ review",
         "circuit-based takeoff"
       ]
+    },
+    {
+      "name": "windia-civil-works-bid-levelling-lite",
+      "source": "./plugins/windia-civil-works-bid-levelling-lite",
+      "description": "Plan a civil works bid comparison with a standard intake checklist, commercial review outline and evidence headings.",
+      "version": "1.0.1",
+      "keywords": [
+        "civil works bid levelling",
+        "civil construction bid leveling",
+        "construction bid comparison",
+        "civil works tender analysis",
+        "commercial tender evaluation",
+        "bill of quantities comparison",
+        "construction bid tabulation",
+        "unbalanced bid pricing analysis"
+      ]
     }
   ]
 }
