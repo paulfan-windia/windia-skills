@@ -306,6 +306,22 @@
         "construction bid tabulation",
         "unbalanced bid pricing analysis"
       ]
+    },
+    {
+      "name": "windia-metal-spot-price-evidence-lite",
+      "source": "./plugins/windia-metal-spot-price-evidence-lite",
+      "description": "Plan a traceable metal spot-price review with an intake checklist, price-record outline and evidence headings.",
+      "version": "1.0.0",
+      "keywords": [
+        "Metal Spot Price Evidence",
+        "Historical Metal Prices",
+        "Construction Material Price Benchmarking",
+        "Metal Price Verification",
+        "Aluminium Spot Price",
+        "Copper Spot Price",
+        "Zinc Spot Price",
+        "Materials Procurement"
+      ]
     }
   ]
 }
