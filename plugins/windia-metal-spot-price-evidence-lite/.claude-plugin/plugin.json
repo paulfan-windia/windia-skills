@@ -1,0 +1,20 @@
+{
+  "name": "windia-metal-spot-price-evidence-lite",
+  "version": "1.0.0",
+  "description": "Plan a traceable metal spot-price review with an intake checklist, price-record outline and evidence headings.",
+  "author": {
+    "name": "WINDIA Skills",
+    "email": "esofanwentao@gmail.com"
+  },
+  "keywords": [
+    "Metal Spot Price Evidence",
+    "Historical Metal Prices",
+    "Construction Material Price Benchmarking",
+    "Metal Price Verification",
+    "Aluminium Spot Price",
+    "Copper Spot Price",
+    "Zinc Spot Price",
+    "Materials Procurement"
+  ],
+  "license": "MIT"
+}
