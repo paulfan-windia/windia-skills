@@ -36,6 +36,8 @@
 | [WINDIA QS Lighting Supply Final Account Review (Full)](https://agensi.io/skills/windia-qs-lighting-supply-final-account-review-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-11 |
 | [WINDIA QS Vietnam Electrical Takeoff & Review (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/vietnam-electrical-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-vietnam-electrical-takeoff-review-lite) | 2026-12-12 |
 | [WINDIA QS Vietnam Electrical Takeoff & Review (Full)](https://agensi.io/skills/windia-qs-vietnam-electrical-takeoff-review-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-12 |
+| [WINDIA QS Civil Works Bid Levelling Tool (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/civil-works-bid-levelling-lite.md) | 1.0.1 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-civil-works-bid-levelling-tool-lite) | 2026-12-12 |
+| [WINDIA QS Civil Works Bid Levelling Tool (Full)](https://agensi.io/skills/windia-qs-civil-works-bid-levelling-tool-full) | 1.0.1 | USD 9.99 one-time | Agensi.io | Live | 2026-12-12 |
 
 Platform status and prices are recorded from the latest verified listing information. Planned and Pending Review entries are not live offers. Agensi product links are provided when verified; use the search terms below when needed.
 
@@ -73,6 +75,8 @@ Platform status and prices are recorded from the latest verified listing informa
 - **WINDIA QS Lighting Supply Final Account Review (Full)**: `WINDIA QS Lighting Supply Final Account Review (Full)`
 - **WINDIA QS Vietnam Electrical Takeoff & Review (Lite)**: `WINDIA QS Vietnam Electrical Takeoff & Review (Lite)`
 - **WINDIA QS Vietnam Electrical Takeoff & Review (Full)**: `WINDIA QS Vietnam Electrical Takeoff & Review (Full)`
+- **WINDIA QS Civil Works Bid Levelling Tool (Lite)**: `WINDIA QS Civil Works Bid Levelling & Commercial Review Tool (Lite)`
+- **WINDIA QS Civil Works Bid Levelling Tool (Full)**: `WINDIA QS Civil Works Bid Levelling & Commercial Review Tool (Full)`
 
 ## Planned skills
 
@@ -289,6 +293,92 @@ The calculator uses reviewed structured inputs. A suitable CAD viewer or export 
 WINDIA Skills are developed by a team led by a Member of the Royal Institution of Chartered Surveyors (MRICS). An engineering consultancy and quantity surveying group with over 20 years of experience supports the team. The group operates in mainland China through Wanzhonglong, with its overseas headquarters in Hong Kong and its Southeast Asia operations centre in Thailand. It has provided engineering consultancy and project management on more than 6,000 projects, including work for leading developers and manufacturers. WINDIA turns field experience into reusable AI skills for global consultancies, independent QS professionals and project owners.
 
 The WINDIA QS roadmap covers buildings, real estate, commercial and manufacturing projects. Planned tools span tender and bid levelling, contract risk, interim and final accounts, AI takeoff, BOQ preparation and formatting, rate build-ups, estimate checks, cost benchmarking and operations. Planned cross-border work includes China–Thailand measurement comparisons and multilingual bills of quantities. Where adopted, future workflows will support RICS NRM 2 measurement and FIDIC variation and payment review, with traceability for quantities, rates and decisions. Watch or star the WINDIA Skills repository for updates.
+
+Contact esofanwentao@gmail.com.
+
+### WINDIA QS Civil Works Bid Levelling Tool (Lite)
+
+This is the free Lite edition. For the complete version, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+
+Plan a civil works bid comparison with a standard intake checklist, commercial review outline and evidence headings. Compare civil works bids on an equal basis and trace every commercial finding to its source.
+
+**Positioning.** An owner-side commercial tender review workflow for comparing returned bids against a controlled scope, pricing schedule and evaluation basis.
+**Product line.** Tender & Contract Cost | Bid Levelling.
+**Project stage.** After bid receipt and before commercial evaluation, clarification and award.
+**Scope and users.** Civil works and enabling packages with an itemised BOQ or bid schedule, including roads, earthworks, drainage, utilities and associated siteworks. Developed for owner-side QS, engineering consultants, EPC procurement teams, developers, cost teams and independent reviewers.
+**Inputs.** The issued BOQ or bid schedule, revisions and addenda, bid letters and priced schedules, applicable evaluation rules, and any approved estimate, record of qualifications or clarification responses.
+**Standard deliverables.** Draft intake checklist, review headings, blank comparison outline and example evidence fields.
+**What to compare.** Compare same-lot bidder submissions against the issued BOQ or bid schedule, effective amendments, priced baseline where authorised and tender evaluation criteria.
+**What to judge.** Check item quantities, units, scope, rates, arithmetic, tax basis, potentially unbalanced pricing and commercial responses. Record the evidence and separate confirmed differences from open questions.
+**How to use the result.** Support commercial evaluation, clarification and review sign-off. The procurement authority determines admissibility, accepted adjustments, award and any formal finding on collusion or abnormally low bids.
+**Edition and limits.** Lite produces outlines and intake questions. The calculation engine, worked case files, deep review rules and complete deliverables are available in Full.
+
+Apply the issued bid rules and contract documents for the jurisdiction and lot. RICS tendering guidance informs like-for-like review and the distinction between a bid return and an evaluation finding. Apply RICS NRM 2 only to suitably scoped detailed measurement when adopted by the project. For FIDIC-based procurement, cite the actual form, edition, instructions, Particular Conditions and addenda. Project-specific thresholds and authorised corrections govern judgement.
+
+## About WINDIA Skills
+
+**Turn engineering consultancy experience into reusable AI skills.**
+
+**Our origin.** The WINDIA name honours founder Paul Fan Yunfeng. Yun connects to Yundi, the name behind Windia, and Feng echoes the Chinese word for wind. Wind and the brand suffix IA form WINDIA. The team grew from project cost and contract work into a cross-border practice, guided by a practical question: can another reviewer reproduce a finding from the same records?
+
+**Our mission.** Standardise repeatable cost consultancy tasks and produce results that another professional can trace and recalculate.
+
+**Our vision.** Enable QS, engineering consultancy and EPC teams across China and Southeast Asia to share proven methods under their own project rules, and make those methods available to the wider industry.
+
+**Our values.** Professional rigour starts with controlled sources and explicit rules. Traceable evidence keeps each result connected to the underlying record. Reusable deliverables retain editable data and review steps. Cross-border collaboration makes differences in scope, rules and units visible.
+
+**Our identity.** The approved geometric W and gold orbit form our product mark. WINDIA Skills uses navy #204E80, deep navy #1D3B57 and gold #A0874F, with clear space around the mark and serif typography for English display titles.
+
+**Our team.** WINDIA Skills was developed by Wanzhonglong and WINDIA International Engineering Consulting. The team is led by a Member of the Royal Institution of Chartered Surveyors (MRICS) and backed by a consultancy and quantity surveying group with over 20 years of experience and more than 6,000 projects for clients including leading developers and manufacturers. Wanzhonglong operates in mainland China, Hong Kong houses the overseas headquarters, Thailand is the Southeast Asia operations centre, and Shenzhen and Changsha support mainland operations.
+
+WINDIA QS is developing tools for buildings, real estate, commercial and manufacturing projects, spanning bid levelling, contract risk, interim and final accounts, AI takeoff, BOQ preparation and formatting, rate build-ups, estimate checks, cost benchmarking and operations. The roadmap includes China–Thailand measurement comparisons and Chinese–English–Thai BOQs. Where adopted, project workflows can use RICS NRM 2 measurement and the applicable FIDIC variation and payment provisions. Watch or star the WINDIA Skills repository for version updates.
+
+## Search keywords
+
+civil works bid levelling, civil construction bid leveling, construction bid comparison, civil works tender analysis, commercial tender evaluation, bill of quantities comparison, construction bid tabulation, unbalanced bid pricing analysis, roadworks tender review, bid arithmetic check, unit price variance analysis, tender scope gap analysis, BOQ quantity reconciliation, tender clarification register, tender comparison workbook, engineer’s estimate comparison, bid evidence trail, earthworks tender review, drainage and utilities bid review, siteworks procurement, bid exclusions and qualifications, quantity surveying tender review, RICS NRM 2 BOQ review, FIDIC tender commercial review
+
+Contact esofanwentao@gmail.com.
+
+This is the free Lite edition. For the complete version, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+
+### WINDIA QS Civil Works Bid Levelling Tool (Full)
+
+Compare civil works bids, verify quantities and rates, flag potentially unbalanced prices and generate traceable commercial review workbooks. Compare civil works bids on an equal basis and trace every commercial finding to its source.
+
+**Positioning.** An owner-side commercial tender review workflow for comparing returned bids against a controlled scope, pricing schedule and evaluation basis.
+**Product line.** Tender & Contract Cost | Bid Levelling.
+**Project stage.** After bid receipt and before commercial evaluation, clarification and award.
+**Scope and users.** Civil works and enabling packages with an itemised BOQ or bid schedule, including roads, earthworks, drainage, utilities and associated siteworks. Developed for owner-side QS, engineering consultants, EPC procurement teams, developers, cost teams and independent reviewers.
+**Inputs.** The issued BOQ or bid schedule, revisions and addenda, bid letters and priced schedules, applicable evaluation rules, and any approved estimate, record of qualifications or clarification responses.
+**Standard deliverables.** Editable bid comparison workbook, arithmetic and rate checks, exceptions and clarification registers, evidence index, commercial review report and draft clarification notices.
+**What to compare.** Compare same-lot bidder submissions against the issued BOQ or bid schedule, effective amendments, priced baseline where authorised and tender evaluation criteria.
+**What to judge.** Check item quantities, units, scope, rates, arithmetic, tax basis, potentially unbalanced pricing and commercial responses. Record the evidence and separate confirmed differences from open questions.
+**How to use the result.** Support commercial evaluation, clarification and review sign-off. The procurement authority determines admissibility, accepted adjustments, award and any formal finding on collusion or abnormally low bids.
+**Edition and limits.** Full uses reviewer-confirmed structured data. Tender documents and signed criteria govern the calculations. Commercial decisions and outgoing notices require project approval.
+
+Apply the issued bid rules and contract documents for the jurisdiction and lot. RICS tendering guidance informs like-for-like review and the distinction between a bid return and an evaluation finding. Apply RICS NRM 2 only to suitably scoped detailed measurement when adopted by the project. For FIDIC-based procurement, cite the actual form, edition, instructions, Particular Conditions and addenda. Project-specific thresholds and authorised corrections govern judgement.
+
+## About WINDIA Skills
+
+**Turn engineering consultancy experience into reusable AI skills.**
+
+**Our origin.** The WINDIA name honours founder Paul Fan Yunfeng. Yun connects to Yundi, the name behind Windia, and Feng echoes the Chinese word for wind. Wind and the brand suffix IA form WINDIA. The team grew from project cost and contract work into a cross-border practice, guided by a practical question: can another reviewer reproduce a finding from the same records?
+
+**Our mission.** Standardise repeatable cost consultancy tasks and produce results that another professional can trace and recalculate.
+
+**Our vision.** Enable QS, engineering consultancy and EPC teams across China and Southeast Asia to share proven methods under their own project rules, and make those methods available to the wider industry.
+
+**Our values.** Professional rigour starts with controlled sources and explicit rules. Traceable evidence keeps each result connected to the underlying record. Reusable deliverables retain editable data and review steps. Cross-border collaboration makes differences in scope, rules and units visible.
+
+**Our identity.** The approved geometric W and gold orbit form our product mark. WINDIA Skills uses navy #204E80, deep navy #1D3B57 and gold #A0874F, with clear space around the mark and serif typography for English display titles.
+
+**Our team.** WINDIA Skills was developed by Wanzhonglong and WINDIA International Engineering Consulting. The team is led by a Member of the Royal Institution of Chartered Surveyors (MRICS) and backed by a consultancy and quantity surveying group with over 20 years of experience and more than 6,000 projects for clients including leading developers and manufacturers. Wanzhonglong operates in mainland China, Hong Kong houses the overseas headquarters, Thailand is the Southeast Asia operations centre, and Shenzhen and Changsha support mainland operations.
+
+WINDIA QS is developing tools for buildings, real estate, commercial and manufacturing projects, spanning bid levelling, contract risk, interim and final accounts, AI takeoff, BOQ preparation and formatting, rate build-ups, estimate checks, cost benchmarking and operations. The roadmap includes China–Thailand measurement comparisons and Chinese–English–Thai BOQs. Where adopted, project workflows can use RICS NRM 2 measurement and the applicable FIDIC variation and payment provisions. Watch or star the WINDIA Skills repository for version updates.
+
+## Search keywords
+
+civil works bid levelling, civil construction bid leveling, construction bid comparison, civil works tender analysis, commercial tender evaluation, bill of quantities comparison, construction bid tabulation, unbalanced bid pricing analysis, roadworks tender review, bid arithmetic check, unit price variance analysis, tender scope gap analysis, BOQ quantity reconciliation, tender clarification register, tender comparison workbook, engineer’s estimate comparison, bid evidence trail, earthworks tender review, drainage and utilities bid review, siteworks procurement, bid exclusions and qualifications, quantity surveying tender review, RICS NRM 2 BOQ review, FIDIC tender commercial review
 
 Contact esofanwentao@gmail.com.
 
