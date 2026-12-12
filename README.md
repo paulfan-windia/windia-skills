@@ -11,7 +11,7 @@ WINDIA's official skill and product hub. Developed by an engineering consultancy
 
 **Turn engineering consultancy experience into reusable AI skills.**
 
-**Our origin.** The WINDIA name honours founder Paul Fan Yunfeng. Yun connects to Yundi, the name behind Windia, and Feng echoes the Chinese word for wind. Wind and the brand suffix IA form WINDIA. The team grew from project cost and contract work into a cross-border practice, guided by a practical question: can another reviewer reproduce a finding from the same records?
+**Our origin.** The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Yun connects to Yundi, the name behind Windia, and Feng echoes the Chinese word for wind. Wind and the brand suffix IA form WINDIA. The team grew from project cost and contract work into a cross-border practice, guided by a practical question: can another reviewer reproduce a finding from the same records?
 
 **Our mission.** Standardise repeatable cost consultancy tasks and produce results that another professional can trace and recalculate.
 
@@ -471,7 +471,7 @@ Apply the issued bid rules and contract documents for the jurisdiction and lot. 
 
 **Turn engineering consultancy experience into reusable AI skills.**
 
-**Our origin.** The WINDIA name honours founder Paul Fan Yunfeng. Yun connects to Yundi, the name behind Windia, and Feng echoes the Chinese word for wind. Wind and the brand suffix IA form WINDIA. The team grew from project cost and contract work into a cross-border practice, guided by a practical question: can another reviewer reproduce a finding from the same records?
+**Our origin.** The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Yun connects to Yundi, the name behind Windia, and Feng echoes the Chinese word for wind. Wind and the brand suffix IA form WINDIA. The team grew from project cost and contract work into a cross-border practice, guided by a practical question: can another reviewer reproduce a finding from the same records?
 
 **Our mission.** Standardise repeatable cost consultancy tasks and produce results that another professional can trace and recalculate.
 
