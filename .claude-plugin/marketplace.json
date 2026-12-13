@@ -322,6 +322,22 @@
         "Zinc Spot Price",
         "Materials Procurement"
       ]
+    },
+    {
+      "name": "windia-door-window-takeoff-lite",
+      "source": "./plugins/windia-door-window-takeoff-lite",
+      "description": "Plan a door and window quantity takeoff by building and floor. Prepare a drawing intake checklist, blank schedule review outline and evidence headings.",
+      "version": "1.0.0",
+      "keywords": [
+        "Door and Window Takeoff",
+        "Door Quantity Takeoff",
+        "Window Quantity Takeoff",
+        "Door and Window Schedule Review",
+        "Door Schedule Takeoff",
+        "Window Schedule Takeoff",
+        "Architectural Quantity Takeoff",
+        "Door and Window BOQ"
+      ]
     }
   ]
 }

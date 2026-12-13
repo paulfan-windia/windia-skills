@@ -1,0 +1,20 @@
+{
+  "name": "windia-door-window-takeoff-lite",
+  "version": "1.0.0",
+  "description": "Plan a door and window quantity takeoff by building and floor. Prepare a drawing intake checklist, blank schedule review outline and evidence headings.",
+  "author": {
+    "name": "WINDIA Skills",
+    "email": "esofanwentao@gmail.com"
+  },
+  "keywords": [
+    "Door and Window Takeoff",
+    "Door Quantity Takeoff",
+    "Window Quantity Takeoff",
+    "Door and Window Schedule Review",
+    "Door Schedule Takeoff",
+    "Window Schedule Takeoff",
+    "Architectural Quantity Takeoff",
+    "Door and Window BOQ"
+  ],
+  "license": "MIT"
+}
