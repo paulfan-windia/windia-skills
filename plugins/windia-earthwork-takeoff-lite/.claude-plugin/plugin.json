@@ -1,0 +1,20 @@
+{
+  "name": "windia-earthwork-takeoff-lite",
+  "version": "1.0.0",
+  "description": "Scope a site grading or excavation takeoff. Get a survey intake checklist, blank grid review outline and a clear list of missing inputs.",
+  "author": {
+    "name": "WINDIA Skills",
+    "email": "esofanwentao@gmail.com"
+  },
+  "keywords": [
+    "Earthwork Takeoff",
+    "Cut and Fill Calculation",
+    "Earthwork Volume Calculation",
+    "Site Grading Takeoff",
+    "Excavation Quantity Takeoff",
+    "Cut and Fill Grid",
+    "TIN Volume Calculation",
+    "Earthwork Quantity Review"
+  ],
+  "license": "MIT"
+}

@@ -338,6 +338,22 @@
         "Architectural Quantity Takeoff",
         "Door and Window BOQ"
       ]
+    },
+    {
+      "name": "windia-earthwork-takeoff-lite",
+      "source": "./plugins/windia-earthwork-takeoff-lite",
+      "description": "Scope a site grading or excavation takeoff. Get a survey intake checklist, blank grid review outline and a clear list of missing inputs.",
+      "version": "1.0.0",
+      "keywords": [
+        "Earthwork Takeoff",
+        "Cut and Fill Calculation",
+        "Earthwork Volume Calculation",
+        "Site Grading Takeoff",
+        "Excavation Quantity Takeoff",
+        "Cut and Fill Grid",
+        "TIN Volume Calculation",
+        "Earthwork Quantity Review"
+      ]
     }
   ]
 }
