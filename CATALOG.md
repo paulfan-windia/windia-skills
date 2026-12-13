@@ -40,6 +40,8 @@
 | [WINDIA QS Civil Works Bid Levelling Tool (Full)](https://agensi.io/skills/windia-qs-civil-works-bid-levelling-tool-full) | 1.0.1 | USD 9.99 one-time | Agensi.io | Live | 2026-12-12 |
 | [WINDIA QS Metal Spot Price Evidence Tool (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/metal-spot-price-evidence-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-metal-spot-price-evidence-tool-lite) | 2026-12-12 |
 | [WINDIA QS Metal Spot Price Evidence Tool (Full)](https://agensi.io/skills/windia-qs-metal-spot-price-evidence-tool-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-12 |
+| [WINDIA QS Door & Window Takeoff and Review (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/door-window-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Pending Review](https://agensi.io/skills/windia-qs-door-window-takeoff-and-review-lite) | 2026-12-13 |
+| [WINDIA QS Door & Window Takeoff and Review (Full)](https://agensi.io/skills/windia-qs-door-window-takeoff-and-review-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Pending Review | 2026-12-13 |
 
 Platform status and prices are recorded from the latest verified listing information. Planned and Pending Review entries are not live offers. Agensi product links are provided when verified; use the search terms below when needed.
 
@@ -81,6 +83,8 @@ Platform status and prices are recorded from the latest verified listing informa
 - **WINDIA QS Civil Works Bid Levelling Tool (Full)**: `WINDIA QS Civil Works Bid Levelling & Commercial Review Tool (Full)`
 - **WINDIA QS Metal Spot Price Evidence Tool (Lite)**: `WINDIA QS Historical Metal Spot Price Verification & Evidence Tool (Lite)`
 - **WINDIA QS Metal Spot Price Evidence Tool (Full)**: `WINDIA QS Historical Metal Spot Price Verification & Evidence Tool (Full)`
+- **WINDIA QS Door & Window Takeoff and Review (Lite)**: `WINDIA QS Door & Window Takeoff and Review (Lite)`
+- **WINDIA QS Door & Window Takeoff and Review (Full)**: `WINDIA QS Door & Window Takeoff and Review (Full)`
 
 ## Planned skills
 
@@ -487,6 +491,100 @@ WINDIA QS builds professional AI workflows for global quantity surveyors, cost e
 The WINDIA QS roadmap covers buildings, real estate, commercial and manufacturing projects. Planned tools cover bid levelling, contract risk, interim and final accounts, takeoff, BOQ formatting, rate build-ups, tender estimate checks, cost benchmarking and business operations. Planned cross-border workflows include China–Thailand measurement comparison and Chinese–English–Thai BOQs. Where adopted, project workflows can apply RICS NRM 2 measurement and agreed FIDIC variation and payment provisions. Watch or star the WINDIA Skills repository for updates.
 
 **Search keywords.** Metal Spot Price Evidence, Historical Metal Prices, Construction Material Price Benchmarking, Metal Price Verification, Aluminium Spot Price, Copper Spot Price, Zinc Spot Price, Materials Procurement, Commodity Price Register, Supplier Quote Comparison, Raw Material Cost Analysis, Bid Levelling, Material Price Escalation Evidence, Price Source Audit Trail, Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit.
+
+Contact esofanwentao@gmail.com.
+
+### WINDIA QS Door & Window Takeoff and Review (Lite)
+
+This is the free Lite edition. Search for Windia QS in the Agensi.io Skill Marketplace for the complete version. Contact esofanwentao@gmail.com.
+
+Plan a door and window quantity takeoff by building and floor. Prepare a drawing intake checklist, blank schedule review outline and evidence headings.
+
+Reconcile door and window counts and areas floor by floor, with each difference linked to its drawing evidence.
+
+**Positioning.** A drawing-based quantity review workflow for doors, windows and combined door-window assemblies, from drawing intake to traceable measurement handover.
+**Product line.** Quantity Takeoff and Review.
+**Project stage.** After the effective drawings and revisions are confirmed, before quantity release for estimating, procurement or review.
+**Standard deliverables.** A draft drawing intake checklist, blank door and window review outline, evidence headings and clarification questions.
+**Scope and users.** Commercial, residential and industrial building packages with effective plans and schedules. Covers door sets, windows, fire doors, louvres and combined assemblies when included by the project. For quantity surveyors, cost consultants, estimators, EPC contractors and owner-side reviewers.
+**Inputs.** Effective architectural floor plans, door and window schedules, elevations or details, approved revisions and scope decisions, and the agreed measurement basis. Full reads reviewed structured records transcribed from these documents.
+**What to compare.** Match plan occurrences, door or window marks and verified dimensions against the same building, floor, schedule, revision and measurement basis.
+**What to judge.** Check count, scope, units, opening dimensions, shape, duplicate physical occurrences and schedule differences. Separate unlocated schedule quantities from located items with unresolved area.
+**How to use the result.** Support a quantity handover for estimating, tender BOQ preparation, procurement and independent review. Project approval governs final quantity release, design, valuation and settlement.
+**Edition and limits.** Lite provides a framework and a demonstration outline. Full provides execution rules, worked cases and complete deliverables.
+
+Apply the project measurement basis. When adopted, map windows, screens and lights to RICS NRM 2 work section 23 and doors, shutters and hatches to work section 24. Apply the contract form, edition, Particular Conditions and written instructions to changes where the signed contract adopts FIDIC. Record scope and evidence under the tender package and governing procurement rules.
+
+## About WINDIA Skills
+
+**Turn engineering consultancy experience into reusable AI skills.**
+
+**Our origin.** The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Yun connects to Yundi, the name behind Windia, and Feng echoes the Chinese word for wind. Wind and the brand suffix IA form WINDIA.
+
+**Our mission.** Standardise repeatable quantity surveying tasks and produce results that another professional can trace and recalculate.
+
+**Our vision.** Share proven engineering consultancy workflows across China, Southeast Asia and the wider project community.
+
+**Our values.** Professional rigour, traceable evidence, reusable deliverables and cross-border collaboration guide our work.
+
+**Our identity.** The official geometric W and gold orbit form the WINDIA product mark. The visual system uses navy #204E80, deep navy #1D3B57 and gold #A0874F, with clear space around the mark and serif display headings.
+
+**Our team.** WINDIA Skills was developed by Wanzhonglong and WINDIA International Engineering Consulting. The team is led by a Member of the Royal Institution of Chartered Surveyors (MRICS) and supported by a quantity surveying and engineering consultancy group with more than 20 years of experience and over 6,000 projects for developers and manufacturers. Wanzhonglong operates in mainland China. The overseas headquarters is in Hong Kong and the Southeast Asia operations centre is in Thailand.
+
+**QS Intelligence.** Quantity surveying expertise, enabled by AI. Quantity Takeoff, BOQ and Cost Analysis are our core disciplines. Across the WINDIA portfolio, the capabilities span Quantity Takeoff, BOQ Generator, Material Estimation, Cost Analysis, Variation Tracking and Quantity Audit. We build standardised workflows for quantity surveyors, estimators and engineering consultants to connect drawings, measurement, BOQ preparation, cost planning and quantity review.
+
+The WINDIA roadmap covers bid levelling, contract risk, interim and final accounts, takeoff, rate build-ups, tender estimate checks, cost benchmarking and delivery standards. It includes China-Thailand measurement comparisons and Chinese-English-Thai BOQs. International workflows may use RICS NRM 2 and applicable FIDIC provisions where adopted. Watch or star the WINDIA Skills repository for updates.
+
+## Search keywords
+
+Door and Window Takeoff, Door Quantity Takeoff, Window Quantity Takeoff, Door and Window Schedule Review, Door Schedule Takeoff, Window Schedule Takeoff, Architectural Quantity Takeoff, Door and Window BOQ, Opening Schedule Reconciliation, Door Set Measurement, Window Area Calculation, Opening Area Takeoff, Door and Window Quantity Audit, Floor-by-Floor Takeoff, Drawing Revision Quantity Comparison, Door Schedule Excel, Construction Estimating, Quantity Surveying, RICS NRM 2, FIDIC, Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit
+
+Contact esofanwentao@gmail.com.
+
+This is the free Lite edition. Search for Windia QS in the Agensi.io Skill Marketplace for the complete version. Contact esofanwentao@gmail.com.
+
+### WINDIA QS Door & Window Takeoff and Review (Full)
+
+Reconcile door and window counts, dimensions and areas against reviewed architectural drawing records. Generate an editable Excel review with discrepancies, evidence and revision changes.
+
+Reconcile door and window counts and areas floor by floor, with each difference linked to its drawing evidence.
+
+**Positioning.** A drawing-based quantity review workflow for doors, windows and combined door-window assemblies, from drawing intake to traceable measurement handover.
+**Product line.** Quantity Takeoff and Review.
+**Project stage.** After the effective drawings and revisions are confirmed, before quantity release for estimating, procurement or review.
+**Standard deliverables.** An editable Excel takeoff and review workbook, floor and type summaries, calculation records, schedule reconciliation, drawing evidence, open items and revision changes. Also provides CSV and JSON exports.
+**Scope and users.** Commercial, residential and industrial building packages with effective plans and schedules. Covers door sets, windows, fire doors, louvres and combined assemblies when included by the project. For quantity surveyors, cost consultants, estimators, EPC contractors and owner-side reviewers.
+**Inputs.** Effective architectural floor plans, door and window schedules, elevations or details, approved revisions and scope decisions, and the agreed measurement basis. Full reads reviewed structured records transcribed from these documents.
+**What to compare.** Match plan occurrences, door or window marks and verified dimensions against the same building, floor, schedule, revision and measurement basis.
+**What to judge.** Check count, scope, units, opening dimensions, shape, duplicate physical occurrences and schedule differences. Separate unlocated schedule quantities from located items with unresolved area.
+**How to use the result.** Support a quantity handover for estimating, tender BOQ preparation, procurement and independent review. Project approval governs final quantity release, design, valuation and settlement.
+**Edition and limits.** Full computes from reviewer-confirmed structured inputs. Readable CAD or PDF and qualified drawing review support the input stage. Authorised personnel decide how to resolve outstanding evidence and release the quantities.
+
+Apply the project measurement basis. When adopted, map windows, screens and lights to RICS NRM 2 work section 23 and doors, shutters and hatches to work section 24. Apply the contract form, edition, Particular Conditions and written instructions to changes where the signed contract adopts FIDIC. Record scope and evidence under the tender package and governing procurement rules.
+
+## About WINDIA Skills
+
+**Turn engineering consultancy experience into reusable AI skills.**
+
+**Our origin.** The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Yun connects to Yundi, the name behind Windia, and Feng echoes the Chinese word for wind. Wind and the brand suffix IA form WINDIA.
+
+**Our mission.** Standardise repeatable quantity surveying tasks and produce results that another professional can trace and recalculate.
+
+**Our vision.** Share proven engineering consultancy workflows across China, Southeast Asia and the wider project community.
+
+**Our values.** Professional rigour, traceable evidence, reusable deliverables and cross-border collaboration guide our work.
+
+**Our identity.** The official geometric W and gold orbit form the WINDIA product mark. The visual system uses navy #204E80, deep navy #1D3B57 and gold #A0874F, with clear space around the mark and serif display headings.
+
+**Our team.** WINDIA Skills was developed by Wanzhonglong and WINDIA International Engineering Consulting. The team is led by a Member of the Royal Institution of Chartered Surveyors (MRICS) and supported by a quantity surveying and engineering consultancy group with more than 20 years of experience and over 6,000 projects for developers and manufacturers. Wanzhonglong operates in mainland China. The overseas headquarters is in Hong Kong and the Southeast Asia operations centre is in Thailand.
+
+**QS Intelligence.** Quantity surveying expertise, enabled by AI. Quantity Takeoff, BOQ and Cost Analysis are our core disciplines. Across the WINDIA portfolio, the capabilities span Quantity Takeoff, BOQ Generator, Material Estimation, Cost Analysis, Variation Tracking and Quantity Audit. We build standardised workflows for quantity surveyors, estimators and engineering consultants to connect drawings, measurement, BOQ preparation, cost planning and quantity review.
+
+The WINDIA roadmap covers bid levelling, contract risk, interim and final accounts, takeoff, rate build-ups, tender estimate checks, cost benchmarking and delivery standards. It includes China-Thailand measurement comparisons and Chinese-English-Thai BOQs. International workflows may use RICS NRM 2 and applicable FIDIC provisions where adopted. Watch or star the WINDIA Skills repository for updates.
+
+## Search keywords
+
+Door and Window Takeoff, Door Quantity Takeoff, Window Quantity Takeoff, Door and Window Schedule Review, Door Schedule Takeoff, Window Schedule Takeoff, Architectural Quantity Takeoff, Door and Window BOQ, Opening Schedule Reconciliation, Door Set Measurement, Window Area Calculation, Opening Area Takeoff, Door and Window Quantity Audit, Floor-by-Floor Takeoff, Drawing Revision Quantity Comparison, Door Schedule Excel, Construction Estimating, Quantity Surveying, RICS NRM 2, FIDIC, Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit
 
 Contact esofanwentao@gmail.com.
 
