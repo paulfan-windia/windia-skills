@@ -40,8 +40,8 @@
 | [WINDIA QS Civil Works Bid Levelling Tool (Full)](https://agensi.io/skills/windia-qs-civil-works-bid-levelling-tool-full) | 1.0.1 | USD 9.99 one-time | Agensi.io | Live | 2026-12-12 |
 | [WINDIA QS Metal Spot Price Evidence Tool (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/metal-spot-price-evidence-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-metal-spot-price-evidence-tool-lite) | 2026-12-12 |
 | [WINDIA QS Metal Spot Price Evidence Tool (Full)](https://agensi.io/skills/windia-qs-metal-spot-price-evidence-tool-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-12 |
-| [WINDIA QS Door & Window Takeoff and Review (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/door-window-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Pending Review](https://agensi.io/skills/windia-qs-door-window-takeoff-and-review-lite) | 2026-12-13 |
-| [WINDIA QS Door & Window Takeoff and Review (Full)](https://agensi.io/skills/windia-qs-door-window-takeoff-and-review-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Pending Review | 2026-12-13 |
+| [WINDIA QS Door & Window Takeoff and Review (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/door-window-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-door-window-takeoff-and-review-lite) | 2026-12-13 |
+| [WINDIA QS Door & Window Takeoff and Review (Full)](https://agensi.io/skills/windia-qs-door-window-takeoff-and-review-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-13 |
 
 Platform status and prices are recorded from the latest verified listing information. Planned and Pending Review entries are not live offers. Agensi product links are provided when verified; use the search terms below when needed.
 
