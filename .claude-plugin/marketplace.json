@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "WINDIA QS skills for quantity surveyors and tender teams",
-    "version": "1.1.0"
+    "version": "1.2.0"
   },
   "plugins": [
     {
@@ -354,6 +354,22 @@
         "TIN Volume Calculation",
         "Earthwork Quantity Review"
       ]
+    },
+    {
+      "name": "windia-cad-conversion-lite",
+      "version": "1.0.0",
+      "description": "Plan a DWG or DXF batch before takeoff. Draft an intake checklist, identify missing drawing revisions and outline the handover. No file conversion.",
+      "keywords": [
+        "cad-conversion",
+        "dwg-to-dxf",
+        "dxf-to-dwg",
+        "quantity-surveying",
+        "drawing-review",
+        "quantity-takeoff",
+        "boq",
+        "cost-analysis"
+      ],
+      "source": "./plugins/windia-cad-conversion-lite"
     }
   ]
 }
