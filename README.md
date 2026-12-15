@@ -1,10 +1,61 @@
 # WINDIA QS Toolkit
 
-**AI Tools for Quantity Surveyors** · [Browse the catalogue](CATALOG.md) · [Latest Lite guide](docs/cad-conversion-lite.md)
+**AI Tools for Quantity Surveyors** · [Browse the catalogue](CATALOG.md) · [CAD conversion guide](docs/cad-conversion-lite.md)
 
 <p align="center"><img src="assets/windia-qs-toolkit.png" alt="WINDIA Skills. Drawing dimensions linked to a bill of quantities." width="720" /></p>
 
 WINDIA QS Toolkit | AI Tools for Quantity Surveyors. Official WINDIA Skills hub from an MRICS-led engineering consultancy team. Lite skills use the MIT License where indicated. Enterprise and commercial Full editions are available separately on Agensi.io under the applicable purchase terms.
+
+## Door & Window BOQ Pricing Lite | WINDIA QS
+
+<img src="assets/door-window-boq-pricing-lite.png" alt="Door and Window BOQ Pricing Lite" width="300" />
+
+This is the free Lite edition. For the full workflow, calculation sheets, in-depth checks and project deliverables, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+
+[View the Lite guide](docs/door-window-boq-pricing-lite.md) · [Download ZIP](downloads/windia-door-window-boq-pricing-lite-1.0.0.zip) · [Download .skill](downloads/windia-door-window-boq-pricing-lite-1.0.0.skill) · [Lite on Agensi.io](https://agensi.io/skills/door-window-boq-pricing-lite-windia-qs) · [Full on Agensi.io](https://agensi.io/skills/door-window-boq-pricing-full-windia-qs)
+
+| Free Lite (GitHub) | Full (Agensi.io) |
+| --- | --- |
+| Scope questions and unpriced headings | Priced Excel BOQ and per-opening build-ups |
+| Blank example outline | Worked cases, source records and checks |
+| MIT License | Commercial purchase terms |
+
+**Organise door and window schedules into a draft BOQ outline and flag missing pricing inputs.**
+
+**Product line and stage.** BOQ pricing and cost planning for specialist tenders, after the drawing issue is agreed and before tender release or a budget revision.
+
+**Who it helps.** Quantity surveyors, estimators, glazing subcontractors, EPC teams, developers, owners, procurement staff and cost reviewers.
+
+**What to compare.** Match door and window marks on plans, schedules and shop drawings to tender items, details and supplier quotations.
+
+**What to check.** Look for conflicting counts and sizes, reused marks, mismatched units, missing hardware and gaps between supply and installation.
+
+**Deliverables.** A scope checklist, blank BOQ headings and a list of information to request. Full adds per-opening rates, a linked bill and a review record.
+
+**Scope and use.** Prepare or review tender budgets for fixed, opening and fire-rated windows, doors, combined units, louvres, grilles and agreed balustrades. Confirm curtain walling, controls and specialist tests separately. Design approval, bid awards and payment certification stay with authorised professionals.
+
+**Example.** Two buildings use mark W01. Set up separate schedule headings for each building and list the details the estimator still needs.
+
+## Search terms
+
+Door and Window Estimating, Door and Window BOQ Pricing, Door and Window Takeoff, Window Schedule Takeoff, Door Schedule Estimating, Unit Rate Build-Up, Glazing Estimating, Aluminium Window Pricing, Aluminum Window Estimating, Doors Frames and Hardware, Openings Estimating, Bill of Quantities, Tender Pricing, Quantity Surveying, RICS NRM 2, FIDIC, Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit.
+
+## Installation
+
+In Claude Code, run the following commands in order.
+
+```text
+/plugin marketplace add paulfan-windia/windia-skills
+/plugin install windia-door-window-boq-pricing-lite@windia-skills
+/windia-door-window-boq-pricing-lite:windia-door-window-boq-pricing-lite
+```
+
+For a compatible Skills importer, upload the ZIP or .skill file and enable the skill. If a host only accepts a directory, extract it and keep SKILL.md with its supporting files.
+
+[Find Full on Agensi.io](https://agensi.io/skills/door-window-boq-pricing-full-windia-qs) · Search for Windia QS.
+
+
+This is the free Lite edition. For the full workflow, calculation sheets, in-depth checks and project deliverables, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
 <!-- windia-vi-brand:begin -->
 ## The WINDIA Skills brand
@@ -179,6 +230,8 @@ This is the free Lite edition. For the full rules, working papers, detailed chec
 | [WINDIA QS Earthwork Cut and Fill Takeoff Tool (Full)](https://agensi.io/skills/windia-qs-earthwork-cut-and-fill-takeoff-tool-full) | 1.0.0 | USD 19.99 one-time | Agensi.io | Live | 2026-12-13 |
 | [DWG & DXF Batch Conversion Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/cad-conversion-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/dwg-dxf-batch-conversion-lite-windia-qs) | 2026-12-15 |
 | [DWG & DXF Batch Conversion Full &#124; WINDIA QS](https://agensi.io/skills/dwg-dxf-batch-conversion-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-15 |
+| [Door & Window BOQ Pricing Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/door-window-boq-pricing-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/door-window-boq-pricing-lite-windia-qs) | 2026-12-15 |
+| [Door & Window BOQ Pricing Full &#124; WINDIA QS](https://agensi.io/skills/door-window-boq-pricing-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-15 |
 
 <!-- WINDIA-CATALOG:END -->
 
