@@ -46,6 +46,8 @@
 | [WINDIA QS Earthwork Cut and Fill Takeoff Tool (Full)](https://agensi.io/skills/windia-qs-earthwork-cut-and-fill-takeoff-tool-full) | 1.0.0 | USD 19.99 one-time | Agensi.io | Live | 2026-12-13 |
 | [DWG & DXF Batch Conversion Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/cad-conversion-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/dwg-dxf-batch-conversion-lite-windia-qs) | 2026-12-15 |
 | [DWG & DXF Batch Conversion Full &#124; WINDIA QS](https://agensi.io/skills/dwg-dxf-batch-conversion-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-15 |
+| [Door & Window BOQ Pricing Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/door-window-boq-pricing-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/door-window-boq-pricing-lite-windia-qs) | 2026-12-15 |
+| [Door & Window BOQ Pricing Full &#124; WINDIA QS](https://agensi.io/skills/door-window-boq-pricing-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-15 |
 
 Platform status and prices are recorded from the latest verified listing information. Planned and Pending Review entries are not live offers. Agensi product links are provided when verified; use the search terms below when needed.
 
@@ -93,6 +95,8 @@ Platform status and prices are recorded from the latest verified listing informa
 - **WINDIA QS Earthwork Cut and Fill Takeoff Tool (Full)**: `WINDIA QS Earthwork Cut and Fill Takeoff Tool (Full)`
 - **DWG & DXF Batch Conversion Lite | WINDIA QS**: `DWG & DXF Batch Conversion Lite | WINDIA QS`
 - **DWG & DXF Batch Conversion Full | WINDIA QS**: `DWG & DXF Batch Conversion Full | WINDIA QS`
+- **Door & Window BOQ Pricing Lite | WINDIA QS**: `Door & Window BOQ Pricing Lite | WINDIA QS`
+- **Door & Window BOQ Pricing Full | WINDIA QS**: `Door & Window BOQ Pricing Full | WINDIA QS`
 
 ## Planned skills
 
@@ -841,6 +845,102 @@ Watch or star the windia-skills repository on GitHub for updates. Contact esofan
 #### Search terms
 
 DWG to DXF Converter, DXF to DWG Converter, Batch DWG to DXF Conversion, CAD Batch Conversion, DWG Version Converter, ASCII DXF Export, AutoCAD Drawing Conversion, ODA File Converter, CAD Drawing Validation, DWG to DXF for Quantity Takeoff, CAD Drawing Register, CAD File Version Compatibility, CAD Layer Verification, External Reference Check, Drawing Revision Control, CAD Takeoff Preparation, Construction Drawing Handover, Quantity Surveying, RICS NRM 2, FIDIC, Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit
+
+### Door & Window BOQ Pricing Lite | WINDIA QS
+
+This is the free Lite edition. For the full workflow, calculation sheets, in-depth checks and project deliverables, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+
+
+
+**Organise door and window schedules into a draft BOQ outline and flag missing pricing inputs.**
+
+**Product line and stage.** BOQ pricing and cost planning for specialist tenders, after the drawing issue is agreed and before tender release or a budget revision.
+
+**Who it helps.** Quantity surveyors, estimators, glazing subcontractors, EPC teams, developers, owners, procurement staff and cost reviewers.
+
+**What to compare.** Match door and window marks on plans, schedules and shop drawings to tender items, details and supplier quotations.
+
+**What to check.** Look for conflicting counts and sizes, reused marks, mismatched units, missing hardware and gaps between supply and installation.
+
+**Deliverables.** A scope checklist, blank BOQ headings and a list of information to request. Full adds per-opening rates, a linked bill and a review record.
+
+**Scope and use.** Prepare or review tender budgets for fixed, opening and fire-rated windows, doors, combined units, louvres, grilles and agreed balustrades. Confirm curtain walling, controls and specialist tests separately. Design approval, bid awards and payment certification stay with authorised professionals.
+
+**Example.** Two buildings use mark W01. Set up separate schedule headings for each building and list the details the estimator still needs.
+
+#### WINDIA QS Toolkit
+**AI Tools for Quantity Surveyors**
+
+**QS INTELLIGENCE** · Quantity Takeoff · BOQ · Cost Analysis
+
+We combine quantity surveying practice with AI. Across WINDIA Skills, Quantity Takeoff, BOQ Generator, Material Estimation, Cost Analysis, Variation Tracking and Quantity Audit connect drawings to bills, estimates and final account reviews.
+
+**Turn engineering consultancy experience into reusable AI skills.**
+
+The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Yun connects to Yundi. Feng echoes the Chinese word for wind. Wind and the suffix IA form WINDIA.
+
+**Mission.** Make professional judgements repeatable and calculations easy for a second reviewer to check.
+
+**Vision.** Share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide.
+
+**Values.** Professional rigour, traceable evidence, reusable deliverables and cross-border collaboration.
+
+**Identity.** The geometric W and gold orbit sit on white. Navy #204E80, deep navy #1D3B57 and gold #A0874F frame the drawings and schedules.
+
+An MRICS-led team develops WINDIA Skills. The engineering consultancy group behind it has more than 20 years of experience and has delivered QS and project management services on over 6,000 projects for leading developers and manufacturers. Wanzhonglong operates in mainland China, with the group's overseas headquarters in Hong Kong and Southeast Asia operations centre in Thailand.
+
+Our roadmap spans bid levelling, contract risk, interim and final accounts, AI takeoff, BOQ pricing and formatting, budget checks, cost benchmarking and practice management. Planned work includes Chinese and Thai measurement comparisons and BOQs in Chinese, English and Thai. International workflows apply RICS NRM 2 and FIDIC terms where adopted. Watch or star paulfan-windia/windia-skills on GitHub for updates.
+
+#### Search terms
+
+Door and Window Estimating, Door and Window BOQ Pricing, Door and Window Takeoff, Window Schedule Takeoff, Door Schedule Estimating, Unit Rate Build-Up, Glazing Estimating, Aluminium Window Pricing, Aluminum Window Estimating, Doors Frames and Hardware, Openings Estimating, Bill of Quantities, Tender Pricing, Quantity Surveying, RICS NRM 2, FIDIC, Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit.
+
+This is the free Lite edition. For the full workflow, calculation sheets, in-depth checks and project deliverables, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+
+### Door & Window BOQ Pricing Full | WINDIA QS
+
+**Build a priced BOQ from door and window schedules and trace each unit rate to drawings and quotes.**
+
+**Product line and stage.** BOQ pricing and cost planning for specialist tenders, after the drawing issue is agreed and before tender release or a budget revision.
+
+**Who it helps.** Quantity surveyors, estimators, glazing subcontractors, EPC teams, developers, owners, procurement staff and cost reviewers.
+
+**What to compare.** Match door and window marks on plans, schedules and shop drawings to tender items, details and supplier quotations.
+
+**What to check.** Look for conflicting counts and sizes, reused marks, mismatched units, missing hardware and gaps between supply and installation.
+
+**Deliverables.** A linked Excel BOQ, takeoff, component costs, unit rate build-ups, quotation sources, evidence and open queries. Includes three worked scenarios and an independent reconciliation script.
+
+**Scope and use.** Prepare or review tender budgets for fixed, opening and fire-rated windows, doors, combined units, louvres, grilles and agreed balustrades. Confirm curtain walling, controls and specialist tests separately. Design approval, bid awards and payment certification stay with authorised professionals.
+
+**Example.** Two buildings use W01 for different windows. The example prices 12 casements by number and 18 square metres of fixed glazing by area. A revised glass quote changes only those two lines. A separate review holds three unresolved items.
+
+#### WINDIA QS Toolkit
+**AI Tools for Quantity Surveyors**
+
+**QS INTELLIGENCE** · Quantity Takeoff · BOQ · Cost Analysis
+
+We combine quantity surveying practice with AI. Across WINDIA Skills, Quantity Takeoff, BOQ Generator, Material Estimation, Cost Analysis, Variation Tracking and Quantity Audit connect drawings to bills, estimates and final account reviews.
+
+**Turn engineering consultancy experience into reusable AI skills.**
+
+The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Yun connects to Yundi. Feng echoes the Chinese word for wind. Wind and the suffix IA form WINDIA.
+
+**Mission.** Make professional judgements repeatable and calculations easy for a second reviewer to check.
+
+**Vision.** Share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide.
+
+**Values.** Professional rigour, traceable evidence, reusable deliverables and cross-border collaboration.
+
+**Identity.** The geometric W and gold orbit sit on white. Navy #204E80, deep navy #1D3B57 and gold #A0874F frame the drawings and schedules.
+
+An MRICS-led team develops WINDIA Skills. The engineering consultancy group behind it has more than 20 years of experience and has delivered QS and project management services on over 6,000 projects for leading developers and manufacturers. Wanzhonglong operates in mainland China, with the group's overseas headquarters in Hong Kong and Southeast Asia operations centre in Thailand.
+
+Our roadmap spans bid levelling, contract risk, interim and final accounts, AI takeoff, BOQ pricing and formatting, budget checks, cost benchmarking and practice management. Planned work includes Chinese and Thai measurement comparisons and BOQs in Chinese, English and Thai. International workflows apply RICS NRM 2 and FIDIC terms where adopted. Watch or star paulfan-windia/windia-skills on GitHub for updates.
+
+#### Search terms
+
+Door and Window Estimating, Door and Window BOQ Pricing, Door and Window Takeoff, Window Schedule Takeoff, Door Schedule Estimating, Unit Rate Build-Up, Glazing Estimating, Aluminium Window Pricing, Aluminum Window Estimating, Doors Frames and Hardware, Openings Estimating, Bill of Quantities, Tender Pricing, Quantity Surveying, RICS NRM 2, FIDIC, Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit.
 
 ## Maintenance
 

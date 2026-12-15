@@ -1,0 +1,20 @@
+{
+  "name": "windia-door-window-boq-pricing-lite",
+  "version": "1.0.0",
+  "description": "Organise door and window schedules into a draft BOQ outline and flag missing pricing inputs.",
+  "keywords": [
+    "door-estimating",
+    "window-takeoff",
+    "boq-pricing",
+    "unit-rates",
+    "glazing",
+    "quantity-takeoff",
+    "boq",
+    "cost-analysis"
+  ],
+  "author": {
+    "name": "WINDIA",
+    "email": "esofanwentao@gmail.com"
+  },
+  "license": "MIT"
+}
