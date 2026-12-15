@@ -1,6 +1,6 @@
-# WINDIA product catalog
+# WINDIA QS Toolkit
 
-<p align="center"><img src="assets/windia-skill-logo.png" alt="WINDIA" width="180" /></p>
+<p align="center"><img src="assets/windia-qs-toolkit.png" alt="WINDIA" width="720" /></p>
 
 | Product | Version | Price | Distribution | Last verified status | Verified on |
 | --- | --- | --- | --- | --- | --- |
@@ -44,6 +44,8 @@
 | [WINDIA QS Door & Window Takeoff and Review (Full)](https://agensi.io/skills/windia-qs-door-window-takeoff-and-review-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-13 |
 | [WINDIA QS Earthwork Cut and Fill Takeoff Tool (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/earthwork-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-earthwork-cut-and-fill-takeoff-tool-lite) | 2026-12-13 |
 | [WINDIA QS Earthwork Cut and Fill Takeoff Tool (Full)](https://agensi.io/skills/windia-qs-earthwork-cut-and-fill-takeoff-tool-full) | 1.0.0 | USD 19.99 one-time | Agensi.io | Live | 2026-12-13 |
+| [DWG & DXF Batch Conversion Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/cad-conversion-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/dwg-dxf-batch-conversion-lite-windia-qs) | 2026-12-15 |
+| [DWG & DXF Batch Conversion Full &#124; WINDIA QS](https://agensi.io/skills/dwg-dxf-batch-conversion-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-15 |
 
 Platform status and prices are recorded from the latest verified listing information. Planned and Pending Review entries are not live offers. Agensi product links are provided when verified; use the search terms below when needed.
 
@@ -89,6 +91,8 @@ Platform status and prices are recorded from the latest verified listing informa
 - **WINDIA QS Door & Window Takeoff and Review (Full)**: `WINDIA QS Door & Window Takeoff and Review (Full)`
 - **WINDIA QS Earthwork Cut and Fill Takeoff Tool (Lite)**: `WINDIA QS Earthwork Cut and Fill Takeoff Tool (Lite)`
 - **WINDIA QS Earthwork Cut and Fill Takeoff Tool (Full)**: `WINDIA QS Earthwork Cut and Fill Takeoff Tool (Full)`
+- **DWG & DXF Batch Conversion Lite | WINDIA QS**: `DWG & DXF Batch Conversion Lite | WINDIA QS`
+- **DWG & DXF Batch Conversion Full | WINDIA QS**: `DWG & DXF Batch Conversion Full | WINDIA QS`
 
 ## Planned skills
 
@@ -707,6 +711,136 @@ The WINDIA roadmap covers bid levelling, contract risk, interim and final accoun
 Earthwork Takeoff, Cut and Fill Calculation, Earthwork Volume Calculation, Site Grading Takeoff, Excavation Quantity Takeoff, Cut and Fill Grid, TIN Volume Calculation, Earthwork Quantity Review, Survey Surface Comparison, Earthwork Quantity Spreadsheet, Earthwork CAD Overlay, Site Preparation BOQ, Earthwork Estimate, Digital Terrain Model, Existing and Proposed Ground Levels, Earthwork Volume Report, Civil Sitework Estimating, Quantity Surveying, RICS NRM 2, FIDIC, Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit
 
 Contact esofanwentao@gmail.com.
+
+### DWG & DXF Batch Conversion Lite | WINDIA QS
+
+This is the free Lite edition. For the complete version, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+
+**Plan your DWG and DXF conversion batch with a drawing checklist and a draft handover outline.**
+
+**Positioning**  
+Prepare drawings for takeoff. QS, CAD, EPC and owner teams can trace each drawing to its issue.
+
+**Project stage**  
+After receipt of the authorised drawing set and before quantity takeoff. Repeat the review when an addendum changes the issue.
+
+**Inputs and scope**  
+Supply drawing IDs, revisions, units and target version for architecture, structures, MEP, fit-out or landscape. Full needs local CAD files.
+
+**Standard deliverables**  
+An intake checklist, a draft batch outline, open questions and blank headings for the handover. Lite does not convert files, inspect geometry or issue an acceptance register.
+
+**What to compare**  
+Pair each source with its intended output by building, drawing number and revision.
+
+**What to check**  
+Confirm readability, target version, layers, model space, layouts and a known dimension. Flag missing references, substituted fonts and specialist objects. Lite outlines these questions. Full records file checks and the reviewer's findings.
+
+**How to use the result**  
+Prepare drawings for measurement. The appointed reviewer decides whether to release them. Design approval, quantity measurement, bid levelling and payment certification remain separate tasks.
+
+**Featured example**  
+Two buildings both have a drawing called A101. Give Lite the issue list. The draft plan keeps the buildings separate and asks which revision and target version the estimator needs. No CAD files are processed.
+
+#### WINDIA Skills
+
+**WINDIA QS Toolkit** · AI Tools for Quantity Surveyors
+
+**Turn engineering consultancy experience into reusable AI skills.**
+
+**Origin**  
+The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Yun connects to Yundi. Feng echoes the Chinese word for wind. Combining Wind with the suffix IA gives WINDIA.
+
+**Mission**  
+Standardise repeatable quantity surveying tasks and produce results that another professional can trace and recalculate.
+
+**Vision**  
+Share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide.
+
+**Values and identity**  
+Professional rigour, traceable evidence, reusable deliverables and cross-border collaboration guide our work. The geometric W and gold orbit identify WINDIA Skills. The visual system pairs navy #204E80 and deep navy #1D3B57 with gold #A0874F, a clear white field around the mark and serif headings.
+
+**QS INTELLIGENCE**  
+Quantity Takeoff · BOQ · Cost Analysis
+
+WINDIA combines AI with the practical judgement of quantity surveyors and cost engineers. Across our portfolio, teams connect drawings to measurement, bills of quantities, pricing, changes and final account review. Our six capabilities are Quantity Takeoff, BOQ Generator, Material Estimation, Cost Analysis, Variation Tracking and Quantity Audit.
+
+**Our team**  
+A Member of the Royal Institution of Chartered Surveyors (MRICS) leads the team. Our consultancy group has more than 20 years of experience and has provided engineering consultancy and project management on over 6,000 projects for leading developers and manufacturers. Wanzhonglong operates in mainland China. Our overseas headquarters is in Hong Kong and our Southeast Asia operations centre is in Thailand.
+
+**Coming next**  
+We are developing tools for construction, property, commercial and manufacturing teams. Plans cover bid levelling, contract risk, interim payments and final accounts, AI takeoff, BOQ pricing, tender estimate checks, cost benchmarking, business management and consistent BOQ layouts. We plan to compare Chinese and Thai measurement practices and support BOQs in Chinese, English and Thai. Where adopted, RICS NRM 2 guides measurement and the applicable FIDIC conditions govern variation and payment reviews. Our aim is to trace every quantity, rate and finding to evidence.
+
+Watch or star the windia-skills repository on GitHub for updates. Contact esofanwentao@gmail.com.
+
+#### Search terms
+
+DWG to DXF Converter, DXF to DWG Converter, Batch DWG to DXF Conversion, CAD Batch Conversion, DWG Version Converter, ASCII DXF Export, AutoCAD Drawing Conversion, ODA File Converter, CAD Drawing Validation, DWG to DXF for Quantity Takeoff, CAD Drawing Register, CAD File Version Compatibility, CAD Layer Verification, External Reference Check, Drawing Revision Control, CAD Takeoff Preparation, Construction Drawing Handover, Quantity Surveying, RICS NRM 2, FIDIC, Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit
+
+This is the free Lite edition. For the complete version, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+
+### DWG & DXF Batch Conversion Full | WINDIA QS
+
+**Convert DWG and DXF files in batches and trace each output to its source drawing before takeoff.**
+
+**Positioning**  
+Prepare drawings for takeoff. QS, CAD, EPC and owner teams can trace each drawing to its issue.
+
+**Project stage**  
+After receipt of the authorised drawing set and before quantity takeoff. Repeat the review when an addendum changes the issue.
+
+**Inputs and scope**  
+Supply drawing IDs, revisions, units and target version for architecture, structures, MEP, fit-out or landscape. Full needs local CAD files.
+
+**Standard deliverables**  
+DWG or ASCII DXF copies, a per-file conversion register, a review worksheet, an exceptions report and a handover status for each drawing. Includes local scripts, scenario templates and a reproducible worked example.
+
+**What to compare**  
+Pair each source with its intended output by building, drawing number and revision.
+
+**What to check**  
+Confirm readability, target version, layers, model space, layouts and a known dimension. Flag missing references, substituted fonts and specialist objects. Lite outlines these questions. Full records file checks and the reviewer's findings.
+
+**How to use the result**  
+Prepare drawings for measurement. The appointed reviewer decides whether to release them. Design approval, quantity measurement, bid levelling and payment certification remain separate tasks.
+
+**Featured example**  
+An estimator needs ASCII DXF files for takeoff. In the included test, a 4,000 by 2,500 mm bay travels from DXF to DWG and back. Six checks cover units, entity count, outline, vertices, text and label position. A reviewer still needs to confirm the drawing in CAD and the receiving application.
+
+#### WINDIA Skills
+
+**WINDIA QS Toolkit** · AI Tools for Quantity Surveyors
+
+**Turn engineering consultancy experience into reusable AI skills.**
+
+**Origin**  
+The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Yun connects to Yundi. Feng echoes the Chinese word for wind. Combining Wind with the suffix IA gives WINDIA.
+
+**Mission**  
+Standardise repeatable quantity surveying tasks and produce results that another professional can trace and recalculate.
+
+**Vision**  
+Share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide.
+
+**Values and identity**  
+Professional rigour, traceable evidence, reusable deliverables and cross-border collaboration guide our work. The geometric W and gold orbit identify WINDIA Skills. The visual system pairs navy #204E80 and deep navy #1D3B57 with gold #A0874F, a clear white field around the mark and serif headings.
+
+**QS INTELLIGENCE**  
+Quantity Takeoff · BOQ · Cost Analysis
+
+WINDIA combines AI with the practical judgement of quantity surveyors and cost engineers. Across our portfolio, teams connect drawings to measurement, bills of quantities, pricing, changes and final account review. Our six capabilities are Quantity Takeoff, BOQ Generator, Material Estimation, Cost Analysis, Variation Tracking and Quantity Audit.
+
+**Our team**  
+A Member of the Royal Institution of Chartered Surveyors (MRICS) leads the team. Our consultancy group has more than 20 years of experience and has provided engineering consultancy and project management on over 6,000 projects for leading developers and manufacturers. Wanzhonglong operates in mainland China. Our overseas headquarters is in Hong Kong and our Southeast Asia operations centre is in Thailand.
+
+**Coming next**  
+We are developing tools for construction, property, commercial and manufacturing teams. Plans cover bid levelling, contract risk, interim payments and final accounts, AI takeoff, BOQ pricing, tender estimate checks, cost benchmarking, business management and consistent BOQ layouts. We plan to compare Chinese and Thai measurement practices and support BOQs in Chinese, English and Thai. Where adopted, RICS NRM 2 guides measurement and the applicable FIDIC conditions govern variation and payment reviews. Our aim is to trace every quantity, rate and finding to evidence.
+
+Watch or star the windia-skills repository on GitHub for updates. Contact esofanwentao@gmail.com.
+
+#### Search terms
+
+DWG to DXF Converter, DXF to DWG Converter, Batch DWG to DXF Conversion, CAD Batch Conversion, DWG Version Converter, ASCII DXF Export, AutoCAD Drawing Conversion, ODA File Converter, CAD Drawing Validation, DWG to DXF for Quantity Takeoff, CAD Drawing Register, CAD File Version Compatibility, CAD Layer Verification, External Reference Check, Drawing Revision Control, CAD Takeoff Preparation, Construction Drawing Handover, Quantity Surveying, RICS NRM 2, FIDIC, Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit
 
 ## Maintenance
 
