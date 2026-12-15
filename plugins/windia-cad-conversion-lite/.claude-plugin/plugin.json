@@ -1,0 +1,20 @@
+{
+  "name": "windia-cad-conversion-lite",
+  "version": "1.0.0",
+  "description": "Plan a DWG or DXF batch before takeoff. Draft an intake checklist, identify missing drawing revisions and outline the handover. No file conversion.",
+  "keywords": [
+    "cad-conversion",
+    "dwg-to-dxf",
+    "dxf-to-dwg",
+    "quantity-surveying",
+    "drawing-review",
+    "quantity-takeoff",
+    "boq",
+    "cost-analysis"
+  ],
+  "author": {
+    "name": "WINDIA",
+    "email": "esofanwentao@gmail.com"
+  },
+  "license": "MIT"
+}

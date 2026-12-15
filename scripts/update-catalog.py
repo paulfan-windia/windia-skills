@@ -12,7 +12,7 @@ rows = []
 for product in data["products"]:
     assert product["id"] not in ids
     ids.add(product["id"])
-    assert product["name"].startswith("WINDIA ")
+    assert product["name"].startswith("WINDIA ") or product["name"].endswith(" | WINDIA QS")
     assert isinstance(product["price_usd"], (int, float)) and product["price_usd"] >= 0
     assert re.fullmatch(r"\d{4}-\d{2}-\d{2}", product["verified_on"])
     assert product["status"] in {"Live", "Available", "Pending Review", "Planned", "Retired"}
@@ -23,14 +23,15 @@ for product in data["products"]:
     availability = product['status']
     if product.get('agensi_status') and product.get('agensi_url') and 'GitHub' in product['platform']:
         availability += f" on GitHub / [Agensi: {product['agensi_status']}]({product['agensi_url']})"
-    rows.append(f"| [{product['name']}]({product['url']}) | {version} | {price} | {product['platform']} | {availability} | {product['verified_on']} |")
+    display_name = product["name"].replace("|", "&#124;")
+    rows.append(f"| [{display_name}]({product['url']}) | {version} | {price} | {product['platform']} | {availability} | {product['verified_on']} |")
 table = "\n".join([
     "| Product | Version | Price | Distribution | Last verified status | Verified on |",
     "| --- | --- | --- | --- | --- | --- |", *rows,
 ])
 notice = "Platform status and prices are recorded from the latest verified listing information. Planned and Pending Review entries are not live offers. Agensi product links are provided when verified; use the search terms below when needed."
 searches = "\n".join(f"- **{p['name']}**: `{p['search_term']}`" for p in data["products"] if "Agensi" in p["platform"])
-catalog = f"# WINDIA product catalog\n\n<p align=\"center\"><img src=\"assets/windia-skill-logo.png\" alt=\"WINDIA\" width=\"180\" /></p>\n\n{table}\n\n{notice}\n\n## Agensi search terms\n\n{searches}\n\n## Planned skills\n\n" + "\n".join(f"- {x}" for x in data["roadmap"]) + "\n\nRoadmap items are planned products, not current released capabilities.\n\n## Maintenance\n\nThe source of truth is [catalog/products.json](catalog/products.json). After a listing is checked, update its price, version, status and verified date there. The catalog workflow regenerates this page and the README table. It does not query Agensi or assume that a pending listing has been approved.\n\nContact esofanwentao@gmail.com.\n"
+catalog = f"# WINDIA QS Toolkit\n\n<p align=\"center\"><img src=\"assets/windia-qs-toolkit.png\" alt=\"WINDIA\" width=\"720\" /></p>\n\n{table}\n\n{notice}\n\n## Agensi search terms\n\n{searches}\n\n## Planned skills\n\n" + "\n".join(f"- {x}" for x in data["roadmap"]) + "\n\nRoadmap items are planned products, not current released capabilities.\n\n## Maintenance\n\nThe source of truth is [catalog/products.json](catalog/products.json). After a listing is checked, update its price, version, status and verified date there. The catalog workflow regenerates this page and the README table. It does not query Agensi or assume that a pending listing has been approved.\n\nContact esofanwentao@gmail.com.\n"
 # Render extended product descriptions recorded in the brand matrix.
 profiles = "\n\n".join(
     f"### {product['name']}\n\n{product['about'].strip()}"
