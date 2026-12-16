@@ -299,6 +299,8 @@ This is the free Lite edition. For the full rules, working papers, detailed chec
 | [Door & Window BOQ Pricing Full &#124; WINDIA QS](https://agensi.io/skills/door-window-boq-pricing-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-15 |
 | [Rebar Price Adjustment Review Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/rebar-price-review-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/rebar-price-adjustment-review-lite-windia-qs) | 2026-12-16 |
 | [Rebar Price Adjustment Review Full &#124; WINDIA QS](https://agensi.io/skills/rebar-price-adjustment-review-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-16 |
+| [Paving Stone Yield & Waste Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/paving-stone-yield-waste-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/paving-stone-yield-waste-lite-windia-qs) | 2026-12-16 |
+| [Paving Stone Yield & Waste Full &#124; WINDIA QS](https://agensi.io/skills/paving-stone-yield-waste-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-16 |
 
 <!-- WINDIA-CATALOG:END -->
 

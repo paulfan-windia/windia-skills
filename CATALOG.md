@@ -50,6 +50,8 @@
 | [Door & Window BOQ Pricing Full &#124; WINDIA QS](https://agensi.io/skills/door-window-boq-pricing-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-15 |
 | [Rebar Price Adjustment Review Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/rebar-price-review-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/rebar-price-adjustment-review-lite-windia-qs) | 2026-12-16 |
 | [Rebar Price Adjustment Review Full &#124; WINDIA QS](https://agensi.io/skills/rebar-price-adjustment-review-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-16 |
+| [Paving Stone Yield & Waste Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/paving-stone-yield-waste-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/paving-stone-yield-waste-lite-windia-qs) | 2026-12-16 |
+| [Paving Stone Yield & Waste Full &#124; WINDIA QS](https://agensi.io/skills/paving-stone-yield-waste-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-16 |
 
 Platform status and prices are recorded from the latest verified listing information. Planned and Pending Review entries are not live offers. Agensi product links are provided when verified; use the search terms below when needed.
 
@@ -101,6 +103,8 @@ Platform status and prices are recorded from the latest verified listing informa
 - **Door & Window BOQ Pricing Full | WINDIA QS**: `Door & Window BOQ Pricing Full | WINDIA QS`
 - **Rebar Price Adjustment Review Lite | WINDIA QS**: `Rebar Price Adjustment Review Lite | WINDIA QS`
 - **Rebar Price Adjustment Review Full | WINDIA QS**: `Rebar Price Adjustment Review Full | WINDIA QS`
+- **Paving Stone Yield & Waste Lite | WINDIA QS**: `Paving Stone Yield & Waste Lite | WINDIA QS`
+- **Paving Stone Yield & Waste Full | WINDIA QS**: `Paving Stone Yield & Waste Full | WINDIA QS`
 
 ## Planned skills
 
@@ -1019,6 +1023,96 @@ Watch or star paulfan-windia/windia-skills on GitHub for updates. Contact esofan
 
 #### Search terms
 Rebar Price Adjustment · Reinforcing Steel Cost Adjustment · Rebar Price Verification · Steel Price Escalation · Material Price Adjustment · Steel Price Fluctuations · Rebar Rate Comparison · Reinforcement Price Schedule · Steel Mill Price Review · Construction Cost Escalation · Interim Valuation · Contract Price Adjustment · FIDIC Price Adjustment · RICS NRM 2 · Quantity Surveying · Quantity Takeoff · BOQ · Cost Analysis · BOQ Generator · Material Estimation · Variation Tracking · Quantity Audit
+
+### Paving Stone Yield & Waste Lite | WINDIA QS
+
+This is the free Lite edition. For the full workflow, calculation sheets, in-depth checks and project deliverables, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+
+
+
+**Prepare a paving review outline and flag missing slab layouts, dimensions and supplier records.**
+
+**Know what becomes paving and what remains after cutting.** This tool helps quantity surveyors, estimators, client teams and EPC buyers review irregular paving and stone stair treads before tender pricing or ordering.
+
+**Comparison.** Check the supplier return against finished piece details, stock records and cutting layouts for the same stone, finish, thickness and revision.
+
+**Judgement.** Distinguish yield from waste. Identify shared slabs, uncertain shapes and unsupported differences. Use the review to clarify material allowances and tender budgets.
+
+**Deliverable.** A scope note, empty item headings and document requests. Draft outline only. Calculations, detailed checks, workbooks and issue records require Full.
+
+**Example.** A supplier labels a column "loss". Prepare a list of queries about its meaning, drawing revision and cutting plan. Leave the results empty.
+
+#### WINDIA QS Toolkit
+**AI Tools for Quantity Surveyors**
+
+**QS INTELLIGENCE** · Quantity Takeoff · BOQ · Cost Analysis
+
+We combine quantity surveying practice with AI. Across WINDIA Skills, Quantity Takeoff, BOQ Generator, Material Estimation, Cost Analysis, Variation Tracking and Quantity Audit connect drawings to bills, estimates and final account reviews.
+
+**Turn engineering consultancy experience into reusable AI skills.**
+
+The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Yun connects to Yundi. Feng echoes the Chinese word for wind. Wind and the suffix IA form WINDIA.
+
+**Mission.** Make professional judgements repeatable and calculations easy for a second reviewer to check.
+
+**Vision.** Share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide.
+
+**Values.** Professional rigour, traceable evidence, reusable deliverables and cross-border collaboration.
+
+**Identity.** The geometric W and gold orbit sit on white. Navy #204E80, deep navy #1D3B57 and gold #A0874F frame the drawings and schedules.
+
+An MRICS-led team develops WINDIA Skills. The engineering consultancy group behind it has more than 20 years of experience and has delivered QS and project management services on over 6,000 projects for leading developers and manufacturers. Wanzhonglong operates in mainland China, with the group's overseas headquarters in Hong Kong and Southeast Asia operations centre in Thailand.
+
+Our roadmap spans bid levelling, contract risk, interim and final accounts, AI takeoff, BOQ pricing and formatting, budget checks, cost benchmarking and practice management. Planned work includes Chinese and Thai measurement comparisons and BOQs in Chinese, English and Thai. International workflows apply RICS NRM 2 and FIDIC terms where adopted. Watch or star paulfan-windia/windia-skills on GitHub for updates.
+
+#### Search terms
+
+Paving Stone Waste Calculator, Stone Slab Yield Calculator, Paving Slab Wastage, Stone Cutting Loss, Natural Stone Paving Takeoff, Stone Slab Utilisation, Stone Slab Utilization, Granite Stair Treads, Irregular Paving Slabs, Cutting Layout Review, Hardscape Estimating, Slab Offcuts, Material Waste Allowance, Quantity Surveying, RICS NRM 2, FIDIC, Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit.
+
+[Find Full on Agensi.io](https://agensi.io/skills/paving-stone-yield-waste-full-windia-qs)
+
+This is the free Lite edition. For the full workflow, calculation sheets, in-depth checks and project deliverables, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+
+### Paving Stone Yield & Waste Full | WINDIA QS
+
+**Calculate slab yield and cutting waste and trace supplier variances in an Excel review workbook.**
+
+**Know what becomes paving and what remains after cutting.** This tool helps quantity surveyors, estimators, client teams and EPC buyers review irregular paving and stone stair treads before tender pricing or ordering.
+
+**Comparison.** Check the supplier return against finished piece details, stock records and cutting layouts for the same stone, finish, thickness and revision.
+
+**Judgement.** Distinguish yield from waste. Identify shared slabs, uncertain shapes and unsupported differences. Use the review to clarify material allowances and tender budgets.
+
+**Deliverable.** Seven Excel sheets covering totals, cutting lots, pieces, stock, claims, evidence and unresolved actions. Use verified dimensions and cutting plans. Geometry, fabrication feasibility, tender awards and payment certification require independent approval.
+
+**Example.** Two tread sizes share one slab. Count the slab once, reconcile the reported waste and see how a second sheet changes the result. A separate five-item case shows where rounding hides differences.
+
+#### WINDIA QS Toolkit
+**AI Tools for Quantity Surveyors**
+
+**QS INTELLIGENCE** · Quantity Takeoff · BOQ · Cost Analysis
+
+We combine quantity surveying practice with AI. Across WINDIA Skills, Quantity Takeoff, BOQ Generator, Material Estimation, Cost Analysis, Variation Tracking and Quantity Audit connect drawings to bills, estimates and final account reviews.
+
+**Turn engineering consultancy experience into reusable AI skills.**
+
+The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Yun connects to Yundi. Feng echoes the Chinese word for wind. Wind and the suffix IA form WINDIA.
+
+**Mission.** Make professional judgements repeatable and calculations easy for a second reviewer to check.
+
+**Vision.** Share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide.
+
+**Values.** Professional rigour, traceable evidence, reusable deliverables and cross-border collaboration.
+
+**Identity.** The geometric W and gold orbit sit on white. Navy #204E80, deep navy #1D3B57 and gold #A0874F frame the drawings and schedules.
+
+An MRICS-led team develops WINDIA Skills. The engineering consultancy group behind it has more than 20 years of experience and has delivered QS and project management services on over 6,000 projects for leading developers and manufacturers. Wanzhonglong operates in mainland China, with the group's overseas headquarters in Hong Kong and Southeast Asia operations centre in Thailand.
+
+Our roadmap spans bid levelling, contract risk, interim and final accounts, AI takeoff, BOQ pricing and formatting, budget checks, cost benchmarking and practice management. Planned work includes Chinese and Thai measurement comparisons and BOQs in Chinese, English and Thai. International workflows apply RICS NRM 2 and FIDIC terms where adopted. Watch or star paulfan-windia/windia-skills on GitHub for updates.
+
+#### Search terms
+
+Paving Stone Waste Calculator, Stone Slab Yield Calculator, Paving Slab Wastage, Stone Cutting Loss, Natural Stone Paving Takeoff, Stone Slab Utilisation, Stone Slab Utilization, Granite Stair Treads, Irregular Paving Slabs, Cutting Layout Review, Hardscape Estimating, Slab Offcuts, Material Waste Allowance, Quantity Surveying, RICS NRM 2, FIDIC, Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit.
 
 ## Maintenance
 
