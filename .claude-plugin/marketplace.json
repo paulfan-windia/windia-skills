@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "WINDIA QS skills for quantity surveyors and tender teams",
-    "version": "1.4.0"
+    "version": "1.5.0"
   },
   "plugins": [
     {
@@ -402,6 +402,22 @@
         "quantity-takeoff"
       ],
       "source": "./plugins/windia-rebar-price-review-lite"
+    },
+    {
+      "name": "windia-paving-stone-yield-waste-lite",
+      "version": "1.0.0",
+      "description": "Prepare a paving review outline and flag missing slab layouts, dimensions and supplier records.",
+      "keywords": [
+        "stone-paving",
+        "slab-yield",
+        "cutting-waste",
+        "hardscape-estimating",
+        "material-estimation",
+        "quantity-takeoff",
+        "boq",
+        "cost-analysis"
+      ],
+      "source": "./plugins/windia-paving-stone-yield-waste-lite"
     }
   ]
 }
