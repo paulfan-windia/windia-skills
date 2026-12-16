@@ -48,6 +48,8 @@
 | [DWG & DXF Batch Conversion Full &#124; WINDIA QS](https://agensi.io/skills/dwg-dxf-batch-conversion-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-15 |
 | [Door & Window BOQ Pricing Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/door-window-boq-pricing-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/door-window-boq-pricing-lite-windia-qs) | 2026-12-15 |
 | [Door & Window BOQ Pricing Full &#124; WINDIA QS](https://agensi.io/skills/door-window-boq-pricing-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-15 |
+| [Rebar Price Adjustment Review Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/rebar-price-review-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/rebar-price-adjustment-review-lite-windia-qs) | 2026-12-16 |
+| [Rebar Price Adjustment Review Full &#124; WINDIA QS](https://agensi.io/skills/rebar-price-adjustment-review-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-16 |
 
 Platform status and prices are recorded from the latest verified listing information. Planned and Pending Review entries are not live offers. Agensi product links are provided when verified; use the search terms below when needed.
 
@@ -97,6 +99,8 @@ Platform status and prices are recorded from the latest verified listing informa
 - **DWG & DXF Batch Conversion Full | WINDIA QS**: `DWG & DXF Batch Conversion Full | WINDIA QS`
 - **Door & Window BOQ Pricing Lite | WINDIA QS**: `Door & Window BOQ Pricing Lite | WINDIA QS`
 - **Door & Window BOQ Pricing Full | WINDIA QS**: `Door & Window BOQ Pricing Full | WINDIA QS`
+- **Rebar Price Adjustment Review Lite | WINDIA QS**: `Rebar Price Adjustment Review Lite | WINDIA QS`
+- **Rebar Price Adjustment Review Full | WINDIA QS**: `Rebar Price Adjustment Review Full | WINDIA QS`
 
 ## Planned skills
 
@@ -941,6 +945,80 @@ Our roadmap spans bid levelling, contract risk, interim and final accounts, AI t
 #### Search terms
 
 Door and Window Estimating, Door and Window BOQ Pricing, Door and Window Takeoff, Window Schedule Takeoff, Door Schedule Estimating, Unit Rate Build-Up, Glazing Estimating, Aluminium Window Pricing, Aluminum Window Estimating, Doors Frames and Hardware, Openings Estimating, Bill of Quantities, Tender Pricing, Quantity Surveying, RICS NRM 2, FIDIC, Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit.
+
+### Rebar Price Adjustment Review Lite | WINDIA QS
+
+This is the free Lite edition. For full calculations, checks and deliverables, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+
+
+
+**Trace each rebar rate back to the right market bulletin and contract clause.**
+
+**Purpose and stage.** Review the reference prices used for an interim valuation during construction, after the pricing period closes and before the adjustment is calculated.
+
+**What to compare.** Match the contract schedule and the contractor's return to authorised market bulletins for the same location, release time, mill, grade, diameter, tax and delivery basis.
+
+**What to decide.** List questions about dates, mill substitutions and deductions. Only Full checks individual rates.
+
+**Scope and use.** For quantity surveyors, cost consultants, EPC and owner teams, procurement staff and cost-data reviewers on contracts that specify published steel prices. Use the findings to query a rate before valuation. Base rates, risk thresholds, payable quantities, index multipliers, payment entitlement and certification remain separate.
+
+**Deliverables.** Lite creates an unpriced review outline, an input checklist and open questions. Full adds the complete rate schedule, source register, formula workbook and worked cases.
+
+**Featured case.** A contractor submits a monthly steel return. Outline the dates, products and evidence to request before reviewing the rates.
+
+#### WINDIA QS Toolkit
+AI Tools for Quantity Surveyors
+
+**QS INTELLIGENCE | Quantity Takeoff · BOQ · Cost Analysis**
+
+WINDIA brings AI to the work of quantity surveyors, cost engineers and engineering consultants. Across the range, teams can extract quantities from drawings, prepare bills of quantities, estimate materials, analyse costs, track variations and audit quantities through final account review.
+
+The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Our mission is to turn engineering consultancy experience into reusable AI skills. Our vision is to share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide. We value professional judgement, traceable evidence and accountable review.
+
+A team led by a chartered surveyor (MRICS) develops WINDIA. The consultancy group behind it has over 20 years of experience and has provided cost consultancy and project management on more than 6,000 projects for leading developers and manufacturers. Wanzhonglong operates in mainland China. Hong Kong is the overseas headquarters and Thailand is the Southeast Asia operations centre.
+
+Our roadmap covers bid levelling, contract risk, interim and final accounts, AI-assisted takeoff and pricing, estimate checks and cost benchmarking for building, property, commercial and manufacturing projects. We plan to compare Chinese and Thai measurement approaches, prepare BOQs in English, Chinese and Thai, and improve practice management and reporting. The aim is to trace quantities, rates and findings through each review, including RICS NRM 2 measurement and FIDIC variation and payment reviews where agreed.
+
+Watch or star paulfan-windia/windia-skills on GitHub for updates. Contact esofanwentao@gmail.com.
+
+#### Search terms
+Rebar Price Adjustment · Reinforcing Steel Cost Adjustment · Rebar Price Verification · Steel Price Escalation · Material Price Adjustment · Steel Price Fluctuations · Rebar Rate Comparison · Reinforcement Price Schedule · Steel Mill Price Review · Construction Cost Escalation · Interim Valuation · Contract Price Adjustment · FIDIC Price Adjustment · RICS NRM 2 · Quantity Surveying · Quantity Takeoff · BOQ · Cost Analysis · BOQ Generator · Material Estimation · Variation Tracking · Quantity Audit
+
+This is the free Lite edition. For full calculations, checks and deliverables, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+
+### Rebar Price Adjustment Review Full | WINDIA QS
+
+**Trace each rebar rate back to the right market bulletin and contract clause.**
+
+**Purpose and stage.** Review the reference prices used for an interim valuation during construction, after the pricing period closes and before the adjustment is calculated.
+
+**What to compare.** Match the contract schedule and the contractor's return to authorised market bulletins for the same location, release time, mill, grade, diameter, tax and delivery basis.
+
+**What to decide.** Identify unsupported date changes, mill substitutions, duplicate deductions and differences between submitted and reviewed rates.
+
+**Scope and use.** For quantity surveyors, cost consultants, EPC and owner teams, procurement staff and cost-data reviewers on contracts that specify published steel prices. Use the findings to query a rate before valuation. Base rates, risk thresholds, payable quantities, index multipliers, payment entitlement and certification remain separate.
+
+**Deliverables.** Full delivers a formula-linked Excel price schedule, row-level variances, publication and mill records, an exception log, six CSV exports and three worked examples.
+
+**Featured case.** A scheduled bulletin is missing. Check the closure record and trace a substitute mill quote to explain a USD 2/t difference in the monthly return.
+
+#### WINDIA QS Toolkit
+AI Tools for Quantity Surveyors
+
+**QS INTELLIGENCE | Quantity Takeoff · BOQ · Cost Analysis**
+
+WINDIA brings AI to the work of quantity surveyors, cost engineers and engineering consultants. Across the range, teams can extract quantities from drawings, prepare bills of quantities, estimate materials, analyse costs, track variations and audit quantities through final account review.
+
+The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Our mission is to turn engineering consultancy experience into reusable AI skills. Our vision is to share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide. We value professional judgement, traceable evidence and accountable review.
+
+A team led by a chartered surveyor (MRICS) develops WINDIA. The consultancy group behind it has over 20 years of experience and has provided cost consultancy and project management on more than 6,000 projects for leading developers and manufacturers. Wanzhonglong operates in mainland China. Hong Kong is the overseas headquarters and Thailand is the Southeast Asia operations centre.
+
+Our roadmap covers bid levelling, contract risk, interim and final accounts, AI-assisted takeoff and pricing, estimate checks and cost benchmarking for building, property, commercial and manufacturing projects. We plan to compare Chinese and Thai measurement approaches, prepare BOQs in English, Chinese and Thai, and improve practice management and reporting. The aim is to trace quantities, rates and findings through each review, including RICS NRM 2 measurement and FIDIC variation and payment reviews where agreed.
+
+Watch or star paulfan-windia/windia-skills on GitHub for updates. Contact esofanwentao@gmail.com.
+
+#### Search terms
+Rebar Price Adjustment · Reinforcing Steel Cost Adjustment · Rebar Price Verification · Steel Price Escalation · Material Price Adjustment · Steel Price Fluctuations · Rebar Rate Comparison · Reinforcement Price Schedule · Steel Mill Price Review · Construction Cost Escalation · Interim Valuation · Contract Price Adjustment · FIDIC Price Adjustment · RICS NRM 2 · Quantity Surveying · Quantity Takeoff · BOQ · Cost Analysis · BOQ Generator · Material Estimation · Variation Tracking · Quantity Audit
 
 ## Maintenance
 
