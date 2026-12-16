@@ -1,0 +1,20 @@
+{
+  "name": "windia-rebar-price-review-lite",
+  "description": "Set up a rebar price review with a draft schedule and a checklist of missing contract inputs.",
+  "version": "1.0.0",
+  "keywords": [
+    "rebar-pricing",
+    "price-adjustment",
+    "construction-costs",
+    "quantity-surveying",
+    "interim-valuation",
+    "boq",
+    "cost-analysis",
+    "quantity-takeoff"
+  ],
+  "author": {
+    "name": "WINDIA",
+    "email": "esofanwentao@gmail.com"
+  },
+  "license": "MIT"
+}
