@@ -1,0 +1,21 @@
+{
+  "name": "windia-door-window-grid-takeoff-lite",
+  "version": "1.0.0",
+  "description": "Set up a door and window takeoff by floor, outline grid references and list missing drawings before measurement.",
+  "keywords": [
+    "door-takeoff",
+    "window-takeoff",
+    "quantity-surveying",
+    "drawing-review",
+    "schedule-check",
+    "gridlines",
+    "quantity-takeoff",
+    "boq",
+    "cost-analysis"
+  ],
+  "author": {
+    "name": "WINDIA",
+    "email": "esofanwentao@gmail.com"
+  },
+  "license": "MIT"
+}
