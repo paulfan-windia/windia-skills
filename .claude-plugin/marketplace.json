@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "WINDIA QS skills for quantity surveyors and tender teams",
-    "version": "1.3.0"
+    "version": "1.4.0"
   },
   "plugins": [
     {
@@ -386,6 +386,22 @@
         "cost-analysis"
       ],
       "source": "./plugins/windia-door-window-boq-pricing-lite"
+    },
+    {
+      "name": "windia-rebar-price-review-lite",
+      "description": "Set up a rebar price review with a draft schedule and a checklist of missing contract inputs.",
+      "version": "1.0.0",
+      "keywords": [
+        "rebar-pricing",
+        "price-adjustment",
+        "construction-costs",
+        "quantity-surveying",
+        "interim-valuation",
+        "boq",
+        "cost-analysis",
+        "quantity-takeoff"
+      ],
+      "source": "./plugins/windia-rebar-price-review-lite"
     }
   ]
 }
