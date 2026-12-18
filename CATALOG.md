@@ -54,6 +54,8 @@
 | [Paving Stone Yield & Waste Full &#124; WINDIA QS](https://agensi.io/skills/paving-stone-yield-waste-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-16 |
 | [Door & Window Takeoff + Grid Checks Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/door-window-grid-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/door-window-takeoff-grid-checks-lite-windia-qs) | 2026-12-16 |
 | [Door & Window Takeoff + Grid Checks Full &#124; WINDIA QS](https://agensi.io/skills/door-window-takeoff-grid-checks-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-16 |
+| [Site Variation Review Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/site-variation-review-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/site-variation-review-lite-windia-qs) | 2026-12-18 |
+| [Site Variation Review Full &#124; WINDIA QS](https://agensi.io/skills/site-variation-review-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-18 |
 
 Platform status and prices are recorded from the latest verified listing information. Planned and Pending Review entries are not live offers. Agensi product links are provided when verified; use the search terms below when needed.
 
@@ -109,6 +111,8 @@ Platform status and prices are recorded from the latest verified listing informa
 - **Paving Stone Yield & Waste Full | WINDIA QS**: `Paving Stone Yield & Waste Full | WINDIA QS`
 - **Door & Window Takeoff + Grid Checks Lite | WINDIA QS**: `Door & Window Takeoff + Grid Checks Lite | WINDIA QS`
 - **Door & Window Takeoff + Grid Checks Full | WINDIA QS**: `Door & Window Takeoff + Grid Checks Full | WINDIA QS`
+- **Site Variation Review Lite | WINDIA QS**: `Site Variation Review Lite | WINDIA QS`
+- **Site Variation Review Full | WINDIA QS**: `Site Variation Review Full | WINDIA QS`
 
 ## Planned skills
 
@@ -1209,6 +1213,108 @@ Our roadmap spans bid levelling, contract risk, interim and final accounts, AI t
 #### Search terms
 
 Door and Window Takeoff, Door Schedule Takeoff, Window Schedule Takeoff, Door and Window Schedule Reconciliation, Opening Count, Plan vs Schedule Check, Gridline Reference, Door and Window Quantity Takeoff, Opening Area Calculation, Architectural Plan Takeoff, Division 08 Openings, Door and Window Quantity Surveying, Excel Takeoff Sheet, Warehouse Takeoff, RICS NRM 2, FIDIC, Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit.
+
+### Site Variation Review Lite | WINDIA QS
+
+<img src="assets/site-variation-review-lite.png" alt="Check quantities and contract rates" width="300" />
+
+[Installation guide](docs/site-variation-review-lite.md) · [Lite on Agensi.io](https://agensi.io/skills/site-variation-review-lite-windia-qs) · [Full on Agensi.io](https://agensi.io/skills/site-variation-review-full-windia-qs)
+
+This is the free Lite edition. For the full workflow, calculations, checks and deliverables, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+
+**Prepare a review outline and identify missing site records and contract rates.**
+
+**Trace the quantity to the site record and the rate to the contract.**
+
+**When to use it** · After the contractor submits a variation or change order and before the first assessment goes for approval. For quantity surveyors, owner teams, cost consultants and EPC contractors reviewing instructed changes, including removal, refitting and material reuse.
+
+**What to compare** · The claim, joint site measurements, authorised instructions, BOQ rates and any approved new prices.
+
+**What to check** · Do the quantities cover the same work? Does the rate already include labour or materials? What evidence is missing?
+
+**What you receive** · A scope note, blank review headings and questions for the site team. Lite supplies an outline only. Calculations, detailed checks and project deliverables require Full.
+
+**Scope** · Use the review for clarification and interim valuation. Apply RICS NRM 2 or FIDIC provisions only where adopted. The skill cannot instruct work or authorise payment.
+
+**Example** · A contractor submits a pipework change. List the records needed to distinguish removal, refitting and new supply. Leave all values and conclusions blank.
+
+#### WINDIA QS Toolkit
+
+**AI Tools for Quantity Surveyors**
+
+**QS INTELLIGENCE** · Quantity Takeoff · BOQ · Cost Analysis
+
+WINDIA brings AI to quantity surveying. Our tools connect drawings, measurement, bills and final accounts through Quantity Takeoff, BOQ Generator, Material Estimation, Cost Analysis, Variation Tracking and Quantity Audit.
+
+**Turn engineering consultancy experience into reusable AI skills.**
+
+The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Yun connects to Yundi. Feng evokes wind. The name pairs Wind with the suffix IA.
+
+**Mission** · Help teams repeat sound engineering workflows and check the reasoning behind each decision.
+
+**Vision** · Share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide.
+
+**Values** · Professional rigour, traceable evidence, reusable work and cross-border collaboration.
+
+**Identity** · A blue W and gold orbit identify WINDIA Skills. The magnifying glass brings the evidence for each task into focus.
+
+An MRICS-led team develops WINDIA Skills. Backed by over 20 years of practice, our group has delivered QS and project management services on more than 6,000 projects for leading developers and manufacturers. Wanzhonglong operates in mainland China. Our overseas headquarters are in Hong Kong and our Southeast Asia operations centre is in Thailand.
+
+We are developing tools for bid levelling, contract risk, interim and final accounts, AI takeoff, BOQ pricing and formatting, budget checks, cost benchmarking and practice management. Plans include Chinese and Thai measurement comparisons and BOQs in Chinese, English and Thai. Watch or star paulfan-windia/windia-skills on GitHub for updates.
+
+#### Search terms
+
+Site Variation Review, Construction Change Order Review, Variation Valuation, Change Order Pricing, Site Measurement Records, Contract Rate Verification, BOQ Reconciliation, Duplicate Cost Check, Daywork Sheets, Material Reuse, Variation Register, Quantity Surveying, RICS NRM 2, FIDIC Variations, Quantity Takeoff, BOQ, BOQ Generator, Material Estimation, Cost Analysis, Variation Tracking, Quantity Audit.
+
+[Find Full on Agensi.io](https://agensi.io/skills/site-variation-review-full-windia-qs)
+
+This is the free Lite edition. For the full workflow, calculations, checks and deliverables, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+
+### Site Variation Review Full | WINDIA QS
+
+**Compare signed site measurements with the claim and explain each cost adjustment in Excel.**
+
+**Trace the quantity to the site record and the rate to the contract.**
+
+**When to use it** · After the contractor submits a variation or change order and before the first assessment goes for approval. For quantity surveyors, owner teams, cost consultants and EPC contractors reviewing instructed changes, including removal, refitting and material reuse.
+
+**What to compare** · The claim, joint site measurements, authorised instructions, BOQ rates and any approved new prices.
+
+**What to check** · Do the quantities cover the same work? Does the rate already include labour or materials? What evidence is missing?
+
+**What you receive** · A six-sheet Excel review, a written assessment and a JSON record linking decisions to source documents. Use checked inputs, one currency and one tax basis per run. An authorised reviewer must decide entitlement and certify payment.
+
+**Scope** · Use the review for clarification and interim valuation. Apply RICS NRM 2 or FIDIC provisions only where adopted. The skill cannot instruct work or authorise payment.
+
+**Example** · In this synthetic case a crew diverts a fire main. Separating reused pipe and checking the removal rate brings the illustrative claim from USD 3,481.76 to USD 3,147.15 including tax.
+
+#### WINDIA QS Toolkit
+
+**AI Tools for Quantity Surveyors**
+
+**QS INTELLIGENCE** · Quantity Takeoff · BOQ · Cost Analysis
+
+WINDIA brings AI to quantity surveying. Our tools connect drawings, measurement, bills and final accounts through Quantity Takeoff, BOQ Generator, Material Estimation, Cost Analysis, Variation Tracking and Quantity Audit.
+
+**Turn engineering consultancy experience into reusable AI skills.**
+
+The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Yun connects to Yundi. Feng evokes wind. The name pairs Wind with the suffix IA.
+
+**Mission** · Help teams repeat sound engineering workflows and check the reasoning behind each decision.
+
+**Vision** · Share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide.
+
+**Values** · Professional rigour, traceable evidence, reusable work and cross-border collaboration.
+
+**Identity** · A blue W and gold orbit identify WINDIA Skills. The magnifying glass brings the evidence for each task into focus.
+
+An MRICS-led team develops WINDIA Skills. Backed by over 20 years of practice, our group has delivered QS and project management services on more than 6,000 projects for leading developers and manufacturers. Wanzhonglong operates in mainland China. Our overseas headquarters are in Hong Kong and our Southeast Asia operations centre is in Thailand.
+
+We are developing tools for bid levelling, contract risk, interim and final accounts, AI takeoff, BOQ pricing and formatting, budget checks, cost benchmarking and practice management. Plans include Chinese and Thai measurement comparisons and BOQs in Chinese, English and Thai. Watch or star paulfan-windia/windia-skills on GitHub for updates.
+
+#### Search terms
+
+Site Variation Review, Construction Change Order Review, Variation Valuation, Change Order Pricing, Site Measurement Records, Contract Rate Verification, BOQ Reconciliation, Duplicate Cost Check, Daywork Sheets, Material Reuse, Variation Register, Quantity Surveying, RICS NRM 2, FIDIC Variations, Quantity Takeoff, BOQ, BOQ Generator, Material Estimation, Cost Analysis, Variation Tracking, Quantity Audit.
 
 ## Maintenance
 
