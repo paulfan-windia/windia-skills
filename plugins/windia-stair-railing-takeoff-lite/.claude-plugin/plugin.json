@@ -1,0 +1,20 @@
+{
+  "name": "windia-stair-railing-takeoff-lite",
+  "version": "1.0.0",
+  "description": "Outline a stair railing takeoff by flight and landing and flag missing drawings.",
+  "keywords": [
+    "stair-railing-takeoff",
+    "handrail-takeoff",
+    "quantity-surveying",
+    "construction-estimating",
+    "quantity-takeoff",
+    "boq",
+    "quantity-audit",
+    "business-operations"
+  ],
+  "author": {
+    "name": "WINDIA",
+    "email": "esofanwentao@gmail.com"
+  },
+  "license": "MIT"
+}
