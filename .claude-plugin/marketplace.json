@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "WINDIA QS skills for quantity surveyors and tender teams",
-    "version": "1.6.0"
+    "version": "1.7.0"
   },
   "plugins": [
     {
@@ -435,6 +435,22 @@
         "cost-analysis"
       ],
       "source": "./plugins/windia-door-window-grid-takeoff-lite"
+    },
+    {
+      "name": "windia-site-variation-review-lite",
+      "version": "1.0.0",
+      "description": "Outline a site variation review and flag missing measurement records, rate schedules and approvals.",
+      "keywords": [
+        "site-variations",
+        "change-orders",
+        "variation-valuation",
+        "quantity-surveying",
+        "contract-rates",
+        "boq",
+        "cost-analysis",
+        "quantity-audit"
+      ],
+      "source": "./plugins/windia-site-variation-review-lite"
     }
   ]
 }
