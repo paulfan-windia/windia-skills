@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "WINDIA QS skills for quantity surveyors and tender teams",
-    "version": "1.7.0"
+    "version": "1.8.0"
   },
   "plugins": [
     {
@@ -451,6 +451,22 @@
         "quantity-audit"
       ],
       "source": "./plugins/windia-site-variation-review-lite"
+    },
+    {
+      "name": "windia-stair-railing-takeoff-lite",
+      "version": "1.0.0",
+      "description": "Outline a stair railing takeoff by flight and landing and flag missing drawings.",
+      "keywords": [
+        "stair-railing-takeoff",
+        "handrail-takeoff",
+        "quantity-surveying",
+        "construction-estimating",
+        "quantity-takeoff",
+        "boq",
+        "quantity-audit",
+        "business-operations"
+      ],
+      "source": "./plugins/windia-stair-railing-takeoff-lite"
     }
   ]
 }
