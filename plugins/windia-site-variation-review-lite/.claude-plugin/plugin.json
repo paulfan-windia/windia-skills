@@ -1,0 +1,20 @@
+{
+  "name": "windia-site-variation-review-lite",
+  "version": "1.0.0",
+  "description": "Outline a site variation review and flag missing measurement records, rate schedules and approvals.",
+  "keywords": [
+    "site-variations",
+    "change-orders",
+    "variation-valuation",
+    "quantity-surveying",
+    "contract-rates",
+    "boq",
+    "cost-analysis",
+    "quantity-audit"
+  ],
+  "author": {
+    "name": "WINDIA",
+    "email": "esofanwentao@gmail.com"
+  },
+  "license": "MIT"
+}
