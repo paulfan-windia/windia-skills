@@ -1,18 +1,15 @@
-# Synthetic sales-centre intake example
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
-This is the free WINDIA Lite edition. For the complete measurement rules, working papers, validation and tender deliverables, search Agensi.io for **WINDIA QS HVAC Takeoff & Tender BOQ Tool (Full)** (WINDIA QS). Contact esofanwentao@gmail.com.
+# Sample outline · Sales centre
 
-### Preliminary tender takeoff brief
+The tender plan is revision B. The schedule is undated. Ask the designer to confirm the effective schedule and the scope of the external riser.
 
-**Project:** Synthetic developer sales centre. **Purpose:** Prepare a scoped HVAC takeoff brief and a BOQ structure for the QS.
-
-| Review area | What to record | Decision before takeoff |
+| Deliverable | Preliminary entry | Open question |
 | --- | --- | --- |
-| Drawings | HVAC plan revision B and corresponding equipment schedule | Confirm that the tender clarification did not supersede either drawing. |
-| VRF routes | Indoor and outdoor units, refrigerant services and approved system boundaries | Ask the designer to confirm whether the outside riser is in this package. |
-| Ventilation | Ductwork, fresh-air pipe and supply diffusers | Request the agreed method for describing size changes and separate fittings. |
-| Condensate | Pipework, route and connection boundary | Ask who takes responsibility for the receiving drainage connection. |
+| Tender BOQ | VRF units and connections | Who supplies the outdoor unit? |
+| CAD Markup | Plan B, reception | Which side of the riser is included? |
+| 3D Review | Ceiling services | Are the terminal levels confirmed? |
 
-Draft BOQ headings: equipment, refrigerant pipework, condensate drainage, ductwork, supply terminals, fresh-air services, and tender qualifications. Reference placeholders: drawing ID, revision, zone, trade boundary and review status. Quantity fields remain blank, and the reviewer records the missing information before selecting the final takeoff boundary.
+All measurement fields remain blank.
 
-This is the free WINDIA Lite edition. For the complete measurement rules, working papers, validation and tender deliverables, search Agensi.io for **WINDIA QS HVAC Takeoff & Tender BOQ Tool (Full)** (WINDIA QS). Contact esofanwentao@gmail.com.
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.

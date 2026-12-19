@@ -6,6 +6,76 @@
 
 WINDIA QS Toolkit | AI Tools for Quantity Surveyors. Official WINDIA Skills hub from an MRICS-led engineering consultancy team. Lite skills use the MIT License where indicated. Enterprise and commercial Full editions are available separately on Agensi.io under the applicable purchase terms.
 
+## HVAC Quantity Takeoff Lite | WINDIA QS
+
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+
+<img src="assets/hvac-takeoff-lite.png" width="350" alt="HVAC Quantity Takeoff">
+
+[Lite guide](docs/hvac-takeoff-lite.md) · [Lite ZIP](https://github.com/paulfan-windia/windia-skills/raw/refs/heads/main/downloads/hvac-takeoff/windia-hvac-takeoff-lite-1.1.0.zip) · [.skill](https://github.com/paulfan-windia/windia-skills/raw/refs/heads/main/downloads/hvac-takeoff/windia-hvac-takeoff-lite-1.1.0.skill) · [Agensi Lite](https://agensi.io/skills/hvac-quantity-takeoff-lite-windia-qs) · [Full on Agensi.io](https://agensi.io/skills/hvac-quantity-takeoff-full-windia-qs) · [Watch the demonstration](https://www.youtube.com/watch?v=lW782f8rFrg)
+
+### About this skill
+
+**WINDIA QS Toolkit · AI Tools for Quantity Surveyors**
+
+**Turn DXF drawings into a tender BOQ.** Follow a duct run from the drawing to the bill and back.
+
+**When to use it.** During pre-tender measurement, after drawing revisions and package boundaries are agreed and before the invitation to bid. For mechanical estimators, quantity surveyors, consultants, EPC contractors, owner and developer teams, procurement leads, benchmark librarians and reviewers.
+
+**What to compare.** Check plans against equipment schedules, addenda, zone boundaries and the agreed measurement basis. Look for missing specifications, overlapping scope and inconsistent routes or counts. Use the result to prepare and review the HVAC tender package.
+
+**Scope.** VRF equipment, refrigerant lines, condensate drains, rectangular ductwork, air terminals and fresh air in offices, retail, lobbies, clubhouses and show units. Other trades, system design, bid levelling and final payment certification are outside scope. Apply RICS NRM 2 only when adopted. Check FIDIC provisions against the selected form, edition and Particular Conditions.
+
+**Three outputs in Lite**
+
+- **Tender BOQ** — draft headings and blank quantity fields for the bill of quantities.
+- **CAD Markup** — a drawing list and a brief for the annotations to request.
+- **3D Review** — a checklist of zones, services and questions for a review meeting.
+
+**Example.** A sales centre has a revised plan and an undated equipment schedule. Lite asks which issue governs and lists the missing riser boundary. It leaves the quantities blank.
+
+Measured quantities, calculation sheets, annotated DXF files, the interactive model and the complete audit trail require Full. Lite is available under the MIT License on GitHub.
+
+**QS INTELLIGENCE · Quantity Takeoff · BOQ · Cost Analysis**
+
+WINDIA brings AI to quantity surveying practice. Its tools connect drawings, takeoff, bills of quantities and final account review. Across the range, teams can extract quantities, generate BOQs, estimate materials, analyse costs, track variations and audit quantities.
+
+The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Our mission is to turn engineering consultancy experience into reusable AI skills. We aim to share proven workflows across China, Southeast Asia and worldwide. We value accuracy, transparent evidence and professional accountability.
+
+A member of the Royal Institution of Chartered Surveyors (MRICS) leads our team. Our consultancy group has over 20 years of experience and has delivered cost consultancy and project management services on more than 6,000 projects for leading developers and manufacturers. Wanzhonglong operates in mainland China, with international headquarters in Hong Kong and a Southeast Asia operations centre in Thailand.
+
+Our roadmap spans construction, property, commercial and manufacturing projects. It includes bid levelling, contract risk, interim and final accounts, AI takeoff and pricing, budget checks, benchmarking, Chinese and Thai measurement comparisons, and BOQs in Chinese, English and Thai. We are developing practice management and BOQ formatting tools, with traceable quantities, rates and review decisions. Watch or star paulfan-windia/windia-skills on GitHub for updates.
+
+**HVAC search terms** · HVAC Quantity Takeoff, HVAC Tender BOQ, Ductwork Takeoff, Mechanical Takeoff, DXF Takeoff, HVAC Bill of Quantities, VRF Piping Takeoff, Refrigerant Pipe Takeoff, HVAC Estimating, MEP Takeoff, Air Terminal Schedule, CAD Markup, 3D Review, Quantity Surveying, RICS NRM 2, FIDIC
+
+**Toolkit keywords** · Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit
+
+Contact esofanwentao@gmail.com.
+
+| Free Lite (GitHub) | Full (Agensi.io) |
+| --- | --- |
+| Tender BOQ outline | Editable Excel BOQ and calculation sheets |
+| CAD Markup brief | Annotated DXF with source IDs |
+| 3D Review checklist | Offline interactive review and evidence register |
+| Blank example and scope questions | Two worked projects and release checks |
+
+### Install Lite
+
+In Claude Code, enter these commands one at a time.
+
+```text
+/plugin marketplace add paulfan-windia/windia-skills
+/plugin install windia-hvac-takeoff-lite@windia-skills
+```
+
+Start a new session and select the HVAC skill from the slash menu, or ask for an HVAC tender outline. In a client with custom skill uploads, import the ZIP in its Skills settings. Use the .skill copy only where that extension is supported.
+
+**Try this prompt**
+
+> Prepare a scope brief for an office VRF tender. List missing revisions and owner-supplied items, then draft Tender BOQ headings, a CAD Markup brief and a 3D Review checklist. Leave quantities blank.
+
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+
 ## Stair Railing Takeoff Lite | WINDIA QS
 
 This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
@@ -579,8 +649,8 @@ This is the free Lite edition. For the full rules, working papers, detailed chec
 | [WINDIA QS Construction Bid Comparison Tool (Full)](https://agensi.io/skills/windia-qs-construction-bid-comparison-tool-full) | 1.0.0 | USD 19.99 one-time | Agensi.io | Live | 2026-11-21 |
 | [WINDIA QS Piling Final Account Review Tool (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/piling-final-account-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-piling-final-account-review-tool-lite) | 2026-11-25 |
 | [WINDIA QS Piling Final Account Review Tool (Full)](https://agensi.io/skills/windia-qs-piling-final-account-review-tool-full) | 1.0.0 | USD 19.99 one-time | Agensi.io | Live | 2026-11-25 |
-| [WINDIA QS AI HVAC Quantity Takeoff Tool (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/hvac-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://www.agensi.io/skills/windia-qs-ai-hvac-quantity-takeoff-tool-lite) | 2026-11-26 |
-| [WINDIA QS AI HVAC Quantity Takeoff Tool (Full)](https://www.agensi.io/skills/windia-qs-ai-hvac-quantity-takeoff-tool-full) | 1.0.0 | USD 29.99 one-time | Agensi.io | Live | 2026-11-26 |
+| [HVAC Quantity Takeoff Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/hvac-takeoff-lite.md) | 1.1.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/hvac-quantity-takeoff-lite-windia-qs) | 2026-12-20 |
+| [HVAC Quantity Takeoff Full &#124; WINDIA QS](https://agensi.io/skills/hvac-quantity-takeoff-full-windia-qs) | 1.1.0 | USD 29.99 one-time | Agensi.io | Live | 2026-12-20 |
 | [WINDIA QS Construction Progress Payment Review Tool (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/progress-payment-review-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-construction-progress-payment-review-tool-lite) | 2026-11-26 |
 | [WINDIA QS Construction Progress Payment Review Tool (Full)](https://agensi.io/skills/windia-qs-construction-progress-payment-review-tool-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-11-26 |
 | [WINDIA QS Common-Area Takeoff & BOQ Tool (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/common-area-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-common-area-takeoff-boq-tool-lite) | 2026-11-27 |
@@ -750,19 +820,6 @@ The Lite edition is released under the MIT License. The commercial Full edition 
 ```
 
 [ZIP](downloads/progress-payment-review/windia-progress-payment-review-lite-1.0.0.zip) · [.skill](downloads/progress-payment-review/windia-progress-payment-review-lite-1.0.0.skill) · [Agensi Lite](https://agensi.io/skills/windia-qs-construction-progress-payment-review-tool-lite) · [Full edition on Agensi.io](https://agensi.io/skills/windia-qs-construction-progress-payment-review-tool-full) · [Lite product README](docs/progress-payment-review-lite.md).
-
-## Install HVAC Takeoff Lite
-
-**WINDIA QS AI HVAC Quantity Takeoff Tool (Lite)** is free and open source. Prepare a drawing register, scope questions and BOQ outline for an HVAC bid.
-
-The Lite edition is released under the [MIT License](plugins/windia-hvac-takeoff-lite/skills/windia-hvac-takeoff-lite/LICENSE). The commercial Full edition is available separately on Agensi.io under its applicable purchase terms.
-
-```text
-/plugin marketplace add paulfan-windia/windia-skills
-/plugin install windia-hvac-takeoff-lite@windia-skills
-```
-
-[Lite product README](docs/hvac-takeoff-lite.md) · [Download ZIP](downloads/hvac-takeoff/windia-hvac-takeoff-lite-1.0.0.zip) · [.skill installer](downloads/hvac-takeoff/windia-hvac-takeoff-lite-1.0.0.skill) · [Lite on Agensi.io](https://www.agensi.io/skills/windia-qs-ai-hvac-quantity-takeoff-tool-lite) (Live) · [Full on Agensi.io](https://www.agensi.io/skills/windia-qs-ai-hvac-quantity-takeoff-tool-full) (Live).
 
 ## Install Piling Final Account Review Lite
 
