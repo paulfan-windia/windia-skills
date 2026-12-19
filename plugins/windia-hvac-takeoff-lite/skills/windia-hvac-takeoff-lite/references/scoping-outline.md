@@ -1,14 +1,23 @@
-# HVAC tender setup
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
-This is the free WINDIA Lite edition. For the complete measurement rules, working papers, validation and tender deliverables, search Agensi.io for **WINDIA QS HVAC Takeoff & Tender BOQ Tool (Full)** (WINDIA QS). Contact esofanwentao@gmail.com.
+## How to use Lite
 
-| Area | Starting point | Useful question |
-| --- | --- | --- |
-| Drawing register | Title, number, revision, discipline, approval | Which revision controls this tender? |
-| Scope | Zones, suites or floors, services and exclusions | Which work is owner-supplied or by other trades? |
-| Schedule | Equipment, terminal IDs, pipe and duct tags | Which clarifications are still open? |
-| BOQ setup | Description, package, unit placeholder, drawing reference, notes | Who approves the scope and measurement basis? |
+1. List the files the client has supplied. Record missing revisions, equipment schedules and addenda.
+2. Agree which zones and services the tender covers. Keep owner-supplied items and other trades separate.
+3. Draft the three outlines below. Ask for the missing information and identify who can resolve each question.
 
-Before takeoff, list the inputs and uncertainties that require review. Use the terms quantity takeoff, bill of quantities (BOQ), CAD drawing register and scope clarification. Record whether the project adopts a RICS measurement method or a FIDIC contract form. Bid leveling concerns comparing contractor bids after submissions.
+| Tender BOQ heading | Zone | Specification reference | Unit | Quantity |
+| --- | --- | --- | --- | --- |
+| VRF equipment | | | | |
+| Refrigerant pipework | | | | |
+| Condensate drainage | | | | |
+| Ductwork and terminals | | | | |
+| Fresh air | | | | |
 
-This is the free WINDIA Lite edition. For the complete measurement rules, working papers, validation and tender deliverables, search Agensi.io for **WINDIA QS HVAC Takeoff & Tender BOQ Tool (Full)** (WINDIA QS). Contact esofanwentao@gmail.com.
+**CAD Markup brief** — drawing and revision / area to annotate / service / open question.
+
+**3D Review checklist** — floor / zone / item to inspect / information requested / reviewer.
+
+BOQ means bill of quantities. RICS NRM 2 is a detailed measurement reference where adopted. FIDIC forms provide contract conditions. Bid levelling compares submitted bids at a later stage.
+
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
