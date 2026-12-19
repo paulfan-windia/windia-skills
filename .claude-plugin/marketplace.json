@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "WINDIA QS skills for quantity surveyors and tender teams",
-    "version": "1.8.0"
+    "version": "1.8.1"
   },
   "plugins": [
     {
@@ -73,19 +73,18 @@
     {
       "name": "windia-hvac-takeoff-lite",
       "source": "./plugins/windia-hvac-takeoff-lite",
-      "description": "WINDIA QS AI HVAC Quantity Takeoff Tool (Lite). Plan HVAC quantity takeoff from DXF/CAD drawings and outline the VRF tender BOQ. The Lite edition is released under the MIT License. The commercial Full edition is available separately on Agensi.io under its applicable purchase terms.",
-      "version": "1.0.0",
+      "description": "Plan an HVAC tender from DXF drawings. Draft a BOQ outline, a CAD markup brief and a 3D review checklist with quantities left blank.",
+      "version": "1.1.0",
       "keywords": [
+        "hvac-takeoff",
+        "tender-boq",
+        "ductwork",
         "quantity-takeoff",
-        "hvac",
-        "boq",
         "dxf",
         "vrf",
-        "cad",
-        "mep",
-        "cost-estimation",
-        "quantity-surveying",
-        "tender"
+        "cad-markup",
+        "3d-review",
+        "quantity-surveying"
       ]
     },
     {
