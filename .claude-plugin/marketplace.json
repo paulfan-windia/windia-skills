@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "WINDIA QS skills for quantity surveyors and tender teams",
-    "version": "1.8.1"
+    "version": "1.9.0"
   },
   "plugins": [
     {
@@ -466,6 +466,22 @@
         "business-operations"
       ],
       "source": "./plugins/windia-stair-railing-takeoff-lite"
+    },
+    {
+      "name": "windia-construction-cost-platform-agent-lite",
+      "version": "1.0.2",
+      "description": "Outline a project cost register and list the records needed to track payments and fees.",
+      "keywords": [
+        "project-cost-tracking",
+        "quantity-surveying",
+        "construction-cost-management",
+        "progress-payments",
+        "fee-tracking",
+        "variation-tracking",
+        "boq",
+        "business-operations"
+      ],
+      "source": "./plugins/windia-construction-cost-platform-agent-lite"
     }
   ]
 }
