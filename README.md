@@ -695,6 +695,8 @@ This is the free Lite edition. For the full rules, working papers, detailed chec
 | [Site Variation Review Full &#124; WINDIA QS](https://agensi.io/skills/site-variation-review-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-18 |
 | [Stair Railing Takeoff Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/stair-railing-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/stair-railing-takeoff-lite-windia-qs) | 2026-12-19 |
 | [Stair Railing Takeoff Full &#124; WINDIA QS](https://agensi.io/skills/stair-railing-takeoff-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-19 |
+| [Construction Cost Platform AI Agent Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/construction-cost-platform-agent-lite.md) | 1.0.2 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/construction-cost-platform-ai-agent-lite-windia-qs) | 2026-12-20 |
+| [Construction Cost Platform AI Agent Full &#124; WINDIA QS](https://agensi.io/skills/construction-cost-platform-ai-agent-full-windia-qs) | 1.0.2 | USD 19.99 one-time | Agensi.io | Live | 2026-12-20 |
 
 <!-- WINDIA-CATALOG:END -->
 
