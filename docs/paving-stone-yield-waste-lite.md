@@ -1,10 +1,10 @@
-This is the free Lite edition. For the full workflow, calculation sheets, in-depth checks and project deliverables, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+**This is the free Lite edition.** [Get Full on Agensi.io](https://agensi.io/skills/paving-stone-yield-waste-full-windia-qs) for the Excel workbook, worked examples and detailed checks. Search for Windia QS on Agensi.io or contact [esofanwentao@gmail.com](mailto:esofanwentao@gmail.com).
 
 # Paving Stone Yield & Waste Lite | WINDIA QS
 
-<img src="../assets/paving-stone-yield-waste-lite.png" alt="Stone treads, slab cutting plan and offcuts" width="340" />
+<img src="../assets/paving-stone-yield-waste-lite.png" alt="Stone steps, a slab cutting layout and highlighted offcuts" width="340" />
 
-[Download ZIP](../downloads/windia-paving-stone-yield-waste-lite-1.0.0.zip) · [Download .skill](../downloads/windia-paving-stone-yield-waste-lite-1.0.0.skill) · [Lite on Agensi.io](https://agensi.io/skills/paving-stone-yield-waste-lite-windia-qs) · [Full on Agensi.io](https://agensi.io/skills/paving-stone-yield-waste-full-windia-qs)
+[Download ZIP](https://github.com/paulfan-windia/windia-skills/raw/refs/heads/main/downloads/windia-paving-stone-yield-waste-lite-1.0.1.zip) · [Download .skill](https://github.com/paulfan-windia/windia-skills/raw/refs/heads/main/downloads/windia-paving-stone-yield-waste-lite-1.0.1.skill) · [Lite on Agensi.io](https://agensi.io/skills/paving-stone-yield-waste-lite-windia-qs)
 
 | Free Lite (GitHub) | Full (Agensi.io) |
 | --- | --- |
@@ -14,17 +14,17 @@ This is the free Lite edition. For the full workflow, calculation sheets, in-dep
 
 ## About this skill
 
-**Prepare a paving review outline and flag missing slab layouts, dimensions and supplier records.**
+**Check which records are missing before you price or order paving stone.**
 
-**Know what becomes paving and what remains after cutting.** This tool helps quantity surveyors, estimators, client teams and EPC buyers review irregular paving and stone stair treads before tender pricing or ordering.
+A supplier reports “waste” for a curved path and a set of stone steps. Which drawing revision did they use? Do the treads share a slab? Lite turns the gaps in the submission into questions for the supplier.
 
-**Comparison.** Check the supplier return against finished piece details, stock records and cutting layouts for the same stone, finish, thickness and revision.
+**When to use it.** Quantity surveyors, estimators, EPC buyers and client teams can use Lite before tender pricing or procurement of irregular paving and stone stair treads.
 
-**Judgement.** Distinguish yield from waste. Identify shared slabs, uncertain shapes and unsupported differences. Use the review to clarify material allowances and tender budgets.
+**What to compare.** List the supplier’s return, finished piece details, stock records and cutting layouts by location, stone type, finish, thickness and drawing revision.
 
-**Deliverable.** A scope note, empty item headings and document requests. Draft outline only. Calculations, detailed checks, workbooks and issue records require Full.
+**What to clarify.** Ask whether “waste” means cutting loss or a purchasing allowance. Flag missing layouts, shared slabs and unclear dimensions for review.
 
-**Example.** A supplier labels a column "loss". Prepare a list of queries about its meaning, drawing revision and cutting plan. Leave the results empty.
+**What you get.** A scope note, a blank review table and a list of missing records. Use them to request evidence before agreeing a material allowance. Full provides the calculations, variance checks and traceable Excel review.
 
 ## WINDIA QS Toolkit
 **AI Tools for Quantity Surveyors**
@@ -55,6 +55,8 @@ Paving Stone Waste Calculator, Stone Slab Yield Calculator, Paving Slab Wastage,
 
 ## Installation
 
+GitHub Lite 1.0.1 · MIT License
+
 In Claude Code, enter these commands in order.
 
 ```text
@@ -65,16 +67,14 @@ In Claude Code, enter these commands in order.
 
 In a compatible Skills importer, enable the ZIP or .skill package. Keep the folder together if extraction is required.
 
-[Find Full on Agensi.io](https://agensi.io/skills/paving-stone-yield-waste-full-windia-qs) · Search for Windia QS.
+[Watch the 33-second demo](https://geeduzbsatvodnlijqfs.supabase.co/storage/v1/object/public/product-media/3b67f44e-813e-4634-9dba-6757a535231d/1797962725071.mp4) · The film shows the Full workbook. Lite prepares the review outline and identifies missing records.
 
 ## Try it
 
-> Organise my paving drawings and return into a review outline. List missing evidence and leave all quantities and rates blank.
+> Prepare a review outline for the stone paths and steps in this supplier submission. Group the drawings by area, list missing cutting layouts and draft questions for the supplier. Leave all quantities and rates blank.
 
 ## Limits
 
-Draft outline only. Calculations, detailed checks, workbooks and issue records require Full.
+Lite leaves quantities, rates and findings blank. Use Full to check slab yield, reconcile cutting waste and prepare an Excel review with source references.
 
-Support · esofanwentao@gmail.com
-
-This is the free Lite edition. For the full workflow, calculation sheets, in-depth checks and project deliverables, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+**This is the free Lite edition.** [Get Full on Agensi.io](https://agensi.io/skills/paving-stone-yield-waste-full-windia-qs) for the Excel workbook, worked examples and detailed checks. Search for Windia QS on Agensi.io or contact [esofanwentao@gmail.com](mailto:esofanwentao@gmail.com).

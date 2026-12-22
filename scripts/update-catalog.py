@@ -13,12 +13,22 @@ for product in data["products"]:
     assert product["id"] not in ids
     ids.add(product["id"])
     assert product["name"].startswith("WINDIA ") or product["name"].endswith(" | WINDIA QS")
-    assert isinstance(product["price_usd"], (int, float)) and product["price_usd"] >= 0
+    hide_price = product.get("hide_price", False)
+    assert isinstance(hide_price, bool)
+    if hide_price:
+        assert product["edition"] == "Full" and product["platform"] == "Agensi.io"
+        assert product["price_usd"] is None and product["pricing_model"] == "one_time"
+        assert product["url"].startswith("https://agensi.io/skills/")
+    else:
+        assert isinstance(product["price_usd"], (int, float)) and product["price_usd"] >= 0
     assert re.fullmatch(r"\d{4}-\d{2}-\d{2}", product["verified_on"])
     assert product["status"] in {"Live", "Available", "Pending Review", "Planned", "Retired"}
-    price = "Free" if product["price_usd"] == 0 else f"USD {product['price_usd']:.2f}"
-    if product.get("pricing_model") == "one_time":
-        price += " one-time"
+    if hide_price:
+        price = "See Agensi.io"
+    else:
+        price = "Free" if product["price_usd"] == 0 else f"USD {product['price_usd']:.2f}"
+        if product.get("pricing_model") == "one_time":
+            price += " one-time"
     version = product.get("version") or "Not recorded"
     availability = product['status']
     if product.get('agensi_status') and product.get('agensi_url') and 'GitHub' in product['platform']:

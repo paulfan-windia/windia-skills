@@ -404,8 +404,8 @@
     },
     {
       "name": "windia-paving-stone-yield-waste-lite",
-      "version": "1.0.0",
-      "description": "Prepare a paving review outline and flag missing slab layouts, dimensions and supplier records.",
+      "version": "1.0.1",
+      "description": "Use the free Lite edition to organise a paving stone review and flag missing drawings, slab layouts and supplier records.",
       "keywords": [
         "stone-paving",
         "slab-yield",

@@ -8,6 +8,8 @@ WINDIA QS Toolkit | AI Tools for Quantity Surveyors. Official WINDIA Skills hub 
 
 This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
+**Paving Stone Yield & Waste** · [Get the free Lite edition](docs/paving-stone-yield-waste-lite.md) · [Watch the 33-second demo](https://geeduzbsatvodnlijqfs.supabase.co/storage/v1/object/public/product-media/3b67f44e-813e-4634-9dba-6757a535231d/1797962725071.mp4) · [Get Full on Agensi.io](https://agensi.io/skills/paving-stone-yield-waste-full-windia-qs)
+
 ## Construction Cost Platform AI Agent Lite | WINDIA QS
 
 <img src="assets/construction-cost-platform-agent-lite.png" alt="WINDIA QS construction cost platform AI agent" width="300" />
@@ -372,11 +374,11 @@ This is the free Lite edition. For full calculations, checks and deliverables, s
 
 ## Paving Stone Yield & Waste Lite | WINDIA QS
 
-<img src="assets/paving-stone-yield-waste-lite.png" alt="Paving Stone Yield and Waste Lite" width="300" />
+<img src="assets/paving-stone-yield-waste-lite.png" alt="Stone steps, a slab cutting layout and highlighted offcuts" width="300" />
 
-This is the free Lite edition. For the full workflow, calculation sheets, in-depth checks and project deliverables, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+**This is the free Lite edition.** [Get Full on Agensi.io](https://agensi.io/skills/paving-stone-yield-waste-full-windia-qs) for the Excel workbook, worked examples and detailed checks. Search for Windia QS on Agensi.io or contact [esofanwentao@gmail.com](mailto:esofanwentao@gmail.com).
 
-[View the Lite guide](docs/paving-stone-yield-waste-lite.md) · [Download ZIP](downloads/windia-paving-stone-yield-waste-lite-1.0.0.zip) · [Download .skill](downloads/windia-paving-stone-yield-waste-lite-1.0.0.skill) · [Lite on Agensi.io](https://agensi.io/skills/paving-stone-yield-waste-lite-windia-qs) · [Full on Agensi.io](https://agensi.io/skills/paving-stone-yield-waste-full-windia-qs)
+[View the Lite guide](docs/paving-stone-yield-waste-lite.md) · [Download ZIP](https://github.com/paulfan-windia/windia-skills/raw/refs/heads/main/downloads/windia-paving-stone-yield-waste-lite-1.0.1.zip) · [Download .skill](https://github.com/paulfan-windia/windia-skills/raw/refs/heads/main/downloads/windia-paving-stone-yield-waste-lite-1.0.1.skill) · [Lite on Agensi.io](https://agensi.io/skills/paving-stone-yield-waste-lite-windia-qs)
 
 | Free Lite (GitHub) | Full (Agensi.io) |
 | --- | --- |
@@ -384,21 +386,21 @@ This is the free Lite edition. For the full workflow, calculation sheets, in-dep
 | Blank example outline | Worked cases, source records and checks |
 | MIT License | Commercial purchase terms |
 
+### About this skill
 
+**Check which records are missing before you price or order paving stone.**
 
-**Prepare a paving review outline and flag missing slab layouts, dimensions and supplier records.**
+A supplier reports “waste” for a curved path and a set of stone steps. Which drawing revision did they use? Do the treads share a slab? Lite turns the gaps in the submission into questions for the supplier.
 
-**Know what becomes paving and what remains after cutting.** This tool helps quantity surveyors, estimators, client teams and EPC buyers review irregular paving and stone stair treads before tender pricing or ordering.
+**When to use it.** Quantity surveyors, estimators, EPC buyers and client teams can use Lite before tender pricing or procurement of irregular paving and stone stair treads.
 
-**Comparison.** Check the supplier return against finished piece details, stock records and cutting layouts for the same stone, finish, thickness and revision.
+**What to compare.** List the supplier’s return, finished piece details, stock records and cutting layouts by location, stone type, finish, thickness and drawing revision.
 
-**Judgement.** Distinguish yield from waste. Identify shared slabs, uncertain shapes and unsupported differences. Use the review to clarify material allowances and tender budgets.
+**What to clarify.** Ask whether “waste” means cutting loss or a purchasing allowance. Flag missing layouts, shared slabs and unclear dimensions for review.
 
-**Deliverable.** A scope note, empty item headings and document requests. Draft outline only. Calculations, detailed checks, workbooks and issue records require Full.
+**What you get.** A scope note, a blank review table and a list of missing records. Use them to request evidence before agreeing a material allowance. Full provides the calculations, variance checks and traceable Excel review.
 
-**Example.** A supplier labels a column "loss". Prepare a list of queries about its meaning, drawing revision and cutting plan. Leave the results empty.
-
-## WINDIA QS Toolkit
+### WINDIA QS Toolkit
 **AI Tools for Quantity Surveyors**
 
 **QS INTELLIGENCE** · Quantity Takeoff · BOQ · Cost Analysis
@@ -421,11 +423,13 @@ An MRICS-led team develops WINDIA Skills. The engineering consultancy group behi
 
 Our roadmap spans bid levelling, contract risk, interim and final accounts, AI takeoff, BOQ pricing and formatting, budget checks, cost benchmarking and practice management. Planned work includes Chinese and Thai measurement comparisons and BOQs in Chinese, English and Thai. International workflows apply RICS NRM 2 and FIDIC terms where adopted. Watch or star paulfan-windia/windia-skills on GitHub for updates.
 
-## Search terms
+### Search terms
 
 Paving Stone Waste Calculator, Stone Slab Yield Calculator, Paving Slab Wastage, Stone Cutting Loss, Natural Stone Paving Takeoff, Stone Slab Utilisation, Stone Slab Utilization, Granite Stair Treads, Irregular Paving Slabs, Cutting Layout Review, Hardscape Estimating, Slab Offcuts, Material Waste Allowance, Quantity Surveying, RICS NRM 2, FIDIC, Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit.
 
-## Installation
+### Installation
+
+GitHub Lite 1.0.1 · MIT License
 
 In Claude Code, enter these commands in order.
 
@@ -437,19 +441,17 @@ In Claude Code, enter these commands in order.
 
 In a compatible Skills importer, enable the ZIP or .skill package. Keep the folder together if extraction is required.
 
-[Find Full on Agensi.io](https://agensi.io/skills/paving-stone-yield-waste-full-windia-qs) · Search for Windia QS.
+[Watch the product demo on Agensi.io](https://agensi.io/skills/paving-stone-yield-waste-lite-windia-qs)
 
-## Try it
+### Try it
 
-> Organise my paving drawings and return into a review outline. List missing evidence and leave all quantities and rates blank.
+> Prepare a review outline for the stone paths and steps in this supplier submission. Group the drawings by area, list missing cutting layouts and draft questions for the supplier. Leave all quantities and rates blank.
 
-## Limits
+### Limits
 
-Draft outline only. Calculations, detailed checks, workbooks and issue records require Full.
+Lite leaves quantities, rates and findings blank. Use Full to check slab yield, reconcile cutting waste and prepare an Excel review with source references.
 
-Support · esofanwentao@gmail.com
-
-This is the free Lite edition. For the full workflow, calculation sheets, in-depth checks and project deliverables, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+**This is the free Lite edition.** [Get Full on Agensi.io](https://agensi.io/skills/paving-stone-yield-waste-full-windia-qs) for the Excel workbook, worked examples and detailed checks. Search for Windia QS on Agensi.io or contact [esofanwentao@gmail.com](mailto:esofanwentao@gmail.com).
 
 ## Door & Window Takeoff + Grid Checks Lite | WINDIA QS
 
@@ -762,8 +764,8 @@ This is the free Lite edition. For the full rules, working papers, detailed chec
 | [Door & Window BOQ Pricing Full &#124; WINDIA QS](https://agensi.io/skills/door-window-boq-pricing-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-15 |
 | [Rebar Price Adjustment Review Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/rebar-price-review-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/rebar-price-adjustment-review-lite-windia-qs) | 2026-12-16 |
 | [Rebar Price Adjustment Review Full &#124; WINDIA QS](https://agensi.io/skills/rebar-price-adjustment-review-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-16 |
-| [Paving Stone Yield & Waste Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/paving-stone-yield-waste-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/paving-stone-yield-waste-lite-windia-qs) | 2026-12-16 |
-| [Paving Stone Yield & Waste Full &#124; WINDIA QS](https://agensi.io/skills/paving-stone-yield-waste-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-16 |
+| [Paving Stone Yield & Waste Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/paving-stone-yield-waste-lite.md) | 1.0.1 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/paving-stone-yield-waste-lite-windia-qs) | 2026-12-23 |
+| [Paving Stone Yield & Waste Full &#124; WINDIA QS](https://agensi.io/skills/paving-stone-yield-waste-full-windia-qs) | 1.0.0 | See Agensi.io | Agensi.io | Live | 2026-12-23 |
 | [Door & Window Takeoff + Grid Checks Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/door-window-grid-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/door-window-takeoff-grid-checks-lite-windia-qs) | 2026-12-16 |
 | [Door & Window Takeoff + Grid Checks Full &#124; WINDIA QS](https://agensi.io/skills/door-window-takeoff-grid-checks-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-16 |
 | [Site Variation Review Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/site-variation-review-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/site-variation-review-lite-windia-qs) | 2026-12-18 |
