@@ -1,8 +1,10 @@
-This is the free Lite edition. For the full workflow, calculation sheets, in-depth checks and project deliverables, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+**This is the free Lite edition.** [Get Full on Agensi.io](https://agensi.io/skills/paving-stone-yield-waste-full-windia-qs) for the Excel workbook, worked examples and detailed checks. Search for Windia QS on Agensi.io or contact [esofanwentao@gmail.com](mailto:esofanwentao@gmail.com).
 
 # Paving Stone Yield & Waste Lite | WINDIA QS
 
 ## Installation
+
+GitHub Lite 1.0.1 · MIT License
 
 In Claude Code, enter these commands in order.
 
@@ -14,15 +16,15 @@ In Claude Code, enter these commands in order.
 
 In a compatible Skills importer, enable the ZIP or .skill package. Keep the folder together if extraction is required.
 
-[Find Full on Agensi.io](https://agensi.io/skills/paving-stone-yield-waste-full-windia-qs) · Search for Windia QS.
+[Watch the product demo on Agensi.io](https://agensi.io/skills/paving-stone-yield-waste-lite-windia-qs)
 
 ## Try it
 
-> Organise my paving drawings and return into a review outline. List missing evidence and leave all quantities and rates blank.
+> Prepare a review outline for the stone paths and steps in this supplier submission. Group the drawings by area, list missing cutting layouts and draft questions for the supplier. Leave all quantities and rates blank.
 
 ## What to supply
 
-Identify the issue, stone, finish, thickness, finished shapes, stock records, approved layouts and source return. Ask whether the supplier describes yield, waste or a purchasing allowance.
+Provide the drawing revision, stone type, finish, thickness, finished shapes, stock records, approved cutting layouts and the supplier’s return. Ask whether the supplier describes yield, waste or a purchasing allowance.
 
 ## Workflow
 1. Identify the drawing issue and scope.
@@ -34,6 +36,6 @@ Identify the issue, stone, finish, thickness, finished shapes, stock records, ap
 
 BOQ means bill of quantities. RICS NRM 2 concerns detailed measurement. FIDIC publishes contract forms. Bid levelling aligns tender scope for comparison. Apply only the agreed project rules.
 
-Draft outline only. Calculations, detailed checks, workbooks and issue records require Full.
+Lite leaves quantities, rates and findings blank. Use Full to check slab yield, reconcile cutting waste and prepare an Excel review with source references.
 
-This is the free Lite edition. For the full workflow, calculation sheets, in-depth checks and project deliverables, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+**This is the free Lite edition.** [Get Full on Agensi.io](https://agensi.io/skills/paving-stone-yield-waste-full-windia-qs) for the Excel workbook, worked examples and detailed checks. Search for Windia QS on Agensi.io or contact [esofanwentao@gmail.com](mailto:esofanwentao@gmail.com).
