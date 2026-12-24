@@ -60,6 +60,8 @@
 | [Stair Railing Takeoff Full &#124; WINDIA QS](https://agensi.io/skills/stair-railing-takeoff-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-19 |
 | [Construction Cost Platform AI Agent Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/construction-cost-platform-agent-lite.md) | 1.0.2 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/construction-cost-platform-ai-agent-lite-windia-qs) | 2026-12-20 |
 | [Construction Cost Platform AI Agent Full &#124; WINDIA QS](https://agensi.io/skills/construction-cost-platform-ai-agent-full-windia-qs) | 1.0.2 | USD 19.99 one-time | Agensi.io | Live | 2026-12-20 |
+| [Approximate BOQ Preparation & Review Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/approximate-boq-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/approximate-boq-preparation-review-lite-windia-qs) | 2026-12-24 |
+| [Approximate BOQ Preparation & Review Full &#124; WINDIA QS](https://agensi.io/skills/approximate-boq-preparation-review-full-windia-qs) | 1.0.0 | See Agensi.io | Agensi.io | Live | 2026-12-24 |
 
 Platform status and prices are recorded from the latest verified listing information. Planned and Pending Review entries are not live offers. Agensi product links are provided when verified; use the search terms below when needed.
 
@@ -121,6 +123,8 @@ Platform status and prices are recorded from the latest verified listing informa
 - **Stair Railing Takeoff Full | WINDIA QS**: `Stair Railing Takeoff Full | WINDIA QS`
 - **Construction Cost Platform AI Agent Lite | WINDIA QS**: `Construction Cost Platform AI Agent Lite | WINDIA QS`
 - **Construction Cost Platform AI Agent Full | WINDIA QS**: `Construction Cost Platform AI Agent Full | WINDIA QS`
+- **Approximate BOQ Preparation & Review Lite | WINDIA QS**: `Windia QS Approximate BOQ Lite`
+- **Approximate BOQ Preparation & Review Full | WINDIA QS**: `Windia QS Approximate BOQ Full`
 
 ## Planned skills
 
@@ -1597,6 +1601,60 @@ Watch or star windia-skills on GitHub for updates. Contact esofanwentao@gmail.co
 ## Search terms
 
 Project Cost Tracking, Construction Cost Management, Progress Payment Tracking, Consultancy Fee Tracking, Contract Register, Construction Cost Reporting, Variation Register, Payment Certificate Review, Fee Receivables, BOQ Rate Matching, Construction Change Orders, Progress Billing, Final Account Reconciliation, Quantity Surveying, RICS NRM 2, FIDIC, Bid Levelling, Quantity Takeoff, BOQ, BOQ Generator, Material Estimation, Cost Analysis, Variation Tracking, Quantity Audit
+
+### Approximate BOQ Preparation & Review Lite | WINDIA QS
+
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+
+Estimate by block. Trace each rate. Catch missing work before tender.
+
+Use a comparable project's bill to prepare an Approximate BOQ while drawings are still developing. From concept design to the main contract invitation to tender, compare floor areas, reference quantities, historical contract rates and the current specification. Check whether units, materials and work scopes agree. Flag missing work and record who approved each revision.
+
+For quantity surveyors, cost consultants, EPC estimators, developers, owners, procurement teams, benchmark custodians and reviewers working on residential towers, basements, retail podiums and building services. Use the results for pre-tender decisions. Detailed drawing measurement, bid levelling, payment certification and final account agreement remain separate tasks.
+
+Lite produces an intake checklist, a block mapping outline and a blank review schedule. It stops before project calculations, rate selection, complete evidence registers or formal delivery. Full adds the calculation files, worked examples and checked schedules.
+
+WINDIA QS Toolkit · AI Tools for Quantity Surveyors
+QS INTELLIGENCE · Quantity Takeoff · BOQ · Cost Analysis
+
+WINDIA combines surveying practice with AI. Across the toolkit, Quantity Takeoff, BOQ Generator, Material Estimation, Cost Analysis, Variation Tracking and Quantity Audit connect drawings to bills and final account reviews.
+
+The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Our mission is to turn engineering consultancy experience into reusable AI skills. We value reliable evidence, professional judgement and clear accountability. Our vision is to share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide.
+
+An MRICS-led team develops WINDIA. The consultancy group behind it has over 20 years of experience and has provided QS and project management services on more than 6,000 projects for leading developers and manufacturers. Wanzhonglong operates in mainland China, with the group's overseas headquarters in Hong Kong and Southeast Asia operations centre in Thailand.
+
+Our roadmap covers takeoff, rate build-ups, tender estimates, bid levelling, contract risk, interim valuations, final accounts, benchmarking, business reporting and bill formatting for property, commercial and manufacturing projects. Planned tools include Chinese and Thai measurement comparisons, bills in English, Chinese and Thai, RICS NRM 2 measurement and FIDIC variation and payment reviews. Every quantity, rate and decision should be traceable. Watch or star paulfan-windia/windia-skills on GitHub for updates.
+
+Search terms
+Approximate BOQ, Bill of Quantities Preparation, Pre-Tender Estimate, BOQ Review, Historical Unit Rates, Floor Area Estimating, Specification Review, Construction Estimating, Quantity Surveying, General Contractor Estimate, Cost Plan, Repricing, RICS NRM 2, FIDIC, Bid Levelling, Quantity Takeoff, BOQ, BOQ Generator, Material Estimation, Cost Analysis, Variation Tracking, Quantity Audit
+
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+
+### Approximate BOQ Preparation & Review Full | WINDIA QS
+
+Estimate by block. Trace each rate. Catch missing work before tender.
+
+Use a comparable project's bill to prepare an Approximate BOQ while drawings are still developing. From concept design to the main contract invitation to tender, compare floor areas, reference quantities, historical contract rates and the current specification. Check whether units, materials and work scopes agree. Flag missing work and record who approved each revision.
+
+For quantity surveyors, cost consultants, EPC estimators, developers, owners, procurement teams, benchmark custodians and reviewers working on residential towers, basements, retail podiums and building services. Use the results for pre-tender decisions. Detailed drawing measurement, bid levelling, payment certification and final account agreement remain separate tasks.
+
+Full produces a block-by-block bill, historical rate comparison, specification checks, query register and revised bill with source references. It includes a local calculator, editable inputs, three worked scenarios and a ten-sheet Excel XML workbook. A reviewer must confirm the project measurement rules and contract conditions before issue.
+
+WINDIA QS Toolkit · AI Tools for Quantity Surveyors
+QS INTELLIGENCE · Quantity Takeoff · BOQ · Cost Analysis
+
+WINDIA combines surveying practice with AI. Across the toolkit, Quantity Takeoff, BOQ Generator, Material Estimation, Cost Analysis, Variation Tracking and Quantity Audit connect drawings to bills and final account reviews.
+
+The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Our mission is to turn engineering consultancy experience into reusable AI skills. We value reliable evidence, professional judgement and clear accountability. Our vision is to share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide.
+
+An MRICS-led team develops WINDIA. The consultancy group behind it has over 20 years of experience and has provided QS and project management services on more than 6,000 projects for leading developers and manufacturers. Wanzhonglong operates in mainland China, with the group's overseas headquarters in Hong Kong and Southeast Asia operations centre in Thailand.
+
+Our roadmap covers takeoff, rate build-ups, tender estimates, bid levelling, contract risk, interim valuations, final accounts, benchmarking, business reporting and bill formatting for property, commercial and manufacturing projects. Planned tools include Chinese and Thai measurement comparisons, bills in English, Chinese and Thai, RICS NRM 2 measurement and FIDIC variation and payment reviews. Every quantity, rate and decision should be traceable. Watch or star paulfan-windia/windia-skills on GitHub for updates.
+
+Search terms
+Approximate BOQ, Bill of Quantities Preparation, Pre-Tender Estimate, BOQ Review, Historical Unit Rates, Floor Area Estimating, Specification Review, Construction Estimating, Quantity Surveying, General Contractor Estimate, Cost Plan, Repricing, RICS NRM 2, FIDIC, Bid Levelling, Quantity Takeoff, BOQ, BOQ Generator, Material Estimation, Cost Analysis, Variation Tracking, Quantity Audit
+
+Support at esofanwentao@gmail.com
 
 ## Maintenance
 

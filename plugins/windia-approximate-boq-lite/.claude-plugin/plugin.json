@@ -1,0 +1,20 @@
+{
+  "name": "windia-approximate-boq-lite",
+  "version": "1.0.0",
+  "description": "Set up a pre-tender bill outline, map comparable blocks and list missing records. Lite provides a free planning framework only. Search Windia QS on Agensi.io for Full.",
+  "keywords": [
+    "approximate-boq",
+    "bill-of-quantities",
+    "pre-tender-estimate",
+    "quantity-surveying",
+    "construction-estimating",
+    "boq-review",
+    "cost-analysis",
+    "historical-rates"
+  ],
+  "author": {
+    "name": "WINDIA",
+    "email": "esofanwentao@gmail.com"
+  },
+  "license": "MIT"
+}
