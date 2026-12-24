@@ -1,0 +1,20 @@
+{
+  "name": "windia-rebar-ledger-lite",
+  "version": "1.0.0",
+  "description": "Outline a rebar delivery log and list missing records before reconciliation. Free framework only. Find Full on Agensi.io by searching Windia QS.",
+  "keywords": [
+    "rebar",
+    "delivery-log",
+    "reconciliation",
+    "quantity-surveying",
+    "materials",
+    "steel",
+    "cost-analysis",
+    "owner-supplied"
+  ],
+  "author": {
+    "name": "WINDIA",
+    "email": "esofanwentao@gmail.com"
+  },
+  "license": "MIT"
+}

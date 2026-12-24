@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "WINDIA QS skills for quantity surveyors and tender teams",
-    "version": "1.10.0"
+    "version": "1.11.0"
   },
   "plugins": [
     {
@@ -498,6 +498,22 @@
         "historical-rates"
       ],
       "source": "./plugins/windia-approximate-boq-lite"
+    },
+    {
+      "name": "windia-rebar-ledger-lite",
+      "version": "1.0.0",
+      "description": "Outline a rebar delivery log and list missing records before reconciliation. Free framework only. Find Full on Agensi.io by searching Windia QS.",
+      "keywords": [
+        "rebar",
+        "delivery-log",
+        "reconciliation",
+        "quantity-surveying",
+        "materials",
+        "steel",
+        "cost-analysis",
+        "owner-supplied"
+      ],
+      "source": "./plugins/windia-rebar-ledger-lite"
     }
   ]
 }

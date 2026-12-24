@@ -62,6 +62,8 @@
 | [Construction Cost Platform AI Agent Full &#124; WINDIA QS](https://agensi.io/skills/construction-cost-platform-ai-agent-full-windia-qs) | 1.0.2 | USD 19.99 one-time | Agensi.io | Live | 2026-12-20 |
 | [Approximate BOQ Preparation & Review Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/approximate-boq-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/approximate-boq-preparation-review-lite-windia-qs) | 2026-12-24 |
 | [Approximate BOQ Preparation & Review Full &#124; WINDIA QS](https://agensi.io/skills/approximate-boq-preparation-review-full-windia-qs) | 1.0.0 | See Agensi.io | Agensi.io | Live | 2026-12-24 |
+| [Rebar Ledger Review Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/rebar-ledger-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/rebar-ledger-review-lite-windia-qs) | 2026-12-24 |
+| [Rebar Ledger Review Full &#124; WINDIA QS](https://agensi.io/skills/rebar-ledger-review-full-windia-qs) | 1.0.0 | See Agensi.io | Agensi.io | Live | 2026-12-24 |
 
 Platform status and prices are recorded from the latest verified listing information. Planned and Pending Review entries are not live offers. Agensi product links are provided when verified; use the search terms below when needed.
 
@@ -125,6 +127,8 @@ Platform status and prices are recorded from the latest verified listing informa
 - **Construction Cost Platform AI Agent Full | WINDIA QS**: `Construction Cost Platform AI Agent Full | WINDIA QS`
 - **Approximate BOQ Preparation & Review Lite | WINDIA QS**: `Windia QS Approximate BOQ Lite`
 - **Approximate BOQ Preparation & Review Full | WINDIA QS**: `Windia QS Approximate BOQ Full`
+- **Rebar Ledger Review Lite | WINDIA QS**: `Windia QS Rebar Ledger Review Lite`
+- **Rebar Ledger Review Full | WINDIA QS**: `Windia QS Rebar Ledger Review Full`
 
 ## Planned skills
 
@@ -1655,6 +1659,68 @@ Search terms
 Approximate BOQ, Bill of Quantities Preparation, Pre-Tender Estimate, BOQ Review, Historical Unit Rates, Floor Area Estimating, Specification Review, Construction Estimating, Quantity Surveying, General Contractor Estimate, Cost Plan, Repricing, RICS NRM 2, FIDIC, Bid Levelling, Quantity Takeoff, BOQ, BOQ Generator, Material Estimation, Cost Analysis, Variation Tracking, Quantity Audit
 
 Support at esofanwentao@gmail.com
+
+### Rebar Ledger Review Lite | WINDIA QS
+
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+
+Trace each tonne of owner-supplied rebar back to its delivery note.
+
+Use this workflow after site receipt and before an interim payment application. Compare delivery notes and weighbridge records with the supplier statement, agreed rates and running materials ledger. Identify which deliveries belong in the period, where records overlap and whether the quantities and values reconcile.
+
+For quantity surveyors, site materials teams, EPC contractors, independent consultants, developers, owners, procurement and cost teams, data custodians and reviewers. Use the results to prepare for reconciliation and raise queries. A delivery record alone cannot establish installed reinforcement, entitlement or payment approval.
+
+Lite provides a free planning outline, a checklist of missing records and blank headings only. For calculations, a completed workbook and an evidence trail, search Windia QS on Agensi.io. https://agensi.io/skills/rebar-ledger-review-full-windia-qs
+
+WINDIA QS Toolkit
+AI Tools for Quantity Surveyors
+
+QS INTELLIGENCE
+Quantity Takeoff · BOQ · Cost Analysis
+
+WINDIA combines quantity surveying practice with AI. Across the toolkit, Quantity Takeoff turns drawings into quantities, BOQ Generator structures bills of quantities, Material Estimation forecasts orders, Cost Analysis benchmarks expenditure, Variation Tracking follows changes and Quantity Audit checks claims. These capabilities span design, procurement and final accounts. Each skill addresses a specific task.
+
+The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Our mission is to turn engineering consulting experience into reusable intelligence. Our vision is to share proven engineering consulting workflows across a wider range of projects in China, Southeast Asia and around the world. We value evidence, professional judgement and accountability.
+
+An MRICS member leads our team. The consulting group behind WINDIA has over 20 years of experience in quantity surveying and project management on more than 6,000 projects for clients including leading developers and manufacturers. Wanzhonglong operates in mainland China. Our overseas headquarters are in Hong Kong and our Southeast Asia operations centre is in Thailand.
+
+We are building tools for construction, property, commercial and manufacturing projects. Our roadmap includes tender review and bid levelling, contract risk, interim and final accounts, AI takeoff and pricing, budget checks, cost benchmarking, Chinese and Thai measurement comparisons, BOQs in Chinese, English and Thai, and consistent reporting and management templates. Our aim is to trace every quantity, rate and review decision, including RICS NRM 2 measurement and FIDIC variation and payment reviews where applicable.
+
+Watch or star paulfan-windia/windia-skills on GitHub for updates. Contact esofanwentao@gmail.com.
+
+Search terms
+Rebar reconciliation spreadsheet, Rebar delivery log, Rebar ledger review, Owner-supplied materials tracking, Free-issue materials reconciliation, Reinforcement steel register, Delivery note reconciliation, Steel weight reconciliation, Unit rate verification, Duplicate delivery check
+
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+
+### Rebar Ledger Review Full | WINDIA QS
+
+Trace each tonne of owner-supplied rebar back to its delivery note.
+
+Use this workflow after site receipt and before an interim payment application. Compare delivery notes and weighbridge records with the supplier statement, agreed rates and running materials ledger. Identify which deliveries belong in the period, where records overlap and whether the quantities and values reconcile.
+
+For quantity surveyors, site materials teams, EPC contractors, independent consultants, developers, owners, procurement and cost teams, data custodians and reviewers. Use the results to prepare for reconciliation and raise queries. A delivery record alone cannot establish installed reinforcement, entitlement or payment approval.
+
+Full includes local calculations, a complete 57-line worked case, three exception scenarios, templates and a six-sheet review workbook. Follow each entry from the signed receipt to daily and cumulative balances. Export a new Excel ledger or append to a compatible copy. Lite covers planning only.
+
+WINDIA QS Toolkit
+AI Tools for Quantity Surveyors
+
+QS INTELLIGENCE
+Quantity Takeoff · BOQ · Cost Analysis
+
+WINDIA combines quantity surveying practice with AI. Across the toolkit, Quantity Takeoff turns drawings into quantities, BOQ Generator structures bills of quantities, Material Estimation forecasts orders, Cost Analysis benchmarks expenditure, Variation Tracking follows changes and Quantity Audit checks claims. These capabilities span design, procurement and final accounts. Each skill addresses a specific task.
+
+The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Our mission is to turn engineering consulting experience into reusable intelligence. Our vision is to share proven engineering consulting workflows across a wider range of projects in China, Southeast Asia and around the world. We value evidence, professional judgement and accountability.
+
+An MRICS member leads our team. The consulting group behind WINDIA has over 20 years of experience in quantity surveying and project management on more than 6,000 projects for clients including leading developers and manufacturers. Wanzhonglong operates in mainland China. Our overseas headquarters are in Hong Kong and our Southeast Asia operations centre is in Thailand.
+
+We are building tools for construction, property, commercial and manufacturing projects. Our roadmap includes tender review and bid levelling, contract risk, interim and final accounts, AI takeoff and pricing, budget checks, cost benchmarking, Chinese and Thai measurement comparisons, BOQs in Chinese, English and Thai, and consistent reporting and management templates. Our aim is to trace every quantity, rate and review decision, including RICS NRM 2 measurement and FIDIC variation and payment reviews where applicable.
+
+Watch or star paulfan-windia/windia-skills on GitHub for updates. Contact esofanwentao@gmail.com.
+
+Search terms
+Rebar reconciliation spreadsheet, Rebar delivery log, Rebar ledger review, Owner-supplied materials tracking, Free-issue materials reconciliation, Reinforcement steel register, Delivery note reconciliation, Steel weight reconciliation, Unit rate verification, Duplicate delivery check
 
 ## Maintenance
 
