@@ -1,0 +1,18 @@
+{
+  "name": "windia-site-inspection-log-lite",
+  "version": "1.0.0",
+  "description": "Plan a contract-by-contract inspection log and list the evidence to request. Free outline only. Search Windia QS on Agensi.io for Full.",
+  "keywords": [
+    "site-inspection",
+    "photo-log",
+    "quality-control",
+    "quantity-surveying",
+    "construction",
+    "punch-list"
+  ],
+  "author": {
+    "name": "WINDIA",
+    "email": "esofanwentao@gmail.com"
+  },
+  "license": "MIT"
+}
