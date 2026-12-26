@@ -2141,6 +2141,65 @@
         "Punch list review"
       ],
       "hide_price": true
+    },
+    {
+      "id": "YD-SK-ZB-011",
+      "name": "Structural Steel Takeoff & Tender BOQ Lite | WINDIA QS",
+      "edition": "Lite",
+      "price_usd": 0,
+      "pricing_model": "free",
+      "platform": "GitHub / Agensi.io",
+      "version": "1.0.0",
+      "status": "Available",
+      "verified_on": "2026-12-26",
+      "agensi_status": "Live",
+      "agensi_url": "https://agensi.io/skills/structural-steel-takeoff-tender-boq-lite-windia-qs",
+      "url": "https://github.com/paulfan-windia/windia-skills/blob/main/docs/steel-takeoff-boq-lite.md",
+      "search_term": "Windia QS Structural Steel Takeoff & Tender BOQ Lite",
+      "about": "This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.\n\nFollow the steel from the drawing to the tender bill.\n\nUse this skill between design issue and tender release for warehouses, portal frames and framed buildings. Compare plans and elevations with member schedules, joint details and the proposed bill of quantities. Check which revision governs, where a plate belongs, whether bolt sets are priced separately and which drawing conflicts need an answer.\n\nQuantity surveyors and estimators prepare the bill. Steelwork contractors and EPC teams check package scope. Owners, cost reviewers and procurement teams review the evidence. Use the scope for tender enquiries, quantity checks and bid levelling. Design approval, fabrication instructions and payment certification stay with the authorised professionals.\n\nLite gives you a drawing checklist, a workflow preview and empty BOQ headings. It stops before project calculations. Full adds the complete takeoff, a worked case, traceable schedules and a tender workbook.\n\nWINDIA QS Toolkit\nAI Tools for Quantity Surveyors\n\nQS INTELLIGENCE\nQuantity Takeoff · BOQ · Cost Analysis\n\nTurn engineering consulting experience into reusable intelligence. WINDIA combines quantity surveying practice with AI. Across the toolkit, Quantity Takeoff turns drawings into quantities, BOQ Generator structures bills of quantities, Material Estimation forecasts orders, Cost Analysis benchmarks expenditure, Variation Tracking follows changes and Quantity Audit checks claims. These capabilities span design, procurement and final accounts. We help QS firms, independent consultants and owners put practical engineering experience to work. Each skill addresses a specific task.\n\nThe name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Our mission is to turn engineering consultancy experience into reusable AI skills. Our vision is to share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide. We value evidence, professional judgement and accountability.\n\nAn MRICS member leads our team. The consulting group behind WINDIA has over 20 years of experience in quantity surveying and project management on more than 6,000 projects for clients including leading developers and manufacturers. Wanzhonglong operates in mainland China. Our overseas headquarters are in Hong Kong and our Southeast Asia operations centre is in Thailand.\n\nWe are building tools for construction, property, commercial and manufacturing projects. Our roadmap includes tender review and bid levelling, contract risk, interim and final accounts, AI takeoff and pricing, budget checks, cost benchmarking, Chinese and Thai measurement comparisons, BOQs in Chinese, English and Thai, and consistent reporting and management templates. Our aim is to trace every quantity, rate and review decision, including RICS NRM 2 measurement and FIDIC variation and payment reviews where applicable.\n\nWatch or star paulfan-windia/windia-skills on GitHub for updates. Contact esofanwentao@gmail.com.\n\nSearch terms\nStructural steel takeoff, Steel quantity takeoff, Steel bill of quantities, Structural steel estimating, Tender BOQ, Steel weight calculation, Connection plate takeoff, Bolt schedule, Steelwork measurement, Steel framing bid package\n\nThis is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.",
+      "product_line": "Tender Procurement and BOQ Preparation",
+      "search_keywords": [
+        "Structural steel takeoff",
+        "Steel quantity takeoff",
+        "Steel bill of quantities",
+        "Structural steel estimating",
+        "Tender BOQ",
+        "Steel weight calculation",
+        "Connection plate takeoff",
+        "Bolt schedule",
+        "Steelwork measurement",
+        "Steel framing bid package"
+      ]
+    },
+    {
+      "id": "YD-SK-ZB-012",
+      "name": "Structural Steel Takeoff & Tender BOQ Full | WINDIA QS",
+      "edition": "Full",
+      "price_usd": null,
+      "pricing_model": "one_time",
+      "platform": "Agensi.io",
+      "version": "1.0.0",
+      "status": "Live",
+      "verified_on": "2026-12-26",
+      "agensi_status": "Live",
+      "agensi_url": "https://agensi.io/skills/structural-steel-takeoff-tender-boq-full-windia-qs",
+      "url": "https://agensi.io/skills/structural-steel-takeoff-tender-boq-full-windia-qs",
+      "search_term": "Windia QS Structural Steel Takeoff & Tender BOQ Full",
+      "about": "Follow the steel from the drawing to the tender bill.\n\nUse this skill between design issue and tender release for warehouses, portal frames and framed buildings. Compare plans and elevations with member schedules, joint details and the proposed bill of quantities. Check which revision governs, where a plate belongs, whether bolt sets are priced separately and which drawing conflicts need an answer.\n\nQuantity surveyors and estimators prepare the bill. Steelwork contractors and EPC teams check package scope. Owners, cost reviewers and procurement teams review the evidence. Use the scope for tender enquiries, quantity checks and bid levelling. Design approval, fabrication instructions and payment certification stay with the authorised professionals.\n\nFull produces an editable Excel bill, member calculations, drawing references, exclusions and a query register. Rebuild a 20-item warehouse BOQ from 221 takeoff lines. Check net steel against billed tonnes, reconcile bolts by connection and keep unresolved alternatives outside the base. Use the included scenarios for an unpriced issue, pricing review or a design revision.\n\nWINDIA QS Toolkit\nAI Tools for Quantity Surveyors\n\nQS INTELLIGENCE\nQuantity Takeoff · BOQ · Cost Analysis\n\nTurn engineering consulting experience into reusable intelligence. WINDIA combines quantity surveying practice with AI. Across the toolkit, Quantity Takeoff turns drawings into quantities, BOQ Generator structures bills of quantities, Material Estimation forecasts orders, Cost Analysis benchmarks expenditure, Variation Tracking follows changes and Quantity Audit checks claims. These capabilities span design, procurement and final accounts. We help QS firms, independent consultants and owners put practical engineering experience to work. Each skill addresses a specific task.\n\nThe name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Our mission is to turn engineering consultancy experience into reusable AI skills. Our vision is to share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide. We value evidence, professional judgement and accountability.\n\nAn MRICS member leads our team. The consulting group behind WINDIA has over 20 years of experience in quantity surveying and project management on more than 6,000 projects for clients including leading developers and manufacturers. Wanzhonglong operates in mainland China. Our overseas headquarters are in Hong Kong and our Southeast Asia operations centre is in Thailand.\n\nWe are building tools for construction, property, commercial and manufacturing projects. Our roadmap includes tender review and bid levelling, contract risk, interim and final accounts, AI takeoff and pricing, budget checks, cost benchmarking, Chinese and Thai measurement comparisons, BOQs in Chinese, English and Thai, and consistent reporting and management templates. Our aim is to trace every quantity, rate and review decision, including RICS NRM 2 measurement and FIDIC variation and payment reviews where applicable.\n\nWatch or star paulfan-windia/windia-skills on GitHub for updates. Contact esofanwentao@gmail.com.\n\nSearch terms\nStructural steel takeoff, Steel quantity takeoff, Steel bill of quantities, Structural steel estimating, Tender BOQ, Steel weight calculation, Connection plate takeoff, Bolt schedule, Steelwork measurement, Steel framing bid package",
+      "product_line": "Tender Procurement and BOQ Preparation",
+      "search_keywords": [
+        "Structural steel takeoff",
+        "Steel quantity takeoff",
+        "Steel bill of quantities",
+        "Structural steel estimating",
+        "Tender BOQ",
+        "Steel weight calculation",
+        "Connection plate takeoff",
+        "Bolt schedule",
+        "Steelwork measurement",
+        "Steel framing bid package"
+      ],
+      "hide_price": true
     }
   ],
   "roadmap": [
