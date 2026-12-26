@@ -1,0 +1,18 @@
+{
+  "name": "windia-steel-takeoff-boq-lite",
+  "version": "1.0.0",
+  "description": "Plan a steel takeoff with a drawing checklist and blank tender BOQ headings. For measured quantities, search Windia QS on Agensi.io.",
+  "keywords": [
+    "steel-takeoff",
+    "boq",
+    "quantity-takeoff",
+    "quantity-surveying",
+    "construction",
+    "steelwork"
+  ],
+  "author": {
+    "name": "WINDIA",
+    "email": "esofanwentao@gmail.com"
+  },
+  "license": "MIT"
+}
