@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "WINDIA QS skills for quantity surveyors and tender teams",
-    "version": "1.12.0"
+    "version": "1.13.0"
   },
   "plugins": [
     {
@@ -528,6 +528,20 @@
         "punch-list"
       ],
       "source": "./plugins/windia-site-inspection-log-lite"
+    },
+    {
+      "name": "windia-steel-takeoff-boq-lite",
+      "version": "1.0.0",
+      "description": "Plan a steel takeoff with a drawing checklist and blank tender BOQ headings. For measured quantities, search Windia QS on Agensi.io.",
+      "keywords": [
+        "steel-takeoff",
+        "boq",
+        "quantity-takeoff",
+        "quantity-surveying",
+        "construction",
+        "steelwork"
+      ],
+      "source": "./plugins/windia-steel-takeoff-boq-lite"
     }
   ]
 }
