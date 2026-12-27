@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "WINDIA QS skills for quantity surveyors and tender teams",
-    "version": "1.15.0"
+    "version": "1.16.0"
   },
   "plugins": [
     {
@@ -570,6 +570,20 @@
         "cost-analysis"
       ],
       "source": "./plugins/windia-mep-price-adjustment-lite"
+    },
+    {
+      "name": "windia-wall-insulation-takeoff-lite",
+      "version": "1.0.0",
+      "description": "Plan a residential wall insulation takeoff with a document checklist and blank BOQ headings. For calculations, search Windia QS on Agensi.io.",
+      "keywords": [
+        "wall-insulation-takeoff",
+        "boq",
+        "quantity-takeoff",
+        "quantity-surveying",
+        "construction",
+        "cost-analysis"
+      ],
+      "source": "./plugins/windia-wall-insulation-takeoff-lite"
     }
   ]
 }
