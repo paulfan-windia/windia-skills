@@ -74,6 +74,8 @@
 | [MEP Material Price Adjustment Full &#124; WINDIA QS](https://agensi.io/skills/mep-material-price-adjustment-full-windia-qs) | 1.0.0 | See Agensi.io | Agensi.io | Live | 2026-12-27 |
 | [Wall Insulation Takeoff Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/wall-insulation-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/wall-insulation-takeoff-lite-windia-qs) | 2026-12-27 |
 | [Wall Insulation Takeoff Full &#124; WINDIA QS](https://agensi.io/skills/wall-insulation-takeoff-full-windia-qs) | 1.0.0 | See Agensi.io | Agensi.io | Live | 2026-12-27 |
+| [Landscape Takeoff & Tender BOQ Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/landscape-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/landscape-takeoff-tender-boq-lite-windia-qs) | 2026-12-27 |
+| [Landscape Takeoff & Tender BOQ Full &#124; WINDIA QS](https://agensi.io/skills/landscape-takeoff-tender-boq-full-windia-qs) | 1.0.0 | See Agensi.io | Agensi.io | Live | 2026-12-27 |
 
 Platform status and prices are recorded from the latest verified listing information. Planned and Pending Review entries are not live offers. Agensi product links are provided when verified; use the search terms below when needed.
 
@@ -149,6 +151,8 @@ Platform status and prices are recorded from the latest verified listing informa
 - **MEP Material Price Adjustment Full | WINDIA QS**: `Windia QS MEP Material Price Adjustment Full`
 - **Wall Insulation Takeoff Lite | WINDIA QS**: `Windia QS Wall Insulation Takeoff Lite`
 - **Wall Insulation Takeoff Full | WINDIA QS**: `Windia QS Wall Insulation Takeoff Full`
+- **Landscape Takeoff & Tender BOQ Lite | WINDIA QS**: `Windia QS Landscape Takeoff & Tender BOQ Lite`
+- **Landscape Takeoff & Tender BOQ Full | WINDIA QS**: `Windia QS Landscape Takeoff & Tender BOQ Full`
 
 ## Planned skills
 
@@ -2051,6 +2055,68 @@ Watch or star paulfan-windia/windia-skills on GitHub for updates. Contact esofan
 
 Search terms
 Wall insulation takeoff, Internal wall insulation, Insulation estimating, Residential quantity takeoff, Net wall area, Window deductions, Insulation BOQ, Final account review, Construction cost estimating, Reconciliation of quantities
+
+### Landscape Takeoff & Tender BOQ Lite | WINDIA QS
+
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+
+Measure courtyard paving once and turn the reviewed quantities into a tender bill.
+
+A pool may already be outside the measured boundary. A drain can still run through the paving. Compare the current landscape plan with finish schedules, step sections, planting records and bill descriptions. Identify missing dimensions, overlapping scope and quantities that need clarification before tender issue.
+
+This skill supports quantity surveyors, estimators, EPC contractors, procurement teams, cost consultants and owners during pre-tender measurement and bid preparation. Reviewers and benchmark teams can distinguish comparable work. It covers hard and soft landscaping. Design, engineering approval and payment certification remain with the appointed professionals.
+
+Lite covers the scope checklist, high-level sequence and empty headings only. For complete quantities and a priced review, search Windia QS on Agensi.io.
+
+WINDIA QS Toolkit
+AI Tools for Quantity Surveyors
+
+QS INTELLIGENCE
+Quantity Takeoff · BOQ · Cost Analysis
+
+Turn engineering consulting experience into reusable intelligence. WINDIA combines quantity surveying practice with AI. Across the toolkit, Quantity Takeoff turns drawings into quantities, BOQ Generator structures bills of quantities, Material Estimation forecasts orders, Cost Analysis benchmarks expenditure, Variation Tracking follows changes and Quantity Audit checks claims. These capabilities span design, procurement and final accounts. We help QS firms, independent consultants and owners put practical engineering experience to work. Each skill addresses a specific task.
+
+The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Our mission is to turn engineering consultancy experience into reusable AI skills. Our vision is to share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide. We value evidence, professional judgement and accountability.
+
+An MRICS member leads our team. The consulting group behind WINDIA has over 20 years of experience in quantity surveying and project management on more than 6,000 projects for clients including leading developers and manufacturers. Wanzhonglong operates in mainland China. Our overseas headquarters are in Hong Kong and our Southeast Asia operations centre is in Thailand.
+
+We are building tools for construction, property, commercial and manufacturing projects. Our roadmap includes tender review and bid levelling, contract risk, interim and final accounts, AI takeoff and pricing, budget checks, cost benchmarking, Chinese and Thai measurement comparisons, BOQs in Chinese, English and Thai, and consistent reporting and management templates. Our aim is to trace every quantity, rate and review decision, including RICS NRM 2 measurement and FIDIC variation and payment reviews where applicable.
+
+Watch or star paulfan-windia/windia-skills on GitHub for updates. Contact esofanwentao@gmail.com.
+
+Search terms
+Landscape takeoff, Landscape BOQ, Hardscape estimating, Paving takeoff, Tender bill of quantities, Planting schedule, Soft landscaping, Step quantities, Construction estimating, Quantity surveying
+
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+
+### Landscape Takeoff & Tender BOQ Full | WINDIA QS
+
+Measure courtyard paving once and turn the reviewed quantities into a tender bill.
+
+A pool may already be outside the measured boundary. A drain can still run through the paving. Compare the current landscape plan with finish schedules, step sections, planting records and bill descriptions. Identify missing dimensions, overlapping scope and quantities that need clarification before tender issue.
+
+This skill supports quantity surveyors, estimators, EPC contractors, procurement teams, cost consultants and owners during pre-tender measurement and bid preparation. Reviewers and benchmark teams can distinguish comparable work. It covers hard and soft landscaping. Design, engineering approval and payment certification remain with the appointed professionals.
+
+Full includes a local Excel builder, blank schedules, a courtyard case, two step details and a planting example. Trace every bill line to its measured scope, flag rounding differences and separate provisional amounts from checked totals.
+
+WINDIA QS Toolkit
+AI Tools for Quantity Surveyors
+
+QS INTELLIGENCE
+Quantity Takeoff · BOQ · Cost Analysis
+
+Turn engineering consulting experience into reusable intelligence. WINDIA combines quantity surveying practice with AI. Across the toolkit, Quantity Takeoff turns drawings into quantities, BOQ Generator structures bills of quantities, Material Estimation forecasts orders, Cost Analysis benchmarks expenditure, Variation Tracking follows changes and Quantity Audit checks claims. These capabilities span design, procurement and final accounts. We help QS firms, independent consultants and owners put practical engineering experience to work. Each skill addresses a specific task.
+
+The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Our mission is to turn engineering consultancy experience into reusable AI skills. Our vision is to share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide. We value evidence, professional judgement and accountability.
+
+An MRICS member leads our team. The consulting group behind WINDIA has over 20 years of experience in quantity surveying and project management on more than 6,000 projects for clients including leading developers and manufacturers. Wanzhonglong operates in mainland China. Our overseas headquarters are in Hong Kong and our Southeast Asia operations centre is in Thailand.
+
+We are building tools for construction, property, commercial and manufacturing projects. Our roadmap includes tender review and bid levelling, contract risk, interim and final accounts, AI takeoff and pricing, budget checks, cost benchmarking, Chinese and Thai measurement comparisons, BOQs in Chinese, English and Thai, and consistent reporting and management templates. Our aim is to trace every quantity, rate and review decision, including RICS NRM 2 measurement and FIDIC variation and payment reviews where applicable.
+
+Watch or star paulfan-windia/windia-skills on GitHub for updates. Contact esofanwentao@gmail.com.
+
+Search terms
+Landscape takeoff, Landscape BOQ, Hardscape estimating, Paving takeoff, Tender bill of quantities, Planting schedule, Soft landscaping, Step quantities, Construction estimating, Quantity surveying
 
 ## Maintenance
 
