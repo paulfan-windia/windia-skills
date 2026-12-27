@@ -1,7 +1,7 @@
-This is the free WINDIA Lite edition. For full calculation rules, working papers, detailed review logic and an Excel deliverable, search Agensi.io for WINDIA QS. Contact: esofanwentao@gmail.com.
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
-# User guide
+# Lite user guide
 
-Select the review stage and lock the BOQ, relevant area schedules and candidate historical inputs. List what is available and ask the QS to confirm the scope and measurement basis. A bill of quantities is a BOQ. RICS NRM 2 is a measurement basis where the project adopts it. Check the actual FIDIC conditions where relevant. Bid leveling concerns contractor submissions. Return the preliminary outline and questions only.
+Install the GitHub plugin or import the Lite ZIP. Ask for a blank review outline for an Approximate BOQ. Identify the review stage, project type, documents available and scope questions. Use the blank example as a starting point. For a complete review, search for Windia QS on Agensi.io.
 
-This is the free WINDIA Lite edition. For full calculation rules, working papers, detailed review logic and an Excel deliverable, search Agensi.io for WINDIA QS. Contact: esofanwentao@gmail.com.
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
