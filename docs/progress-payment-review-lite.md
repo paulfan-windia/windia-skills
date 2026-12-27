@@ -1,55 +1,61 @@
-# WINDIA QS Construction Progress Payment Review Tool (Lite)
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
-This is the free WINDIA QS Lite edition. For the complete rules, working papers, detailed checks and formal deliverables, search for WINDIA QS on the Agensi.io Skill Marketplace. Contact: esofanwentao@gmail.com.
+# Progress Payment Review Lite | WINDIA QS
 
-Review work completed, reconcile cumulative and current-period valuations, and produce a traceable Excel workbook.
+Organize construction payment applications and site records, flag missing evidence and prepare a blank progress payment review outline. Search Windia QS on Agensi.io for Full.
 
-Prepare a preliminary construction progress payment review for monthly payment applications, progress claims and interim valuations. Organize the submitted records, identify missing supporting evidence and outline a consistent review. Use a signed contract, a priced BOQ or schedule of values, the prior accepted valuation, current site progress records and the variation register. The output contains an intake register, open questions and a blank review outline. Source pointers identify the relevant revision and location for follow-up. Detailed checks, calculations, working papers and production deliverables are included in Full.
+<img src="../assets/progress-payment-review-lite.png" width="260" alt="Progress Payment Review" />
 
-Use this tool after contract award for building works and specialist packages, including residential, commercial and industrial projects. It is intended for quantity surveyors, project controllers, client-side cost teams, contract administrators, general contractors and EPC commercial teams. The contract and payment schedule govern each assessment.
+[Download ZIP](../downloads/progress-payment-review/windia-progress-payment-review-lite-1.1.1.zip) · [Download .skill](../downloads/progress-payment-review/windia-progress-payment-review-lite-1.1.1.skill) · [Agensi Lite](https://agensi.io/skills/progress-payment-review-lite-windia-qs) · [Agensi Full](https://agensi.io/skills/progress-payment-review-full-windia-qs) · [Product guide](../plugins/windia-progress-payment-review-lite/skills/windia-progress-payment-review-lite/references/user-guide.md)
 
-| Free Lite (GitHub) | Full (Agensi.io) |
-| --- | --- |
-| Intake, source-gap list, blank review outline and synthetic framework | Item-by-item calculations, full Excel and evidence index, mapping templates and worked projects |
-| Free and released under the MIT License | USD 9.99 one-time under Agensi.io purchase terms |
-
-The Lite edition is released under the MIT License. The commercial Full edition is available separately on Agensi.io under its applicable purchase terms.
-
-## Install in Claude Code
+### Install Lite in Claude Code
 
 ```text
 /plugin marketplace add paulfan-windia/windia-skills
 /plugin install windia-progress-payment-review-lite@windia-skills
+/windia-progress-payment-review-lite:windia-progress-payment-review-lite
 ```
 
-Reload plugins if Claude Code prompts you. Invoke `/windia-progress-payment-review-lite:windia-progress-payment-review-lite` or ask for a progress payment review outline. In Claude or ChatGPT, upload the ZIP through the Skills interface when available in your plan or workspace.
+Upload the ZIP in a compatible Skills manager. Ask for a progress payment intake checklist and a blank review outline.
 
-- [GitHub repository](https://github.com/paulfan-windia/windia-skills)
-- [Full edition on Agensi.io](https://agensi.io/skills/windia-qs-construction-progress-payment-review-tool-full)
-- [User guide](../plugins/windia-progress-payment-review-lite/skills/windia-progress-payment-review-lite/references/user-guide.md)
-- [Sample template](../plugins/windia-progress-payment-review-lite/skills/windia-progress-payment-review-lite/examples/intake-example.md)
+| Free Lite (GitHub) | Full (Agensi.io) |
+| --- | --- |
+| Source register and review headings | Item calculations and linked Excel workbook |
+| Open questions and blank template | Full working papers, evidence index and two cases |
 
-## Downloads
+[Full edition on Agensi.io](https://agensi.io/skills/progress-payment-review-full-windia-qs)
 
-[ZIP](../downloads/progress-payment-review/windia-progress-payment-review-lite-1.0.0.zip) · [.skill](../downloads/progress-payment-review/windia-progress-payment-review-lite-1.0.0.skill) · [Agensi Lite](https://agensi.io/skills/windia-qs-construction-progress-payment-review-tool-lite) · [Full edition on Agensi.io](https://agensi.io/skills/windia-qs-construction-progress-payment-review-tool-full)
+### About this skill
 
-## About WINDIA
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
-WINDIA skills are developed by a team led by a Member of the Royal Institution of Chartered Surveyors (MRICS). The team is backed by an engineering and quantity surveying consultancy group with more than 20 years of experience. Its mainland China operating company is Wanzhonglong Project Management Co., Ltd. Its international headquarters are in Hong Kong, and its Southeast Asia operations centre is in Thailand. The group has provided engineering consultancy and project management services on more than 6,000 projects for major developers and manufacturers.
+Check what changed between the last accepted valuation and the current payment application.
 
-This is the fifth AI quantity surveying skill in the WINDIA public product line. Forthcoming tools will cover AI takeoff and pricing workflows based on project-adopted RICS NRM 2 and relevant FIDIC terms, bill of quantities (BOQ) preparation and formatting, cost management, and construction bid levelling. The tools support building, property, commercial and manufacturing teams across the construction cost management lifecycle.
+The contractor may carry a previous quantity into this month or claim a variation twice. Compare the signed contract and priced BOQ or schedule of values with the prior statement, current application, verified site progress and approved changes. Check the period, scope and evidence for each item before recommending a valuation.
 
-## Industry terms
+For quantity surveyors, cost consultants, owners, project controllers, EPC contractors and commercial teams reviewing building contracts and specialist packages after award. Use the agreed measurement method, rate, cut-off and currency. The appointed reviewer decides certification and payment under the contract.
 
-Payment application, progress claim and interim valuation are post-award terms. A BOQ or schedule of values identifies the payment lines. Bid levelling belongs to tender evaluation. Apply RICS NRM 2 only if the adopted measurement basis calls for it. Use the executed FIDIC form and Particular Conditions where applicable.
+Lite provides the intake register, evidence questions and a blank outline. Each source pointer identifies a document, revision and location for follow-up. For detailed calculations, working papers and the review workbook, search Windia QS on Agensi.io.
 
-- [Procore main contract payment applications](https://v2.support.procore.com/en-gb/product-manuals/prime-contracts-project/tutorials/edit-owner-invoices)
-- [RICS interim valuations and payment](https://www.rics.org/content/dam/ricsglobal/documents/standards/Interim-valuations-and-payment_1st-edition.pdf)
-- [RICS New Rules of Measurement](https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/construction-standards/nrm)
-- [FIDIC contract questions](https://fidic.org/node/911)
-- [Procore bid management](https://support.procore.com/products/online/user-guide/project-level/bidding/tutorials/about-bid-management-enhanced-experience)
-- [RICS tendering strategies](https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/construction-standards/black-book/tendering-strategies)
+WINDIA QS Toolkit
+AI Tools for Quantity Surveyors
 
-Watch or star the WINDIA repository for future tools. Contact esofanwentao@gmail.com.
+QS INTELLIGENCE
+Quantity Takeoff · BOQ · Cost Analysis
 
-This is the free WINDIA QS Lite edition. For the complete rules, working papers, detailed checks and formal deliverables, search for WINDIA QS on the Agensi.io Skill Marketplace. Contact: esofanwentao@gmail.com.
+Turn engineering consultancy experience into reusable AI skills. WINDIA combines quantity surveying practice with AI. Across the toolkit, Quantity Takeoff turns drawings into quantities, BOQ Generator structures bills of quantities, Material Estimation forecasts orders, Cost Analysis benchmarks expenditure, Variation Tracking follows changes and Quantity Audit checks claims. These capabilities span design, procurement and final accounts. We help QS firms, independent consultants and owners put practical engineering experience to work. Each skill addresses a specific task.
+
+The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Our vision is to share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide. We value evidence, professional judgement and accountability.
+
+An MRICS member leads our team. The consulting group behind WINDIA has over 20 years of experience in quantity surveying and project management on more than 6,000 projects for clients including leading developers and manufacturers. Wanzhonglong operates in mainland China. Our overseas headquarters are in Hong Kong and our Southeast Asia operations centre is in Thailand.
+
+We are building tools for construction, property, commercial and manufacturing projects. Our roadmap includes tender review and bid levelling, contract risk, interim and final accounts, AI takeoff and pricing, budget checks, cost benchmarking, Chinese and Thai measurement comparisons, BOQs in Chinese, English and Thai, and consistent reporting and management templates. Our aim is to trace every quantity, rate and review decision, including RICS NRM 2 measurement and FIDIC variation and payment reviews where applicable.
+
+Watch or star paulfan-windia/windia-skills on GitHub for updates. Contact esofanwentao@gmail.com.
+
+Search terms
+Construction Progress Payment Review, Payment Application Review, Interim Valuation, Progress Claim, Schedule of Values, Work Completed to Date, Construction Billing, Cumulative Valuation, Change Order Review, Payment Certificate Review, Quantity Surveying, RICS NRM 2, FIDIC, Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit
+
+The Lite edition is released under the MIT License. The commercial Full edition is available separately on Agensi.io under its applicable purchase terms.
+
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.

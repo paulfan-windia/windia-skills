@@ -1,4 +1,4 @@
-This is the free WINDIA QS Lite edition. For the complete rules, working papers, detailed checks and formal deliverables, search for WINDIA QS on the Agensi.io Skill Marketplace. Contact: esofanwentao@gmail.com.
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
 # User Guide
 
@@ -23,4 +23,4 @@ Supply the contract and applicable payment terms, priced BOQ or schedule of valu
 
 Terms include quantity surveying (QS), bill of quantities (BOQ), RICS New Rules of Measurement (NRM), FIDIC contract forms and bid levelling. Keep tender evaluation and the post-award valuation schedule in their respective project stages.
 
-This is the free WINDIA QS Lite edition. For the complete rules, working papers, detailed checks and formal deliverables, search for WINDIA QS on the Agensi.io Skill Marketplace. Contact: esofanwentao@gmail.com.
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.

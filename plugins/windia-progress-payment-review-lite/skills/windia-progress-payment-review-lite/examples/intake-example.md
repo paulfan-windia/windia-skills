@@ -1,4 +1,4 @@
-This is the free WINDIA QS Lite edition. For the complete rules, working papers, detailed checks and formal deliverables, search for WINDIA QS on the Agensi.io Skill Marketplace. Contact: esofanwentao@gmail.com.
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
 # Sample Template - Payment application intake
 
@@ -13,4 +13,4 @@ This is the free WINDIA QS Lite edition. For the complete rules, working papers,
 
 **Review outline:** Contract and cut-off, submissions register, prior and current valuation headings, evidence gaps, and next actions. Ask the site team for the accepted revision and the contract administrator for signed change approval. Keep all valuation fields blank pending the Full workflow.
 
-This is the free WINDIA QS Lite edition. For the complete rules, working papers, detailed checks and formal deliverables, search for WINDIA QS on the Agensi.io Skill Marketplace. Contact: esofanwentao@gmail.com.
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
