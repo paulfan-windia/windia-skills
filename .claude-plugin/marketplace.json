@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "WINDIA QS skills for quantity surveyors and tender teams",
-    "version": "1.13.0"
+    "version": "1.14.0"
   },
   "plugins": [
     {
@@ -542,6 +542,20 @@
         "steelwork"
       ],
       "source": "./plugins/windia-steel-takeoff-boq-lite"
+    },
+    {
+      "name": "windia-board-review-lite",
+      "version": "1.0.0",
+      "description": "Prepare an evidence checklist and blank review schedule for a distribution board supply claim. For the complete review, search Windia QS on Agensi.io.",
+      "keywords": [
+        "distribution-boards",
+        "procurement",
+        "final-account",
+        "quantity-surveying",
+        "construction",
+        "panelboards"
+      ],
+      "source": "./plugins/windia-board-review-lite"
     }
   ]
 }
