@@ -68,6 +68,8 @@
 | [Site Inspection Log Full &#124; WINDIA QS](https://agensi.io/skills/site-inspection-log-full-windia-qs) | 1.0.0 | See Agensi.io | Agensi.io | Live | 2026-12-25 |
 | [Structural Steel Takeoff & Tender BOQ Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/steel-takeoff-boq-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/structural-steel-takeoff-tender-boq-lite-windia-qs) | 2026-12-26 |
 | [Structural Steel Takeoff & Tender BOQ Full &#124; WINDIA QS](https://agensi.io/skills/structural-steel-takeoff-tender-boq-full-windia-qs) | 1.0.0 | See Agensi.io | Agensi.io | Live | 2026-12-26 |
+| [Distribution Board Final Account Review Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/board-review-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/distribution-board-final-account-review-lite-windia-qs) | 2026-12-27 |
+| [Distribution Board Final Account Review Full &#124; WINDIA QS](https://agensi.io/skills/distribution-board-final-account-review-full-windia-qs) | 1.0.0 | See Agensi.io | Agensi.io | Live | 2026-12-27 |
 
 Platform status and prices are recorded from the latest verified listing information. Planned and Pending Review entries are not live offers. Agensi product links are provided when verified; use the search terms below when needed.
 
@@ -137,6 +139,8 @@ Platform status and prices are recorded from the latest verified listing informa
 - **Site Inspection Log Full | WINDIA QS**: `Windia QS Site Inspection Log Full`
 - **Structural Steel Takeoff & Tender BOQ Lite | WINDIA QS**: `Windia QS Structural Steel Takeoff & Tender BOQ Lite`
 - **Structural Steel Takeoff & Tender BOQ Full | WINDIA QS**: `Windia QS Structural Steel Takeoff & Tender BOQ Full`
+- **Distribution Board Final Account Review Lite | WINDIA QS**: `Windia QS Distribution Board Final Account Review Lite`
+- **Distribution Board Final Account Review Full | WINDIA QS**: `Windia QS Distribution Board Final Account Review Full`
 
 ## Planned skills
 
@@ -1853,6 +1857,68 @@ Watch or star paulfan-windia/windia-skills on GitHub for updates. Contact esofan
 
 Search terms
 Structural steel takeoff, Steel quantity takeoff, Steel bill of quantities, Structural steel estimating, Tender BOQ, Steel weight calculation, Connection plate takeoff, Bolt schedule, Steelwork measurement, Steel framing bid package
+
+### Distribution Board Final Account Review Lite | WINDIA QS
+
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+
+Trace every board to a signed receipt and every rate to its contract.
+
+Review the supplier's final account after delivery and before sign-off. Compare the purchase order, supplier claim, signed receipts, returns and approved changes by building and model. Identify quantity and rate differences, separate payment adjustments and explain what the buyer can substantiate.
+
+Use this for residential distribution boards, multimedia enclosures and dedicated electrical panels. Separate installation from supply first. Quantity surveyors, owners, EPC contractors, procurement teams, cost consultants and data reviewers can use the findings to prepare for sign-off. Electrical design, certification and payment approval remain with the appointed professionals.
+
+Lite provides a document checklist, a workflow outline and empty review headings. Full adds calculations, the evidence register, a worked case, two Excel workbooks and two Word documents.
+
+WINDIA QS Toolkit
+AI Tools for Quantity Surveyors
+
+QS INTELLIGENCE
+Quantity Takeoff · BOQ · Cost Analysis
+
+Turn engineering consulting experience into reusable intelligence. WINDIA combines quantity surveying practice with AI. Across the toolkit, Quantity Takeoff turns drawings into quantities, BOQ Generator structures bills of quantities, Material Estimation forecasts orders, Cost Analysis benchmarks expenditure, Variation Tracking follows changes and Quantity Audit checks claims. These capabilities span design, procurement and final accounts. We help QS firms, independent consultants and owners put practical engineering experience to work. Each skill addresses a specific task.
+
+The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Our mission is to turn engineering consultancy experience into reusable AI skills. Our vision is to share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide. We value evidence, professional judgement and accountability.
+
+An MRICS member leads our team. The consulting group behind WINDIA has over 20 years of experience in quantity surveying and project management on more than 6,000 projects for clients including leading developers and manufacturers. Wanzhonglong operates in mainland China. Our overseas headquarters are in Hong Kong and our Southeast Asia operations centre is in Thailand.
+
+We are building tools for construction, property, commercial and manufacturing projects. Our roadmap includes tender review and bid levelling, contract risk, interim and final accounts, AI takeoff and pricing, budget checks, cost benchmarking, Chinese and Thai measurement comparisons, BOQs in Chinese, English and Thai, and consistent reporting and management templates. Our aim is to trace every quantity, rate and review decision, including RICS NRM 2 measurement and FIDIC variation and payment reviews where applicable.
+
+Watch or star paulfan-windia/windia-skills on GitHub for updates. Contact esofanwentao@gmail.com.
+
+Search terms
+Distribution board final account review, Electrical panelboard procurement, Supplier invoice reconciliation, Three-way matching, Purchase order reconciliation, Goods receipt verification, Electrical supply contract, Contract rate review, Variation valuation, Final account reconciliation, Quantity Surveying, Quantity Takeoff, BOQ, BOQ Generator, Material Estimation, Cost Analysis, Variation Tracking, Quantity Audit
+
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+
+### Distribution Board Final Account Review Full | WINDIA QS
+
+Trace every board to a signed receipt and every rate to its contract.
+
+Review the supplier's final account after delivery and before sign-off. Compare the purchase order, supplier claim, signed receipts, returns and approved changes by building and model. Identify quantity and rate differences, separate payment adjustments and explain what the buyer can substantiate.
+
+Use this for residential distribution boards, multimedia enclosures and dedicated electrical panels. Separate installation from supply first. Quantity surveyors, owners, EPC contractors, procurement teams, cost consultants and data reviewers can use the findings to prepare for sign-off. Electrical design, certification and payment approval remain with the appointed professionals.
+
+Full delivers an Excel review workbook, a confirmation workbook with sign-off fields, a Word cover and a review report. Follow the 47-line worked case from receipt to assessment. Lite covers planning only.
+
+WINDIA QS Toolkit
+AI Tools for Quantity Surveyors
+
+QS INTELLIGENCE
+Quantity Takeoff · BOQ · Cost Analysis
+
+Turn engineering consulting experience into reusable intelligence. WINDIA combines quantity surveying practice with AI. Across the toolkit, Quantity Takeoff turns drawings into quantities, BOQ Generator structures bills of quantities, Material Estimation forecasts orders, Cost Analysis benchmarks expenditure, Variation Tracking follows changes and Quantity Audit checks claims. These capabilities span design, procurement and final accounts. We help QS firms, independent consultants and owners put practical engineering experience to work. Each skill addresses a specific task.
+
+The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Our mission is to turn engineering consultancy experience into reusable AI skills. Our vision is to share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide. We value evidence, professional judgement and accountability.
+
+An MRICS member leads our team. The consulting group behind WINDIA has over 20 years of experience in quantity surveying and project management on more than 6,000 projects for clients including leading developers and manufacturers. Wanzhonglong operates in mainland China. Our overseas headquarters are in Hong Kong and our Southeast Asia operations centre is in Thailand.
+
+We are building tools for construction, property, commercial and manufacturing projects. Our roadmap includes tender review and bid levelling, contract risk, interim and final accounts, AI takeoff and pricing, budget checks, cost benchmarking, Chinese and Thai measurement comparisons, BOQs in Chinese, English and Thai, and consistent reporting and management templates. Our aim is to trace every quantity, rate and review decision, including RICS NRM 2 measurement and FIDIC variation and payment reviews where applicable.
+
+Watch or star paulfan-windia/windia-skills on GitHub for updates. Contact esofanwentao@gmail.com.
+
+Search terms
+Distribution board final account review, Electrical panelboard procurement, Supplier invoice reconciliation, Three-way matching, Purchase order reconciliation, Goods receipt verification, Electrical supply contract, Contract rate review, Variation valuation, Final account reconciliation, Quantity Surveying, Quantity Takeoff, BOQ, BOQ Generator, Material Estimation, Cost Analysis, Variation Tracking, Quantity Audit
 
 ## Maintenance
 
