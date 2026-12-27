@@ -2275,6 +2275,65 @@
         "Quantity Audit"
       ],
       "hide_price": true
+    },
+    {
+      "id": "YD-SK-JS-019",
+      "name": "MEP Material Price Adjustment Lite | WINDIA QS",
+      "edition": "Lite",
+      "price_usd": 0,
+      "pricing_model": "free",
+      "platform": "GitHub / Agensi.io",
+      "version": "1.0.0",
+      "status": "Available",
+      "verified_on": "2026-12-27",
+      "agensi_status": "Live",
+      "agensi_url": "https://agensi.io/skills/mep-material-price-adjustment-lite-windia-qs",
+      "url": "https://github.com/paulfan-windia/windia-skills/blob/main/docs/mep-price-adjustment-lite.md",
+      "search_term": "Windia QS MEP Material Price Adjustment Lite",
+      "about": "This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.\n\nTrace each price movement from the contract to the payment application.\n\nFor commercial mechanical, electrical and plumbing (MEP) main contracts, compare the BOQ and measured quantities with agreed base prices, period quotations and the contractor's claim. Check which materials qualify, which dates apply and whether the adjustment increases or reduces the amount due.\n\nUse this during interim valuations and final account review. Quantity surveyors, EPC contractors, developers, cost consultants, procurement teams and client reviewers can agree the evidence needed before commercial sign-off. Benchmark teams can retain comparable records. The signed contract governs eligibility. The skill does not certify payment or supply market quotations.\n\nLite gives you a document request, a workflow preview and empty review headings. Full adds calculations, an evidence register, a worked case and an Excel valuation. Search Windia QS on Agensi.io.\n\nWINDIA QS Toolkit\nAI Tools for Quantity Surveyors\n\nQS INTELLIGENCE\nQuantity Takeoff · BOQ · Cost Analysis\n\nTurn engineering consulting experience into reusable intelligence. WINDIA combines quantity surveying practice with AI. Across the toolkit, Quantity Takeoff turns drawings into quantities, BOQ Generator structures bills of quantities, Material Estimation forecasts orders, Cost Analysis benchmarks expenditure, Variation Tracking follows changes and Quantity Audit checks claims. These capabilities span design, procurement and final accounts. We help QS firms, independent consultants and owners put practical engineering experience to work. Each skill addresses a specific task.\n\nThe name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Our mission is to turn engineering consultancy experience into reusable AI skills. Our vision is to share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide. We value evidence, professional judgement and accountability.\n\nAn MRICS member leads our team. The consulting group behind WINDIA has over 20 years of experience in quantity surveying and project management on more than 6,000 projects for clients including leading developers and manufacturers. Wanzhonglong operates in mainland China. Our overseas headquarters are in Hong Kong and our Southeast Asia operations centre is in Thailand.\n\nWe are building tools for construction, property, commercial and manufacturing projects. Our roadmap includes tender review and bid levelling, contract risk, interim and final accounts, AI takeoff and pricing, budget checks, cost benchmarking, Chinese and Thai measurement comparisons, BOQs in Chinese, English and Thai, and consistent reporting and management templates. Our aim is to trace every quantity, rate and review decision, including RICS NRM 2 measurement and FIDIC variation and payment reviews where applicable.\n\nWatch or star paulfan-windia/windia-skills on GitHub for updates. Contact esofanwentao@gmail.com.\n\nSearch terms\nMEP material price adjustment, Construction price escalation, Material escalation clause, Copper price adjustment, Steel price fluctuations, MEP cost reconciliation, Final account review, Contract price adjustment, Construction cost indices, Interim valuation\n\nThis is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.",
+      "product_line": "MEP Material Price Adjustment",
+      "search_keywords": [
+        "MEP material price adjustment",
+        "Construction price escalation",
+        "Material escalation clause",
+        "Copper price adjustment",
+        "Steel price fluctuations",
+        "MEP cost reconciliation",
+        "Final account review",
+        "Contract price adjustment",
+        "Construction cost indices",
+        "Interim valuation"
+      ]
+    },
+    {
+      "id": "YD-SK-JS-020",
+      "name": "MEP Material Price Adjustment Full | WINDIA QS",
+      "edition": "Full",
+      "price_usd": null,
+      "pricing_model": "one_time",
+      "platform": "Agensi.io",
+      "version": "1.0.0",
+      "status": "Live",
+      "verified_on": "2026-12-27",
+      "agensi_status": "Live",
+      "agensi_url": "https://agensi.io/skills/mep-material-price-adjustment-full-windia-qs",
+      "url": "https://agensi.io/skills/mep-material-price-adjustment-full-windia-qs",
+      "search_term": "Windia QS MEP Material Price Adjustment Full",
+      "about": "Trace each price movement from the contract to the payment application.\n\nFor commercial mechanical, electrical and plumbing (MEP) main contracts, compare the BOQ and measured quantities with agreed base prices, period quotations and the contractor's claim. Check which materials qualify, which dates apply and whether the adjustment increases or reduces the amount due.\n\nUse this during interim valuations and final account review. Quantity surveyors, EPC contractors, developers, cost consultants, procurement teams and client reviewers can agree the evidence needed before commercial sign-off. Benchmark teams can retain comparable records. The signed contract governs eligibility. The skill does not certify payment or supply market quotations.\n\nFull includes a worked commercial MEP case, editable inputs, an Excel builder, a quotation register, rates, exclusions, a tax summary and templates for claims and indexation. Trace differences to individual bill lines. Lite is limited to planning.\n\nWINDIA QS Toolkit\nAI Tools for Quantity Surveyors\n\nQS INTELLIGENCE\nQuantity Takeoff · BOQ · Cost Analysis\n\nTurn engineering consulting experience into reusable intelligence. WINDIA combines quantity surveying practice with AI. Across the toolkit, Quantity Takeoff turns drawings into quantities, BOQ Generator structures bills of quantities, Material Estimation forecasts orders, Cost Analysis benchmarks expenditure, Variation Tracking follows changes and Quantity Audit checks claims. These capabilities span design, procurement and final accounts. We help QS firms, independent consultants and owners put practical engineering experience to work. Each skill addresses a specific task.\n\nThe name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Our mission is to turn engineering consultancy experience into reusable AI skills. Our vision is to share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide. We value evidence, professional judgement and accountability.\n\nAn MRICS member leads our team. The consulting group behind WINDIA has over 20 years of experience in quantity surveying and project management on more than 6,000 projects for clients including leading developers and manufacturers. Wanzhonglong operates in mainland China. Our overseas headquarters are in Hong Kong and our Southeast Asia operations centre is in Thailand.\n\nWe are building tools for construction, property, commercial and manufacturing projects. Our roadmap includes tender review and bid levelling, contract risk, interim and final accounts, AI takeoff and pricing, budget checks, cost benchmarking, Chinese and Thai measurement comparisons, BOQs in Chinese, English and Thai, and consistent reporting and management templates. Our aim is to trace every quantity, rate and review decision, including RICS NRM 2 measurement and FIDIC variation and payment reviews where applicable.\n\nWatch or star paulfan-windia/windia-skills on GitHub for updates. Contact esofanwentao@gmail.com.\n\nSearch terms\nMEP material price adjustment, Construction price escalation, Material escalation clause, Copper price adjustment, Steel price fluctuations, MEP cost reconciliation, Final account review, Contract price adjustment, Construction cost indices, Interim valuation",
+      "product_line": "MEP Material Price Adjustment",
+      "search_keywords": [
+        "MEP material price adjustment",
+        "Construction price escalation",
+        "Material escalation clause",
+        "Copper price adjustment",
+        "Steel price fluctuations",
+        "MEP cost reconciliation",
+        "Final account review",
+        "Contract price adjustment",
+        "Construction cost indices",
+        "Interim valuation"
+      ],
+      "hide_price": true
     }
   ],
   "roadmap": [
