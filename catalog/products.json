@@ -2334,6 +2334,65 @@
         "Interim valuation"
       ],
       "hide_price": true
+    },
+    {
+      "id": "YD-SK-SL-019",
+      "name": "Wall Insulation Takeoff Lite | WINDIA QS",
+      "edition": "Lite",
+      "price_usd": 0,
+      "pricing_model": "free",
+      "platform": "GitHub / Agensi.io",
+      "version": "1.0.0",
+      "status": "Available",
+      "verified_on": "2026-12-27",
+      "agensi_status": "Live",
+      "agensi_url": "https://agensi.io/skills/wall-insulation-takeoff-lite-windia-qs",
+      "url": "https://github.com/paulfan-windia/windia-skills/blob/main/docs/wall-insulation-takeoff-lite.md",
+      "search_term": "Windia QS Wall Insulation Takeoff Lite",
+      "about": "This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.\n\nMeasure the insulation on the inside face of external walls and see why the final bill differs from the claim.\n\nA missed window on a typical floor can change the valuation of an entire block. Compare residential plans, sections and opening schedules with the installed work, the bill of quantities (BOQ) and the contractor's submission. Identify which rooms repeat, which reveals were insulated and where the agreed rate applies.\n\nUse this workflow for residential takeoff, interim checks and final account review. It helps quantity surveyors, cost consultants, developers, owners, EPC contractors, procurement teams and reviewers agree scope before payment. Benchmark teams can separate comparable assemblies. External insulation, thermal design and payment certification are outside scope.\n\nLite provides a preparation checklist, workflow preview and empty headings only. For measured quantities, a worked case and a traceable Excel review, search Windia QS on Agensi.io.\n\nWINDIA QS Toolkit\nAI Tools for Quantity Surveyors\n\nQS INTELLIGENCE\nQuantity Takeoff · BOQ · Cost Analysis\n\nTurn engineering consulting experience into reusable intelligence. WINDIA combines quantity surveying practice with AI. Across the toolkit, Quantity Takeoff turns drawings into quantities, BOQ Generator structures bills of quantities, Material Estimation forecasts orders, Cost Analysis benchmarks expenditure, Variation Tracking follows changes and Quantity Audit checks claims. These capabilities span design, procurement and final accounts. We help QS firms, independent consultants and owners put practical engineering experience to work. Each skill addresses a specific task.\n\nThe name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Our mission is to turn engineering consultancy experience into reusable AI skills. Our vision is to share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide. We value evidence, professional judgement and accountability.\n\nAn MRICS member leads our team. The consulting group behind WINDIA has over 20 years of experience in quantity surveying and project management on more than 6,000 projects for clients including leading developers and manufacturers. Wanzhonglong operates in mainland China. Our overseas headquarters are in Hong Kong and our Southeast Asia operations centre is in Thailand.\n\nWe are building tools for construction, property, commercial and manufacturing projects. Our roadmap includes tender review and bid levelling, contract risk, interim and final accounts, AI takeoff and pricing, budget checks, cost benchmarking, Chinese and Thai measurement comparisons, BOQs in Chinese, English and Thai, and consistent reporting and management templates. Our aim is to trace every quantity, rate and review decision, including RICS NRM 2 measurement and FIDIC variation and payment reviews where applicable.\n\nWatch or star paulfan-windia/windia-skills on GitHub for updates. Contact esofanwentao@gmail.com.\n\nSearch terms\nWall insulation takeoff, Internal wall insulation, Insulation estimating, Residential quantity takeoff, Net wall area, Window deductions, Insulation BOQ, Final account review, Construction cost estimating, Reconciliation of quantities\n\nThis is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.",
+      "product_line": "Wall Insulation Takeoff",
+      "search_keywords": [
+        "Wall insulation takeoff",
+        "Internal wall insulation",
+        "Insulation estimating",
+        "Residential quantity takeoff",
+        "Net wall area",
+        "Window deductions",
+        "Insulation BOQ",
+        "Final account review",
+        "Construction cost estimating",
+        "Reconciliation of quantities"
+      ]
+    },
+    {
+      "id": "YD-SK-SL-020",
+      "name": "Wall Insulation Takeoff Full | WINDIA QS",
+      "edition": "Full",
+      "price_usd": null,
+      "pricing_model": "one_time",
+      "platform": "Agensi.io",
+      "version": "1.0.0",
+      "status": "Live",
+      "verified_on": "2026-12-27",
+      "agensi_status": "Live",
+      "agensi_url": "https://agensi.io/skills/wall-insulation-takeoff-full-windia-qs",
+      "url": "https://agensi.io/skills/wall-insulation-takeoff-full-windia-qs",
+      "search_term": "Windia QS Wall Insulation Takeoff Full",
+      "about": "Measure the insulation on the inside face of external walls and see why the final bill differs from the claim.\n\nA missed window on a typical floor can change the valuation of an entire block. Compare residential plans, sections and opening schedules with the installed work, the bill of quantities (BOQ) and the contractor's submission. Identify which rooms repeat, which reveals were insulated and where the agreed rate applies.\n\nUse this workflow for residential takeoff, interim checks and final account review. It helps quantity surveyors, cost consultants, developers, owners, EPC contractors, procurement teams and reviewers agree scope before payment. Benchmark teams can separate comparable assemblies. External insulation, thermal design and payment certification are outside scope.\n\nFull includes a worked eight-floor case, a DXF path reader, editable schedules, an Excel builder and review checks. Follow each bill item back to its wall, openings and rate evidence. Lite covers planning only.\n\nWINDIA QS Toolkit\nAI Tools for Quantity Surveyors\n\nQS INTELLIGENCE\nQuantity Takeoff · BOQ · Cost Analysis\n\nTurn engineering consulting experience into reusable intelligence. WINDIA combines quantity surveying practice with AI. Across the toolkit, Quantity Takeoff turns drawings into quantities, BOQ Generator structures bills of quantities, Material Estimation forecasts orders, Cost Analysis benchmarks expenditure, Variation Tracking follows changes and Quantity Audit checks claims. These capabilities span design, procurement and final accounts. We help QS firms, independent consultants and owners put practical engineering experience to work. Each skill addresses a specific task.\n\nThe name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Our mission is to turn engineering consultancy experience into reusable AI skills. Our vision is to share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide. We value evidence, professional judgement and accountability.\n\nAn MRICS member leads our team. The consulting group behind WINDIA has over 20 years of experience in quantity surveying and project management on more than 6,000 projects for clients including leading developers and manufacturers. Wanzhonglong operates in mainland China. Our overseas headquarters are in Hong Kong and our Southeast Asia operations centre is in Thailand.\n\nWe are building tools for construction, property, commercial and manufacturing projects. Our roadmap includes tender review and bid levelling, contract risk, interim and final accounts, AI takeoff and pricing, budget checks, cost benchmarking, Chinese and Thai measurement comparisons, BOQs in Chinese, English and Thai, and consistent reporting and management templates. Our aim is to trace every quantity, rate and review decision, including RICS NRM 2 measurement and FIDIC variation and payment reviews where applicable.\n\nWatch or star paulfan-windia/windia-skills on GitHub for updates. Contact esofanwentao@gmail.com.\n\nSearch terms\nWall insulation takeoff, Internal wall insulation, Insulation estimating, Residential quantity takeoff, Net wall area, Window deductions, Insulation BOQ, Final account review, Construction cost estimating, Reconciliation of quantities",
+      "product_line": "Wall Insulation Takeoff",
+      "search_keywords": [
+        "Wall insulation takeoff",
+        "Internal wall insulation",
+        "Insulation estimating",
+        "Residential quantity takeoff",
+        "Net wall area",
+        "Window deductions",
+        "Insulation BOQ",
+        "Final account review",
+        "Construction cost estimating",
+        "Reconciliation of quantities"
+      ],
+      "hide_price": true
     }
   ],
   "roadmap": [

@@ -72,6 +72,8 @@
 | [Distribution Board Final Account Review Full &#124; WINDIA QS](https://agensi.io/skills/distribution-board-final-account-review-full-windia-qs) | 1.0.0 | See Agensi.io | Agensi.io | Live | 2026-12-27 |
 | [MEP Material Price Adjustment Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/mep-price-adjustment-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/mep-material-price-adjustment-lite-windia-qs) | 2026-12-27 |
 | [MEP Material Price Adjustment Full &#124; WINDIA QS](https://agensi.io/skills/mep-material-price-adjustment-full-windia-qs) | 1.0.0 | See Agensi.io | Agensi.io | Live | 2026-12-27 |
+| [Wall Insulation Takeoff Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/wall-insulation-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/wall-insulation-takeoff-lite-windia-qs) | 2026-12-27 |
+| [Wall Insulation Takeoff Full &#124; WINDIA QS](https://agensi.io/skills/wall-insulation-takeoff-full-windia-qs) | 1.0.0 | See Agensi.io | Agensi.io | Live | 2026-12-27 |
 
 Platform status and prices are recorded from the latest verified listing information. Planned and Pending Review entries are not live offers. Agensi product links are provided when verified; use the search terms below when needed.
 
@@ -145,6 +147,8 @@ Platform status and prices are recorded from the latest verified listing informa
 - **Distribution Board Final Account Review Full | WINDIA QS**: `Windia QS Distribution Board Final Account Review Full`
 - **MEP Material Price Adjustment Lite | WINDIA QS**: `Windia QS MEP Material Price Adjustment Lite`
 - **MEP Material Price Adjustment Full | WINDIA QS**: `Windia QS MEP Material Price Adjustment Full`
+- **Wall Insulation Takeoff Lite | WINDIA QS**: `Windia QS Wall Insulation Takeoff Lite`
+- **Wall Insulation Takeoff Full | WINDIA QS**: `Windia QS Wall Insulation Takeoff Full`
 
 ## Planned skills
 
@@ -1985,6 +1989,68 @@ Watch or star paulfan-windia/windia-skills on GitHub for updates. Contact esofan
 
 Search terms
 MEP material price adjustment, Construction price escalation, Material escalation clause, Copper price adjustment, Steel price fluctuations, MEP cost reconciliation, Final account review, Contract price adjustment, Construction cost indices, Interim valuation
+
+### Wall Insulation Takeoff Lite | WINDIA QS
+
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+
+Measure the insulation on the inside face of external walls and see why the final bill differs from the claim.
+
+A missed window on a typical floor can change the valuation of an entire block. Compare residential plans, sections and opening schedules with the installed work, the bill of quantities (BOQ) and the contractor's submission. Identify which rooms repeat, which reveals were insulated and where the agreed rate applies.
+
+Use this workflow for residential takeoff, interim checks and final account review. It helps quantity surveyors, cost consultants, developers, owners, EPC contractors, procurement teams and reviewers agree scope before payment. Benchmark teams can separate comparable assemblies. External insulation, thermal design and payment certification are outside scope.
+
+Lite provides a preparation checklist, workflow preview and empty headings only. For measured quantities, a worked case and a traceable Excel review, search Windia QS on Agensi.io.
+
+WINDIA QS Toolkit
+AI Tools for Quantity Surveyors
+
+QS INTELLIGENCE
+Quantity Takeoff · BOQ · Cost Analysis
+
+Turn engineering consulting experience into reusable intelligence. WINDIA combines quantity surveying practice with AI. Across the toolkit, Quantity Takeoff turns drawings into quantities, BOQ Generator structures bills of quantities, Material Estimation forecasts orders, Cost Analysis benchmarks expenditure, Variation Tracking follows changes and Quantity Audit checks claims. These capabilities span design, procurement and final accounts. We help QS firms, independent consultants and owners put practical engineering experience to work. Each skill addresses a specific task.
+
+The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Our mission is to turn engineering consultancy experience into reusable AI skills. Our vision is to share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide. We value evidence, professional judgement and accountability.
+
+An MRICS member leads our team. The consulting group behind WINDIA has over 20 years of experience in quantity surveying and project management on more than 6,000 projects for clients including leading developers and manufacturers. Wanzhonglong operates in mainland China. Our overseas headquarters are in Hong Kong and our Southeast Asia operations centre is in Thailand.
+
+We are building tools for construction, property, commercial and manufacturing projects. Our roadmap includes tender review and bid levelling, contract risk, interim and final accounts, AI takeoff and pricing, budget checks, cost benchmarking, Chinese and Thai measurement comparisons, BOQs in Chinese, English and Thai, and consistent reporting and management templates. Our aim is to trace every quantity, rate and review decision, including RICS NRM 2 measurement and FIDIC variation and payment reviews where applicable.
+
+Watch or star paulfan-windia/windia-skills on GitHub for updates. Contact esofanwentao@gmail.com.
+
+Search terms
+Wall insulation takeoff, Internal wall insulation, Insulation estimating, Residential quantity takeoff, Net wall area, Window deductions, Insulation BOQ, Final account review, Construction cost estimating, Reconciliation of quantities
+
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+
+### Wall Insulation Takeoff Full | WINDIA QS
+
+Measure the insulation on the inside face of external walls and see why the final bill differs from the claim.
+
+A missed window on a typical floor can change the valuation of an entire block. Compare residential plans, sections and opening schedules with the installed work, the bill of quantities (BOQ) and the contractor's submission. Identify which rooms repeat, which reveals were insulated and where the agreed rate applies.
+
+Use this workflow for residential takeoff, interim checks and final account review. It helps quantity surveyors, cost consultants, developers, owners, EPC contractors, procurement teams and reviewers agree scope before payment. Benchmark teams can separate comparable assemblies. External insulation, thermal design and payment certification are outside scope.
+
+Full includes a worked eight-floor case, a DXF path reader, editable schedules, an Excel builder and review checks. Follow each bill item back to its wall, openings and rate evidence. Lite covers planning only.
+
+WINDIA QS Toolkit
+AI Tools for Quantity Surveyors
+
+QS INTELLIGENCE
+Quantity Takeoff · BOQ · Cost Analysis
+
+Turn engineering consulting experience into reusable intelligence. WINDIA combines quantity surveying practice with AI. Across the toolkit, Quantity Takeoff turns drawings into quantities, BOQ Generator structures bills of quantities, Material Estimation forecasts orders, Cost Analysis benchmarks expenditure, Variation Tracking follows changes and Quantity Audit checks claims. These capabilities span design, procurement and final accounts. We help QS firms, independent consultants and owners put practical engineering experience to work. Each skill addresses a specific task.
+
+The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Our mission is to turn engineering consultancy experience into reusable AI skills. Our vision is to share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide. We value evidence, professional judgement and accountability.
+
+An MRICS member leads our team. The consulting group behind WINDIA has over 20 years of experience in quantity surveying and project management on more than 6,000 projects for clients including leading developers and manufacturers. Wanzhonglong operates in mainland China. Our overseas headquarters are in Hong Kong and our Southeast Asia operations centre is in Thailand.
+
+We are building tools for construction, property, commercial and manufacturing projects. Our roadmap includes tender review and bid levelling, contract risk, interim and final accounts, AI takeoff and pricing, budget checks, cost benchmarking, Chinese and Thai measurement comparisons, BOQs in Chinese, English and Thai, and consistent reporting and management templates. Our aim is to trace every quantity, rate and review decision, including RICS NRM 2 measurement and FIDIC variation and payment reviews where applicable.
+
+Watch or star paulfan-windia/windia-skills on GitHub for updates. Contact esofanwentao@gmail.com.
+
+Search terms
+Wall insulation takeoff, Internal wall insulation, Insulation estimating, Residential quantity takeoff, Net wall area, Window deductions, Insulation BOQ, Final account review, Construction cost estimating, Reconciliation of quantities
 
 ## Maintenance
 

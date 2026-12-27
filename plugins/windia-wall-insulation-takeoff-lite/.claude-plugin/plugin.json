@@ -1,0 +1,18 @@
+{
+  "name": "windia-wall-insulation-takeoff-lite",
+  "version": "1.0.0",
+  "description": "Plan a residential wall insulation takeoff with a document checklist and blank BOQ headings. For calculations, search Windia QS on Agensi.io.",
+  "keywords": [
+    "wall-insulation-takeoff",
+    "boq",
+    "quantity-takeoff",
+    "quantity-surveying",
+    "construction",
+    "cost-analysis"
+  ],
+  "author": {
+    "name": "WINDIA",
+    "email": "esofanwentao@gmail.com"
+  },
+  "license": "MIT"
+}
