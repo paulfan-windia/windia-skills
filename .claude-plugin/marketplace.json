@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "WINDIA QS skills for quantity surveyors and tender teams",
-    "version": "1.14.0"
+    "version": "1.15.0"
   },
   "plugins": [
     {
@@ -556,6 +556,20 @@
         "panelboards"
       ],
       "source": "./plugins/windia-board-review-lite"
+    },
+    {
+      "name": "windia-mep-price-adjustment-lite",
+      "version": "1.0.0",
+      "description": "Plan an MEP price review with an evidence checklist and blank headings. For calculations, search Windia QS on Agensi.io.",
+      "keywords": [
+        "mep-price-adjustment",
+        "boq",
+        "quantity-takeoff",
+        "quantity-surveying",
+        "construction",
+        "cost-analysis"
+      ],
+      "source": "./plugins/windia-mep-price-adjustment-lite"
     }
   ]
 }

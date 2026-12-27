@@ -1,0 +1,18 @@
+{
+  "name": "windia-mep-price-adjustment-lite",
+  "version": "1.0.0",
+  "description": "Plan an MEP price review with an evidence checklist and blank headings. For calculations, search Windia QS on Agensi.io.",
+  "keywords": [
+    "mep-price-adjustment",
+    "boq",
+    "quantity-takeoff",
+    "quantity-surveying",
+    "construction",
+    "cost-analysis"
+  ],
+  "author": {
+    "name": "WINDIA",
+    "email": "esofanwentao@gmail.com"
+  },
+  "license": "MIT"
+}
