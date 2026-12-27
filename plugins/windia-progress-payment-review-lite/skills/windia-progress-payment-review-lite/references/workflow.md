@@ -1,4 +1,4 @@
-This is the free WINDIA QS Lite edition. For the complete rules, working papers, detailed checks and formal deliverables, search for WINDIA QS on the Agensi.io Skill Marketplace. Contact: esofanwentao@gmail.com.
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
 # Six-step workflow
 
@@ -9,4 +9,4 @@ This is the free WINDIA QS Lite edition. For the complete rules, working papers,
 5. **Render.** Produce the deliverables allowed by the edition. Keep unsupported items visible.
 6. **Capture the Skill baseline.** Save the edition, version, source schema, validation results, example fixtures and publication receipt. Re-test against the contract basis on each new project.
 
-This is the free WINDIA QS Lite edition. For the complete rules, working papers, detailed checks and formal deliverables, search for WINDIA QS on the Agensi.io Skill Marketplace. Contact: esofanwentao@gmail.com.
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
