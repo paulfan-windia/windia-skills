@@ -1,7 +1,7 @@
 {
   "name": "windia-construction-cost-benchmarking-lite",
-  "description": "Use historical project cost benchmarks to check structural quantities and composite costs per unit area in a pre-tender Approximate BOQ, identify quantity and cost variances, and trace each finding to its source.",
-  "version": "1.0.0",
+  "description": "Plan a pre-tender comparison with a source checklist, a blank review outline and questions for the QS team. For the full Excel report, search for Windia QS on Agensi.io.",
+  "version": "1.1.0",
   "author": {
     "name": "WINDIA",
     "email": "esofanwentao@gmail.com"
@@ -30,7 +30,15 @@
     "reinforcement-concrete-content",
     "traceable-cost-variance",
     "composite-unit-cost-benchmarking",
-    "element-content-analysis"
+    "element-content-analysis",
+    "quantity-takeoff",
+    "boq",
+    "cost-analysis",
+    "boq-generator",
+    "material-estimation",
+    "variation-tracking",
+    "quantity-audit",
+    "bid-levelling"
   ],
   "homepage": "https://github.com/paulfan-windia/windia-skills/blob/main/docs/construction-cost-benchmarking-lite.md"
 }

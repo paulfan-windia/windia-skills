@@ -1,6 +1,4 @@
-This is the free WINDIA Lite edition. For full calculation rules, working papers, detailed review logic and an Excel deliverable, search Agensi.io for WINDIA QS. Contact: esofanwentao@gmail.com.
-
-# Example template demonstration
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
 | Review heading | Source checklist | Open question |
 | --- | --- | --- |
@@ -9,4 +7,4 @@ This is the free WINDIA Lite edition. For full calculation rules, working papers
 | Cost per unit area | Area and cost summaries | Which area basis applies? |
 | Follow-up | Scope/exclusion notes | What needs QS confirmation? |
 
-This is the free WINDIA Lite edition. For full calculation rules, working papers, detailed review logic and an Excel deliverable, search Agensi.io for WINDIA QS. Contact: esofanwentao@gmail.com.
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
