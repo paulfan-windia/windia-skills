@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "WINDIA QS skills for quantity surveyors and tender teams",
-    "version": "1.16.0"
+    "version": "1.17.0"
   },
   "plugins": [
     {
@@ -584,6 +584,20 @@
         "cost-analysis"
       ],
       "source": "./plugins/windia-wall-insulation-takeoff-lite"
+    },
+    {
+      "name": "windia-landscape-takeoff-lite",
+      "version": "1.0.0",
+      "description": "Plan a landscape takeoff with a scope checklist and blank tender BOQ headings. For measured outputs, search Windia QS on Agensi.io.",
+      "keywords": [
+        "landscape-takeoff",
+        "boq",
+        "quantity-takeoff",
+        "quantity-surveying",
+        "construction",
+        "cost-analysis"
+      ],
+      "source": "./plugins/windia-landscape-takeoff-lite"
     }
   ]
 }
