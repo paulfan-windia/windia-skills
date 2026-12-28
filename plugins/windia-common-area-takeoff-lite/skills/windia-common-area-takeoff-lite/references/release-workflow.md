@@ -1,4 +1,4 @@
-This is the free WINDIA QS Lite edition. For the complete rules, working papers, detailed checks and formal deliverables, search WINDIA QS on the Agensi.io Skill Marketplace and select WINDIA QS Common-Area Takeoff & BOQ Tool (Full). Contact esofanwentao@gmail.com.
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
 # Six-stage release workflow
 
@@ -9,4 +9,4 @@ This is the free WINDIA QS Lite edition. For the complete rules, working papers,
 5. Render the English instructions and outputs, then verify labels, links and evidence.
 6. Package the skill with the guide and examples. Verify the ZIP and .skill payload and record the release.
 
-This is the free WINDIA QS Lite edition. For the complete rules, working papers, detailed checks and formal deliverables, search WINDIA QS on the Agensi.io Skill Marketplace and select WINDIA QS Common-Area Takeoff & BOQ Tool (Full). Contact esofanwentao@gmail.com.
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
