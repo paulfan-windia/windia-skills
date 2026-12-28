@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "WINDIA QS skills for quantity surveyors and tender teams",
-    "version": "1.18.0"
+    "version": "1.19.0"
   },
   "plugins": [
     {
@@ -606,6 +606,20 @@
         "cost-analysis"
       ],
       "source": "./plugins/windia-landscape-takeoff-lite"
+    },
+    {
+      "name": "windia-contract-clause-review-lite",
+      "version": "1.0.0",
+      "description": "Plan a pre-signature contract review with a document checklist and blank headings. For Full, search Windia QS on Agensi.io.",
+      "keywords": [
+        "contract-clause-review",
+        "boq",
+        "contract-risk",
+        "quantity-surveying",
+        "construction",
+        "cost-analysis"
+      ],
+      "source": "./plugins/windia-contract-clause-review-lite"
     }
   ]
 }
