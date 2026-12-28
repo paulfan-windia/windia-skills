@@ -1,32 +1,50 @@
-This is the free Lite edition. For the full measurement rules, working papers, detailed checks and formal deliverables, search for **Windia QS** in the [Agensi.io Skill Marketplace](https://agensi.io/skills/windia-qs-ai-floodlighting-takeoff-tender-boq-tool-full). Contact esofanwentao@gmail.com.
+This is the free Lite edition. For full measurement rules, working papers, detailed checks and tender deliverables, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
-# About this skill
+# Floodlighting Takeoff & Tender BOQ Lite | WINDIA QS
+
+Plan a lighting takeoff from DXF with a drawing checklist and blank tender BOQ outline. For the Full edition, search for Windia QS on Agensi.io.
 
 **Turn façade and landscape lighting DXF construction drawings into a tender bill of quantities with circuit-level takeoff.**
 
-**From floodlighting and nightscape DXF drawings to a traceable tender bill of quantities.**
+A cable route can serve two circuits. A strip can appear on both the plan and the elevation. Compare the approved drawings with the lighting schedule and circuit diagram before issuing a tender so each item has a clear basis.
 
-Prepare a floodlighting tender BOQ after locking the drawings and measurement basis. Check quantities and circuit allocation against valid drawings, single-line diagrams, legends and luminaire schedules. Use common source records for BOQ compilation, internal review and confirmed revisions.
+**Product line**  Tender Procurement and BOQ Preparation.
 
-- **Product line**  Tender Procurement and BOQ Preparation.
-- **Project stage**  Pre-tender procurement, after drawing and measurement-basis approval and before the tender package is issued.
-- **Required inputs**  Use revision-controlled ASCII DXF drawings exported from AutoCAD 2004 or later, drawings and system diagrams that match the tender issue, legends, luminaire schedules, and the agreed measurement and scope basis. For revisions, supply the confirmed baseline BOQ and authorised changes.
-- **Edition deliverables**  Drawing intake checklist, a blank BOQ outline and a sample review brief. The Full edition provides the Excel tender BOQ, evidence register, annotated CAD and offline 3D review deliverables.
-- **Comparison objects**  Compare the approved ASCII DXF plans and elevations, system diagrams, legend and luminaire schedule with the draft BOQ or agreed revision baseline. A reference BOQ supplies item structure and formatting only.
-- **Review decisions**  Check fixture types, ratings, counts, route lengths, conduit, equipment and circuits. Flag duplicate plan/elevation geometry, omissions, owner-supplied scope, shared routes, vertical estimates and schedule conflicts.
-- **Deliverable use**  Pre-tender BOQ preparation, internal quantity review and controlled revisions. Route design selection, bid levelling, rate build-ups and final-account certification through the project’s corresponding processes.
-- **Scope**  Façade, landscape and nightscape lighting for development show areas, residential lobbies, entrance canopies, commercial areas, sunken courtyards and pergolas. Covers luminaires, LED strips, cables, conduit, power supplies and distribution equipment. Record undocumented control systems as open items or separately approved provisional items.
-- **Traceability**  Record drawing IDs, revisions and evidence types in a blank review outline. A complete traceability register is a Full feature.
+**Project stage**  After approval of the drawings and measurement basis, before tender issue. Use a confirmed baseline for revisions.
 
-Use the adopted measurement rules and tender requirements, including RICS NRM 2 where specified. Check the applicable FIDIC contract conditions when relevant to scope allocation, BOQ status or downstream variation and payment procedures. The project’s actual documents govern.
+**Scope**  Façade, landscape and nightscape lighting for show areas, lobbies, entrance canopies, commercial spaces, sunken courtyards and pergolas. Covers luminaires, LED strips, cables, conduit, power supplies and distribution equipment.
 
-WINDIA skills are developed by a team led by an MRICS member and backed by an engineering consultancy group with more than 20 years of experience. The group operates in mainland China through Wanzhonglong, with its overseas headquarters in Hong Kong and Southeast Asian operations centre in Thailand. It has provided engineering consultancy and project management services on more than 6,000 projects for clients including leading developers and manufacturers.
+**Inputs and comparison**  Use revision-controlled ASCII DXF plans and elevations from AutoCAD 2004 or later, legends, single-line diagrams, luminaire and equipment schedules, scope boundaries and agreed measurement rules. Compare these with the draft BOQ or approved baseline. A reference bill supplies structure only.
+
+**Review decisions**  Check fixture types, ratings, quantities, circuit assignments and shared routes. Flag overlaps, missing items, owner-supplied work, estimated risers and conflicts in the schedules. Keep undocumented control systems open for clarification.
+
+**Use**  For quantity surveyors, cost consultants, EPC contractors, estimators, procurement teams, developers, owners and reviewers preparing or checking a tender BOQ. Design selection, rate build-ups, bid levelling and final-account certification are separate tasks.
+
+Apply the agreed project rules. Where adopted, use RICS NRM 2 for the measurement basis and review the applicable FIDIC contract conditions for scope, variations and payment.
+
+**Standard deliverables and traceability**  A drawing intake checklist, high-level workflow and blank tender BOQ headings. Record revision and source fields for later review. Full measurement, calculations and formal deliverables require Full.
+
+**Example**  Outline a residential entrance and courtyard tender. List the plan, elevation, luminaire schedule and circuit diagram. Flag missing scope decisions and leave quantity fields blank.
 
 The Lite edition is released under the MIT License. The commercial Full edition is available separately on Agensi.io under its applicable purchase terms.
 
+WINDIA QS Toolkit
+AI Tools for Quantity Surveyors
 
-## Roadmap
+QS INTELLIGENCE
+Quantity Takeoff · BOQ · Cost Analysis
 
-WINDIA QS develops tools for quantity surveyors, consultants, contractors and owners across construction, property, commercial and manufacturing projects. Upcoming work covers quantity takeoff, rate build-ups, BOQ preparation and formatting, bid levelling, contract review, interim valuations, final accounts, cost benchmarking and cross-border measurement workflows. Where adopted, QS teams can apply RICS NRM 2 and check the applicable FIDIC contract provisions. Watch or star the WINDIA GitHub repository for updates.
+Turn engineering consulting experience into reusable intelligence. WINDIA combines quantity surveying practice with AI. Across the toolkit, Quantity Takeoff turns drawings into quantities, BOQ Generator structures bills of quantities, Material Estimation forecasts orders, Cost Analysis benchmarks expenditure, Variation Tracking follows changes and Quantity Audit checks claims. These capabilities span design, procurement and final accounts. We help QS firms, independent consultants and owners put practical engineering experience to work. Each skill addresses a specific task.
 
-This is the free Lite edition. For the full measurement rules, working papers, detailed checks and formal deliverables, search for **Windia QS** in the [Agensi.io Skill Marketplace](https://agensi.io/skills/windia-qs-ai-floodlighting-takeoff-tender-boq-tool-full). Contact esofanwentao@gmail.com.
+The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Our mission is to turn engineering consultancy experience into reusable AI skills. Our vision is to share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide. We value evidence, professional judgement and accountability.
+
+An MRICS member leads our team. The consulting group behind WINDIA has over 20 years of experience in quantity surveying and project management on more than 6,000 projects for clients including leading developers and manufacturers. Wanzhonglong operates in mainland China. Our overseas headquarters are in Hong Kong and our Southeast Asia operations centre is in Thailand.
+
+We are building tools for construction, property, commercial and manufacturing projects. Our roadmap includes tender review and bid levelling, contract risk, interim and final accounts, AI takeoff and pricing, budget checks, cost benchmarking, Chinese and Thai measurement comparisons, BOQs in Chinese, English and Thai, and consistent reporting and management templates. Our aim is to trace every quantity, rate and review decision, including RICS NRM 2 measurement and FIDIC variation and payment reviews where applicable.
+
+Watch or star paulfan-windia/windia-skills on GitHub for updates. Contact esofanwentao@gmail.com.
+
+Search terms
+Floodlighting Quantity Takeoff, Lighting BOQ, DXF Takeoff, Electrical Takeoff, Tender BOQ, Façade Lighting, Landscape Lighting, LED Strip Takeoff, Cable and Conduit Takeoff, Circuit Takeoff, Luminaire Schedule, CAD Takeoff, Quantity Surveying, Electrical Estimating, Bill of Quantities, Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit, RICS NRM 2, FIDIC, Bid Levelling
+
+This is the free Lite edition. For full measurement rules, working papers, detailed checks and tender deliverables, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.

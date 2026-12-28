@@ -1,4 +1,4 @@
-This is the free Lite edition. For the full measurement rules, working papers, detailed checks and formal deliverables, search for **Windia QS** in the [Agensi.io Skill Marketplace](https://agensi.io/skills/windia-qs-ai-floodlighting-takeoff-tender-boq-tool-full). Contact esofanwentao@gmail.com.
+This is the free Lite edition. For full measurement rules, working papers, detailed checks and tender deliverables, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
 # Sample Template Display
 
@@ -10,4 +10,4 @@ Synthetic residential entry and courtyard. Record the plans, elevations, equipme
 | Landscape lighting | Approved plan and circuit diagram | Pending |
 | External cabling and containment | Route drawing and scope boundary | Pending |
 
-This is the free Lite edition. For the full measurement rules, working papers, detailed checks and formal deliverables, search for **Windia QS** in the [Agensi.io Skill Marketplace](https://agensi.io/skills/windia-qs-ai-floodlighting-takeoff-tender-boq-tool-full). Contact esofanwentao@gmail.com.
+This is the free Lite edition. For full measurement rules, working papers, detailed checks and tender deliverables, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.

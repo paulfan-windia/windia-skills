@@ -1,4 +1,4 @@
-This is the free Lite edition. For the full measurement rules, working papers, detailed checks and formal deliverables, search for **Windia QS** in the [Agensi.io Skill Marketplace](https://agensi.io/skills/windia-qs-ai-floodlighting-takeoff-tender-boq-tool-full). Contact esofanwentao@gmail.com.
+This is the free Lite edition. For full measurement rules, working papers, detailed checks and tender deliverables, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
 # User Guide
 
@@ -8,4 +8,4 @@ Draft sections for luminaires, LED strips, cabling, conduit, power supplies and 
 
 Suggested invocation: “Build a preliminary floodlighting tender intake and a blank BOQ outline for the attached drawing schedule. List the open scope and revision questions.”
 
-This is the free Lite edition. For the full measurement rules, working papers, detailed checks and formal deliverables, search for **Windia QS** in the [Agensi.io Skill Marketplace](https://agensi.io/skills/windia-qs-ai-floodlighting-takeoff-tender-boq-tool-full). Contact esofanwentao@gmail.com.
+This is the free Lite edition. For full measurement rules, working papers, detailed checks and tender deliverables, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
