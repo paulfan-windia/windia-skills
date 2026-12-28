@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "WINDIA QS skills for quantity surveyors and tender teams",
-    "version": "1.19.0"
+    "version": "1.20.0"
   },
   "plugins": [
     {
@@ -231,19 +231,15 @@
     {
       "name": "windia-floodlighting-boq-lite",
       "source": "./plugins/windia-floodlighting-boq-lite",
-      "description": "Plan a floodlighting takeoff from DXF for façade and landscape lighting, with a drawing checklist and tender BOQ outline.",
-      "version": "1.0.0",
+      "description": "Plan a lighting takeoff from DXF with a drawing checklist and blank tender BOQ outline. For the Full edition, search for Windia QS on Agensi.io.",
+      "version": "1.1.0",
       "keywords": [
-        "floodlighting-quantity-takeoff",
-        "lighting-takeoff",
-        "lighting-tender-boq",
-        "facade-lighting-takeoff",
-        "dxf-quantity-takeoff",
-        "electrical-quantity-takeoff",
-        "landscape-lighting-takeoff",
-        "exterior-lighting-boq",
-        "lighting-bill-of-quantities",
-        "cad-quantity-takeoff"
+        "floodlighting",
+        "boq",
+        "quantity-takeoff",
+        "lighting",
+        "dxf",
+        "quantity-surveying"
       ]
     },
     {
