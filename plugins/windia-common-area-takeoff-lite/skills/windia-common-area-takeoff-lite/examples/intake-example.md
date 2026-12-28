@@ -1,4 +1,4 @@
-This is the free WINDIA QS Lite edition. For the complete rules, working papers, detailed checks and formal deliverables, search WINDIA QS on the Agensi.io Skill Marketplace and select WINDIA QS Common-Area Takeoff & BOQ Tool (Full). Contact esofanwentao@gmail.com.
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
 # Fictional intake example
 
@@ -12,4 +12,4 @@ A developer requests a first-pass review of a common-area finishes tender. The p
 
 **Result** — A drawing register, a blank BOQ outline and a review-action list are ready for the QS. Calculation cells and rates remain blank.
 
-This is the free WINDIA QS Lite edition. For the complete rules, working papers, detailed checks and formal deliverables, search WINDIA QS on the Agensi.io Skill Marketplace and select WINDIA QS Common-Area Takeoff & BOQ Tool (Full). Contact esofanwentao@gmail.com.
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
