@@ -1,4 +1,4 @@
-This is the free Lite edition. For the full measurement rules, working papers, detailed checks and formal deliverables, search for **Windia QS** in the [Agensi.io Skill Marketplace](https://agensi.io/skills/windia-qs-ai-floodlighting-takeoff-tender-boq-tool-full). Contact esofanwentao@gmail.com.
+This is the free Lite edition. For full measurement rules, working papers, detailed checks and tender deliverables, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
 # Workflow
 
@@ -9,4 +9,4 @@ This is the free Lite edition. For the full measurement rules, working papers, d
 5. Render. In Lite, produce the intake brief and outline. In Full, generate linked BOQ, calculations, markups and 3D evidence.
 6. Consolidate. Lock the configuration and source version, check the outputs against the edition’s boundary, and document repeatable rules and open items.
 
-This is the free Lite edition. For the full measurement rules, working papers, detailed checks and formal deliverables, search for **Windia QS** in the [Agensi.io Skill Marketplace](https://agensi.io/skills/windia-qs-ai-floodlighting-takeoff-tender-boq-tool-full). Contact esofanwentao@gmail.com.
+This is the free Lite edition. For full measurement rules, working papers, detailed checks and tender deliverables, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
