@@ -1,0 +1,18 @@
+{
+  "name": "windia-contract-clause-review-lite",
+  "version": "1.0.0",
+  "description": "Plan a pre-signature contract review with a document checklist and blank headings. For Full, search Windia QS on Agensi.io.",
+  "keywords": [
+    "contract-clause-review",
+    "boq",
+    "contract-risk",
+    "quantity-surveying",
+    "construction",
+    "cost-analysis"
+  ],
+  "author": {
+    "name": "WINDIA",
+    "email": "esofanwentao@gmail.com"
+  },
+  "license": "MIT"
+}
