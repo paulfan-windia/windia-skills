@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "WINDIA QS skills for quantity surveyors and tender teams",
-    "version": "1.20.0"
+    "version": "1.21.0"
   },
   "plugins": [
     {
@@ -159,15 +159,15 @@
     },
     {
       "name": "landscape-boq-rate-build-up-lite",
-      "description": "Organize landscape BOQs and approved price sources. Flag missing inputs and draft a preliminary outline for rate benchmarking and tender pricing.",
-      "version": "1.0.0",
+      "description": "Plan a landscape BOQ pricing review with an input checklist and blank headings. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace.",
+      "version": "1.1.0",
       "keywords": [
+        "landscape-boq",
+        "boq-pricing",
         "quantity-surveying",
-        "boq",
-        "landscape",
-        "rate-build-up",
-        "cost-benchmarking",
         "tender-pricing",
+        "cost-benchmarking",
+        "rate-build-up",
         "cost-estimating"
       ],
       "source": "./plugins/landscape-boq-rate-build-up-lite"
