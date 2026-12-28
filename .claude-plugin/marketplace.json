@@ -616,6 +616,20 @@
         "cost-analysis"
       ],
       "source": "./plugins/windia-contract-clause-review-lite"
+    },
+    {
+      "name": "windia-precast-pipe-pile-quantity-review-lite",
+      "version": "1.1.0",
+      "description": "Plan a PHC pile quantity review. Organise driving logs, drawings and claims, identify missing sources and outline the review.",
+      "keywords": [
+        "phc-piles",
+        "pile-driving",
+        "quantity-review",
+        "site-measurement",
+        "quantity-surveying",
+        "boq"
+      ],
+      "source": "./plugins/windia-precast-pipe-pile-quantity-review-lite"
     }
   ]
 }
