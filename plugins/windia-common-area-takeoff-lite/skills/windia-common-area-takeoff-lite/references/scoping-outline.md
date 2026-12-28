@@ -1,4 +1,4 @@
-This is the free WINDIA QS Lite edition. For the complete rules, working papers, detailed checks and formal deliverables, search WINDIA QS on the Agensi.io Skill Marketplace and select WINDIA QS Common-Area Takeoff & BOQ Tool (Full). Contact esofanwentao@gmail.com.
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
 # Scope and intake outline
 
@@ -12,4 +12,4 @@ Track the drawing ID, revision and approval status alongside finish schedules, t
 
 BOQ means bill of quantities. RICS is the Royal Institution of Chartered Surveyors. NRM 2 addresses detailed measurement. FIDIC publishes standard contract forms; check the relevant project edition and amendments. Bid levelling compares submitted bids on a common scope and basis.
 
-This is the free WINDIA QS Lite edition. For the complete rules, working papers, detailed checks and formal deliverables, search WINDIA QS on the Agensi.io Skill Marketplace and select WINDIA QS Common-Area Takeoff & BOQ Tool (Full). Contact esofanwentao@gmail.com.
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
