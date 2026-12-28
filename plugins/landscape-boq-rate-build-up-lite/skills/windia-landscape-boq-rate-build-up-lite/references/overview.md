@@ -1,23 +1,38 @@
-This is the free Lite edition. For the complete rules, working papers, detailed review logic and formal deliverables, search for WINDIA QS on Agensi.io. Contact: esofanwentao@gmail.com.
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
-**Intelligently match historical landscape BOQs and pricing, automatically benchmark and apply rates, trace price sources, and efficiently deliver auditable tender control price outputs.**
+# Landscape BOQ Pricing Lite | WINDIA QS
 
-## WINDIA QS AI BOQ Rate Build-Up Skill – Landscape BOQ Benchmarking & Tender Control Price Preparation (Lite)
+Plan a landscape BOQ pricing review with an input checklist and blank headings. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace.
 
-Benchmark landscape BOQs and build traceable rates for a pre-tender estimate or a client-set tender control price.
+**Match landscape BOQ items to historical prices, trace every selected rate and prepare a tender control price for review.**
 
-For quantity surveyors, EPC estimators, developers, landscape designers and procurement teams preparing a landscape tender. Lite helps organise fragmented historical BOQs and flag scope differences or missing evidence during planning.
+Which paving rate covers both supply and installation? A lower quote can reflect a different scope. Compare the current bill of quantities (BOQ) with approved historical bills and the project's priced baseline. Check the specification, unit, supply responsibility, pricing date and tax treatment before using a rate.
 
-**Inputs.** Current target BOQ and revisions, project scope and specifications, approved landscape BOQs or rate schedules, measurement basis, source priority, estimate currency and tax instructions. Include approved conversion, comparison and rate build-up evidence where available.
+Use this pre-tender workflow for paving, planting, irrigation, external works and preliminaries. Quantity surveyors, cost consultants, EPC estimators, developers, landscape designers, owner teams and procurement reviewers can use it to check a cost estimate before inviting bids. The client decides whether the estimate becomes a tender price ceiling. Keep the priced estimate separate from the bidder's unpriced bill.
 
-**Outputs.** A source inventory, an input-gap list and an unpriced outline for BOQ benchmarking.
+Start with the current BOQ, specifications, approved source order, currency, tax basis, measurement rules and written adjustment evidence. The review should identify unpriced items, possible overlaps and differences in scope. Each selected rate should lead back to its source file, revision, worksheet and cell.
 
-**Traceability.** The outline reserves fields for source filenames, revisions, locations and review notes.
-
-**About WINDIA.** WINDIA builds professional AI Skills for quantity surveyors, engineering consultants, contractors and owners. An MRICS-led team develops them with the support of an engineering consultancy group with over 20 years of experience and more than 6,000 projects delivered for clients including leading developers and manufacturers. The group operates through Wanzhonglong in mainland China, with its overseas headquarters in Hong Kong and its Southeast Asia operations centre in Thailand. This is the ninth AI Skill in the WINDIA QS series.
+Lite provides a document checklist, a workflow preview and blank headings. For calculations, worked files and a complete price review, search Windia QS on Agensi.io.
 
 The Lite edition is released under the MIT License. The commercial Full edition is available separately on Agensi.io under its applicable purchase terms.
 
-The roadmap covers bid levelling, contract risk, interim valuations and final accounts, along with AI quantity takeoff, BOQ rate build-up, tender estimate review and cost benchmarking. Future releases will support China–Thailand measurement crosswalks and BOQs in Chinese, English and Thai.
+WINDIA QS Toolkit
+AI Tools for Quantity Surveyors
 
-This is the free Lite edition. For the complete rules, working papers, detailed review logic and formal deliverables, search for WINDIA QS on Agensi.io. Contact: esofanwentao@gmail.com.
+QS INTELLIGENCE
+Quantity Takeoff · BOQ · Cost Analysis
+
+Turn engineering consulting experience into reusable intelligence. WINDIA combines quantity surveying practice with AI. Across the toolkit, Quantity Takeoff turns drawings into quantities, BOQ Generator structures bills of quantities, Material Estimation forecasts orders, Cost Analysis benchmarks expenditure, Variation Tracking follows changes and Quantity Audit checks claims. These capabilities span design, procurement and final accounts. We help QS firms, independent consultants and owners put practical engineering experience to work. Each skill addresses a specific task.
+
+The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Our mission is to turn engineering consultancy experience into reusable AI skills. Our vision is to share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide. We value evidence, professional judgement and accountability.
+
+An MRICS member leads our team. The consulting group behind WINDIA has over 20 years of experience in quantity surveying and project management on more than 6,000 projects for clients including leading developers and manufacturers. Wanzhonglong operates in mainland China. Our overseas headquarters are in Hong Kong and our Southeast Asia operations centre is in Thailand.
+
+Landscape BOQ Pricing is the ninth AI skill in the WINDIA QS series. We are building tools for construction, property, commercial and manufacturing projects. Our roadmap includes tender review and bid levelling, contract risk, interim and final accounts, AI takeoff and pricing, budget checks, cost benchmarking, Chinese and Thai measurement comparisons, BOQs in Chinese, English and Thai, and consistent reporting and management templates. Our aim is to trace every quantity, rate and review decision, including RICS NRM 2 measurement and FIDIC variation and payment reviews where applicable.
+
+Watch or star paulfan-windia/windia-skills on GitHub for updates. Contact esofanwentao@gmail.com.
+
+Search terms
+Landscape BOQ pricing, Landscape cost estimating, BOQ benchmarking, Tender control price, Bill of quantities, Rate build-up, Pre-tender estimate, Hardscape pricing, Unit rate analysis, Quantity surveying, Tender pricing, Cost benchmarking, Pricing automation, Construction AI, RICS NRM 2, FIDIC
+
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
