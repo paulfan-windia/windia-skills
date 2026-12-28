@@ -16,8 +16,8 @@
 | [HVAC Quantity Takeoff Full &#124; WINDIA QS](https://agensi.io/skills/hvac-quantity-takeoff-full-windia-qs) | 1.1.1 | USD 29.99 one-time | Agensi.io | Live | 2026-12-20 |
 | [Progress Payment Review Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/progress-payment-review-lite.md) | 1.1.1 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/progress-payment-review-lite-windia-qs) | 2026-12-28 |
 | [Progress Payment Review Full &#124; WINDIA QS](https://agensi.io/skills/progress-payment-review-full-windia-qs) | 1.1.1 | See Agensi.io | Agensi.io | Live | 2026-12-28 |
-| [WINDIA QS Common-Area Takeoff & BOQ Tool (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/common-area-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-common-area-takeoff-boq-tool-lite) | 2026-11-27 |
-| [WINDIA QS Common-Area Takeoff & BOQ Tool (Full)](https://agensi.io/skills/windia-qs-common-area-takeoff-boq-tool-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-11-27 |
+| [Common-Area Takeoff & BOQ Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/common-area-takeoff-lite.md) | 1.1.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/common-area-takeoff-boq-lite-windia-qs) | 2026-12-28 |
+| [Common-Area Takeoff & BOQ Full &#124; WINDIA QS](https://agensi.io/skills/common-area-takeoff-boq-full-windia-qs) | 1.1.0 | See Agensi.io | Agensi.io | Live | 2026-12-28 |
 | [WINDIA QS AI Change Order Valuation Tool (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/structural-change-valuation-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-ai-change-order-valuation-tool-lite) | 2026-11-27 |
 | [WINDIA QS AI Change Order Valuation Tool (Full)](https://agensi.io/skills/windia-qs-ai-change-order-valuation-tool-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-11-27 |
 | [WINDIA QS AI Tender BOQ Skill (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/elevator-tender-boq-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-ai-tender-boq-skill-lite) | 2026-11-29 |
@@ -97,8 +97,8 @@ Platform status and prices are recorded from the latest verified listing informa
 - **HVAC Quantity Takeoff Full | WINDIA QS**: `HVAC Quantity Takeoff Full | WINDIA QS`
 - **Progress Payment Review Lite | WINDIA QS**: `Windia QS Progress Payment Review Lite`
 - **Progress Payment Review Full | WINDIA QS**: `Windia QS Progress Payment Review Full`
-- **WINDIA QS Common-Area Takeoff & BOQ Tool (Lite)**: `WINDIA QS Common-Area Takeoff & BOQ Tool (Lite)`
-- **WINDIA QS Common-Area Takeoff & BOQ Tool (Full)**: `WINDIA QS Common-Area Takeoff & BOQ Tool (Full)`
+- **Common-Area Takeoff & BOQ Lite | WINDIA QS**: `Common-Area Takeoff & BOQ Lite | WINDIA QS`
+- **Common-Area Takeoff & BOQ Full | WINDIA QS**: `Common-Area Takeoff & BOQ Full | WINDIA QS`
 - **WINDIA QS AI Change Order Valuation Tool (Lite)**: `WINDIA QS AI Change Order Valuation Tool (Lite)`
 - **WINDIA QS AI Change Order Valuation Tool (Full)**: `WINDIA QS AI Change Order Valuation Tool (Full)`
 - **WINDIA QS AI Tender BOQ Skill (Lite)**: `WINDIA QS AI Tender BOQ Skill (Lite)`
@@ -315,6 +315,68 @@ Watch or star paulfan-windia/windia-skills on GitHub for updates. Contact esofan
 
 Search terms
 Construction Progress Payment Review, Payment Application Review, Interim Valuation, Progress Claim, Schedule of Values, Work Completed to Date, Construction Billing, Cumulative Valuation, Change Order Review, Payment Certificate Review, Quantity Surveying, RICS NRM 2, FIDIC, Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit
+
+### Common-Area Takeoff & BOQ Lite | WINDIA QS
+
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+
+Measure residential common-area finishes and prepare a tender bill of quantities.
+
+Compare the current floor plans, elevations, reflected ceiling plans and finish schedules with the tender scope. Check whether a mirrored plan represents another lobby, where the finishes stop and which openings need clarification. Use the approved drawing register, addenda, BOQ headings, measurement basis and building schedule. For pricing, supply the applicable currency and authorised rate references.
+
+For quantity surveyors, estimators, EPC teams, consultants, developers, owners and procurement reviewers before tender issue. Covers lift or elevator lobbies, corridors and stair lobbies. Keep apartment interiors, wiring, plumbing and fire protection in their own packages. The appointed reviewer controls issue.
+
+Lite gives a drawing checklist, a review plan and blank BOQ headings. Record the source, revision, location and missing evidence. For measured quantities, rates, calculations and a full evidence trail, search Windia QS on Agensi.io. Lite is released under the MIT License. The commercial Full edition is available separately under the applicable purchase terms.
+
+WINDIA QS Toolkit
+AI Tools for Quantity Surveyors
+
+QS INTELLIGENCE
+Quantity Takeoff · BOQ · Cost Analysis
+
+Turn engineering consulting experience into reusable intelligence. WINDIA combines quantity surveying practice with AI. Across the toolkit, Quantity Takeoff turns drawings into quantities, BOQ Generator structures bills of quantities, Material Estimation forecasts orders, Cost Analysis benchmarks expenditure, Variation Tracking follows changes and Quantity Audit checks claims. These capabilities span design, procurement and final accounts. We help QS firms, independent consultants and owners put practical engineering experience to work. Each skill addresses a specific task.
+
+The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Our mission is to turn engineering consultancy experience into reusable AI skills. Our vision is to share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide. We value evidence, professional judgement and accountability.
+
+An MRICS member leads our team. The consulting group behind WINDIA has over 20 years of experience in quantity surveying and project management on more than 6,000 projects for clients including leading developers and manufacturers. Wanzhonglong operates in mainland China. Our overseas headquarters are in Hong Kong and our Southeast Asia operations centre is in Thailand.
+
+We are building tools for construction, property, commercial and manufacturing projects. Our roadmap includes tender review and bid levelling, contract risk, interim and final accounts, AI takeoff and pricing, budget checks, cost benchmarking, Chinese and Thai measurement comparisons, BOQs in Chinese, English and Thai, and consistent reporting and management templates. Our aim is to trace every quantity, rate and review decision, including RICS NRM 2 measurement and FIDIC variation and payment reviews where applicable.
+
+Watch or star paulfan-windia/windia-skills on GitHub for updates. Contact esofanwentao@gmail.com.
+
+Search terms
+Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit, Residential Common-Area Finishes, Fit-Out Takeoff, Tender BOQ, DXF Takeoff, Floor Tiling, Wall Finishes, Ceiling Takeoff, Quantity Surveying, Construction Estimating, RICS NRM 2, FIDIC, Bid Levelling
+
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+
+### Common-Area Takeoff & BOQ Full | WINDIA QS
+
+Measure residential common-area finishes and prepare a tender bill of quantities.
+
+Compare the current floor plans, elevations, reflected ceiling plans and finish schedules with the tender scope. Check whether a mirrored plan represents another lobby, where the finishes stop and which openings need clarification. Use the approved drawing register, addenda, BOQ headings, measurement basis and building schedule. For pricing, supply the applicable currency and authorised rate references.
+
+For quantity surveyors, estimators, EPC teams, consultants, developers, owners and procurement reviewers before tender issue. Covers lift or elevator lobbies, corridors and stair lobbies. Keep apartment interiors, wiring, plumbing and fire protection in their own packages. The appointed reviewer controls issue.
+
+Full measures floor, wall and ceiling finishes, trims and verified fixture counts. Follow a BOQ row to its calculation, drawing revision, view, layer, handle and checksum. Review the linked Excel working papers, query register, trace PDF and JSON evidence before tender issue. Keep unsupported rates and quantities blank. Apply RICS NRM 2 when adopted and verify the FIDIC form, edition and project amendments.
+
+WINDIA QS Toolkit
+AI Tools for Quantity Surveyors
+
+QS INTELLIGENCE
+Quantity Takeoff · BOQ · Cost Analysis
+
+Turn engineering consulting experience into reusable intelligence. WINDIA combines quantity surveying practice with AI. Across the toolkit, Quantity Takeoff turns drawings into quantities, BOQ Generator structures bills of quantities, Material Estimation forecasts orders, Cost Analysis benchmarks expenditure, Variation Tracking follows changes and Quantity Audit checks claims. These capabilities span design, procurement and final accounts. We help QS firms, independent consultants and owners put practical engineering experience to work. Each skill addresses a specific task.
+
+The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Our mission is to turn engineering consultancy experience into reusable AI skills. Our vision is to share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide. We value evidence, professional judgement and accountability.
+
+An MRICS member leads our team. The consulting group behind WINDIA has over 20 years of experience in quantity surveying and project management on more than 6,000 projects for clients including leading developers and manufacturers. Wanzhonglong operates in mainland China. Our overseas headquarters are in Hong Kong and our Southeast Asia operations centre is in Thailand.
+
+We are building tools for construction, property, commercial and manufacturing projects. Our roadmap includes tender review and bid levelling, contract risk, interim and final accounts, AI takeoff and pricing, budget checks, cost benchmarking, Chinese and Thai measurement comparisons, BOQs in Chinese, English and Thai, and consistent reporting and management templates. Our aim is to trace every quantity, rate and review decision, including RICS NRM 2 measurement and FIDIC variation and payment reviews where applicable.
+
+Watch or star paulfan-windia/windia-skills on GitHub for updates. Contact esofanwentao@gmail.com.
+
+Search terms
+Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit, Residential Common-Area Finishes, Fit-Out Takeoff, Tender BOQ, DXF Takeoff, Floor Tiling, Wall Finishes, Ceiling Takeoff, Quantity Surveying, Construction Estimating, RICS NRM 2, FIDIC, Bid Levelling
 
 ### Landscape BOQ Pricing Lite | WINDIA QS
 

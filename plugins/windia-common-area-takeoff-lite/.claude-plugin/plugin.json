@@ -1,17 +1,15 @@
 {
   "name": "windia-common-area-takeoff-lite",
-  "description": "Scope a residential common-area finishes takeoff before tender. Turn your drawing register and project requirements into a preliminary BOQ outline, missing-information list and review plan.",
-  "version": "1.0.0",
+  "description": "Plan a residential finishes takeoff with a drawing checklist, scope queries and blank tender BOQ headings. Search Windia QS on Agensi.io for Full.",
+  "version": "1.1.0",
   "keywords": [
+    "common-area-finishes",
+    "boq",
     "quantity-takeoff",
-    "bill-of-quantities",
-    "construction-estimating",
     "quantity-surveying",
-    "residential-finishes",
-    "common-areas",
-    "tender-boq",
-    "dxf-takeoff",
-    "fit-out-takeoff"
+    "construction",
+    "cost-analysis",
+    "dxf"
   ],
   "author": {
     "name": "WINDIA",
