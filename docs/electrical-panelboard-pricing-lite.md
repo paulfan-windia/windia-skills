@@ -1,8 +1,12 @@
-This is the free Lite edition. For the full rules, working papers, detailed checks and formal deliverables, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+This is the free Lite edition. For Pro with the full rules, working papers, detailed checks and formal deliverables, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
-# WINDIA QS Electrical Panelboard Pricing Tool (Lite)
+# Panelboard Pricing Lite | WINDIA QS
 
 **Reconcile low-voltage circuits, trace approved supplier prices and build up the cost of each complete panel.**
+
+<img src="../assets/panelboard-pricing.png" width="280" alt="Panelboard Pricing | WINDIA QS" />
+
+[Watch the 60-second bilingual demonstration](https://www.youtube.com/watch?v=kUhvFT54uBc)
 
 ## About this skill
 
@@ -26,13 +30,11 @@ WINDIA Skills are developed by a team led by an MRICS member. The team is backed
 WINDIA QS turns engineering experience into reusable AI skills for buildings, real estate, commercial developments and manufacturing projects. Planned tools cover takeoff, BOQ preparation and formatting, rate build-ups, estimate checks, bid levelling, contract review, interim valuations, final accounts, cost benchmarking and cross-border measurement, including Chinese–Thai measurement and multilingual BOQs.
 
 
-| Free Lite (GitHub) | Full (Agensi.io) |
+| Free Lite (GitHub) | Pro (Agensi.io) |
 | --- | --- |
-| Free. Intake and draft review outline. MIT License. | USD 9.99 one-time. Full cost build-ups, Excel output and evidence workflow. |
+| Free. Intake and draft review outline. MIT License. | USD 15.00 one-time. Detailed cost build-ups, Excel output and evidence workflow. |
 
-The Lite edition is released under the MIT License. The commercial Full edition is available separately on Agensi.io under its applicable purchase terms.
-
-[ZIP](../downloads/windia-panelboard-pricing-lite-v1.0.0.zip) · [SKILL](../downloads/windia-panelboard-pricing-lite-v1.0.0.skill)
+The Lite edition is released under the MIT License. The commercial Pro edition is available separately on Agensi.io under its applicable purchase terms.
 
 ## Install
 
@@ -46,7 +48,7 @@ In Claude Code, register the WINDIA GitHub marketplace and install Lite.
 
 In Claude with Skills enabled, use Customize → Skills and upload the ZIP. For other compatible agents use that agent's skill import interface.
 
-Full on Agensi.io. [Agensi Lite](https://agensi.io/skills/windia-qs-electrical-panelboard-pricing-tool-lite) · [Agensi Full](https://agensi.io/skills/windia-qs-electrical-panelboard-pricing-tool-full).
+Pro on Agensi.io. [Agensi Lite](https://agensi.io/skills/panelboard-pricing-lite-windia-qs) · [Agensi Pro](https://agensi.io/skills/panelboard-pricing-pro-windia-qs).
 
 ## Featured case
 
@@ -58,4 +60,4 @@ Electrical Panelboard Pricing, Panelboard Cost Estimating, Electrical Tender Est
 
 Watch or star the [WINDIA Skills repository](https://github.com/paulfan-windia/windia-skills) for updates. Contact esofanwentao@gmail.com.
 
-This is the free Lite edition. For the full rules, working papers, detailed checks and formal deliverables, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+This is the free Lite edition. For Pro with the full rules, working papers, detailed checks and formal deliverables, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
