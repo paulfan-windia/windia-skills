@@ -1301,8 +1301,8 @@ This is the free Lite edition. For Pro with the full rules, working papers, deta
 | [WINDIA QS Lighting Supply Final Account Review (Full)](https://agensi.io/skills/windia-qs-lighting-supply-final-account-review-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-11 |
 | [WINDIA QS Vietnam Electrical Takeoff & Review (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/vietnam-electrical-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-vietnam-electrical-takeoff-review-lite) | 2026-12-12 |
 | [WINDIA QS Vietnam Electrical Takeoff & Review (Full)](https://agensi.io/skills/windia-qs-vietnam-electrical-takeoff-review-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-12 |
-| [WINDIA QS Civil Works Bid Levelling Tool (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/civil-works-bid-levelling-lite.md) | 1.0.1 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-civil-works-bid-levelling-tool-lite) | 2026-12-12 |
-| [WINDIA QS Civil Works Bid Levelling Tool (Full)](https://agensi.io/skills/windia-qs-civil-works-bid-levelling-tool-full) | 1.0.1 | USD 9.99 one-time | Agensi.io | Live | 2026-12-12 |
+| [Civil Works Bid Levelling Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/civil-works-bid-levelling-lite.md) | 1.1.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/civil-works-bid-levelling-lite-windia-qs) | 2026-12-29 |
+| [Civil Works Bid Levelling Full &#124; WINDIA QS](https://agensi.io/skills/civil-works-bid-levelling-full-windia-qs) | 1.1.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-29 |
 | [WINDIA QS Metal Spot Price Evidence Tool (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/metal-spot-price-evidence-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-metal-spot-price-evidence-tool-lite) | 2026-12-12 |
 | [WINDIA QS Metal Spot Price Evidence Tool (Full)](https://agensi.io/skills/windia-qs-metal-spot-price-evidence-tool-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-12 |
 | [WINDIA QS Door & Window Takeoff and Review (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/door-window-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-door-window-takeoff-and-review-lite) | 2026-12-13 |
@@ -1966,11 +1966,19 @@ This is the free Lite edition. For the complete version, search for Windia QS in
 
 This is the free Lite edition. For the complete version, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
-### Civil Works Bid Levelling & Commercial Review
+This is the free Lite edition. For the complete version, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
-### About this skill
+### Civil Works Bid Levelling Lite | WINDIA QS
 
-Plan a civil works bid comparison with a standard intake checklist, commercial review outline and evidence headings. Compare civil works bids on an equal basis and trace every commercial finding to its source.
+<img src="assets/civil-works-bid-levelling-lite.png" alt="Civil Works Bid Levelling" width="280" />
+
+[Watch the 60-second demo](https://youtu.be/BnOx1w5zhcs)
+
+#### About this skill
+
+Plan a civil works bid comparison with an intake checklist, a blank BOQ comparison outline and evidence headings.
+
+**For a roadworks tender, set up a blank comparison for three bids and list the documents needed to check a possible scope gap.**
 
 **Positioning.** An owner-side commercial tender review workflow for comparing returned bids against a controlled scope, pricing schedule and evaluation basis.
 **Product line.** Tender & Contract Cost | Bid Levelling.
@@ -1984,6 +1992,10 @@ Plan a civil works bid comparison with a standard intake checklist, commercial r
 **Edition and limits.** Lite produces outlines and intake questions. The calculation engine, worked case files, deep review rules and complete deliverables are available in Full.
 
 Apply the issued bid rules and contract documents for the jurisdiction and lot. RICS tendering guidance informs like-for-like review and the distinction between a bid return and an evaluation finding. Apply RICS NRM 2 only to suitably scoped detailed measurement when adopted by the project. For FIDIC-based procurement, cite the actual form, edition, instructions, Particular Conditions and addenda. Project-specific thresholds and authorised corrections govern judgement.
+
+**WINDIA QS Toolkit | AI Tools for Quantity Surveyors**
+
+**QS INTELLIGENCE** brings practical quantity surveying experience to AI tools for Quantity Takeoff, BOQ preparation and Cost Analysis. The wider series covers material estimates, variations and quantity audits from drawings through final accounts. This skill focuses on commercial bid review.
 
 #### About WINDIA Skills
 
@@ -2003,37 +2015,15 @@ Apply the issued bid rules and contract documents for the jurisdiction and lot. 
 
 WINDIA QS is developing tools for buildings, real estate, commercial and manufacturing projects, spanning bid levelling, contract risk, interim and final accounts, AI takeoff, BOQ preparation and formatting, rate build-ups, estimate checks, cost benchmarking and operations. The roadmap includes China–Thailand measurement comparisons and Chinese–English–Thai BOQs. Where adopted, project workflows can use RICS NRM 2 measurement and the applicable FIDIC variation and payment provisions. Watch or star the WINDIA Skills repository for version updates.
 
+The Lite edition is released under the MIT License. The commercial Full edition is available separately on Agensi.io under its applicable purchase terms.
+
+[Full edition on Agensi.io](https://agensi.io/skills/civil-works-bid-levelling-full-windia-qs)
+
 #### Search keywords
 
-civil works bid levelling, civil construction bid leveling, construction bid comparison, civil works tender analysis, commercial tender evaluation, bill of quantities comparison, construction bid tabulation, unbalanced bid pricing analysis, roadworks tender review, bid arithmetic check, unit price variance analysis, tender scope gap analysis, BOQ quantity reconciliation, tender clarification register, tender comparison workbook, engineer’s estimate comparison, bid evidence trail, earthworks tender review, drainage and utilities bid review, siteworks procurement, bid exclusions and qualifications, quantity surveying tender review, RICS NRM 2 BOQ review, FIDIC tender commercial review
+civil works bid levelling, civil construction bid leveling, construction bid comparison, civil works tender analysis, commercial tender evaluation, bill of quantities comparison, construction bid tabulation, unbalanced bid pricing analysis, roadworks tender review, bid arithmetic check, unit price variance analysis, tender scope gap analysis, BOQ quantity reconciliation, tender clarification register, tender comparison workbook, engineer’s estimate comparison, bid evidence trail, earthworks tender review, drainage and utilities bid review, siteworks procurement, bid exclusions and qualifications, quantity surveying tender review, RICS NRM 2 BOQ review, FIDIC tender commercial review, Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit
 
 Contact esofanwentao@gmail.com.
-
-### Edition comparison
-
-| Free Lite (GitHub) | Full (Agensi.io) |
-| --- | --- |
-| MIT-licensed review outline, intake prompts and evidence headings. | Commercial bid comparison, arithmetic and rate checks, Excel workbook, evidence registers and three worked cases. |
-| Use the GitHub plugin or ZIP for a draft intake and review framework. | Obtain the commercial skill separately on Agensi.io under the applicable purchase terms. |
-
-### Install Lite
-
-```text
-/plugin marketplace add paulfan-windia/windia-skills
-/plugin install windia-civil-works-bid-levelling-lite@windia-skills
-/windia-civil-works-bid-levelling-lite:windia-civil-works-bid-levelling-lite
-```
-
-For agents with a Skills upload option, use the [ZIP](downloads/windia-civil-works-bid-levelling-lite-v1.0.1.zip) or [.skill](downloads/windia-civil-works-bid-levelling-lite-v1.0.1.skill) if supported. Follow the agent's import instructions.
-
-- [Agensi Lite](https://agensi.io/skills/windia-qs-civil-works-bid-levelling-tool-lite)
-- [Commercial Full on Agensi.io](https://agensi.io/skills/windia-qs-civil-works-bid-levelling-tool-full)
-
-### Search keywords
-
-civil works bid levelling, civil construction bid leveling, construction bid comparison, civil works tender analysis, commercial tender evaluation, bill of quantities comparison, construction bid tabulation, unbalanced bid pricing analysis, roadworks tender review, bid arithmetic check, unit price variance analysis, tender scope gap analysis, BOQ quantity reconciliation, tender clarification register, tender comparison workbook, engineer’s estimate comparison, bid evidence trail, earthworks tender review, drainage and utilities bid review, siteworks procurement, bid exclusions and qualifications, quantity surveying tender review, RICS NRM 2 BOQ review, FIDIC tender commercial review
-
-This is the free Lite edition. For the complete version, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
 This is the free Lite edition. For the complete version, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
