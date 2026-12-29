@@ -1,4 +1,4 @@
-This is the free Lite edition. For the full rules, working papers, detailed checks and formal deliverables, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+This is the free Lite edition. For Pro with the full rules, working papers, detailed checks and formal deliverables, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
 ## About this skill
 
@@ -21,6 +21,6 @@ WINDIA Skills are developed by a team led by an MRICS member. The team is backed
 
 WINDIA QS turns engineering experience into reusable AI skills for buildings, real estate, commercial developments and manufacturing projects. Planned tools cover takeoff, BOQ preparation and formatting, rate build-ups, estimate checks, bid levelling, contract review, interim valuations, final accounts, cost benchmarking and cross-border measurement, including Chinese–Thai measurement and multilingual BOQs.
 
-The Lite edition is released under the MIT License. The commercial Full edition is available separately on Agensi.io under its applicable purchase terms.
+The Lite edition is released under the MIT License. The commercial Pro edition is available separately on Agensi.io under its applicable purchase terms.
 
-This is the free Lite edition. For the full rules, working papers, detailed checks and formal deliverables, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+This is the free Lite edition. For Pro with the full rules, working papers, detailed checks and formal deliverables, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
