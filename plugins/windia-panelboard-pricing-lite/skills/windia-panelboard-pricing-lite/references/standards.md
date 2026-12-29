@@ -1,4 +1,4 @@
-This is the free Lite edition. For the full rules, working papers, detailed checks and formal deliverables, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+This is the free Lite edition. For Pro with the full rules, working papers, detailed checks and formal deliverables, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
 ## Professional references
 
@@ -7,4 +7,4 @@ This is the free Lite edition. For the full rules, working papers, detailed chec
 - [Procore Bid Management](https://support.procore.com/products/online/user-guide/project-level/bidding/tutorials/about-bid-management-enhanced-experience) for organising bid packages, invitations, line items and returns. Transfer only the reviewed breakdown to the project's bid form.
 - [FIDIC Golden Principles](https://fidic.org/books/fidic-golden-principles-2019?id=1850) for the relationship between General and Particular Conditions. Confirm the form, edition, scope, amendments, approval roles and order of precedence in the actual contract.
 
-This is the free Lite edition. For the full rules, working papers, detailed checks and formal deliverables, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+This is the free Lite edition. For Pro with the full rules, working papers, detailed checks and formal deliverables, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
