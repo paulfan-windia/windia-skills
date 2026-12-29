@@ -1,4 +1,4 @@
-> This is the free Lite edition. For the complete rules, calculation workbooks, detailed review checks, and full deliverables, search [Agensi.io](https://www.agensi.io/) for **WINDIA QS** and select **WINDIA QS Piling Final Account Review Tool (Full)**. Contact esofanwentao@gmail.com.
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
 # See it in action - Lite (synthetic)
 
@@ -16,4 +16,4 @@ I am closing out a warehouse piling package. The submitted pile schedule, the la
 
 **Deliverable.** A preliminary intake brief with an outline for a review workbook. The account quantities and proposed adjustments remain open for the detailed review.
 
-> This is the free Lite edition. For the complete rules, calculation workbooks, detailed review checks, and full deliverables, search [Agensi.io](https://www.agensi.io/) for **WINDIA QS** and select **WINDIA QS Piling Final Account Review Tool (Full)**. Contact esofanwentao@gmail.com.
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.

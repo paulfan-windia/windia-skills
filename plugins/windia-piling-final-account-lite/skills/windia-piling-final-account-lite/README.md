@@ -1,51 +1,54 @@
-# WINDIA QS Piling Final Account Review Tool (Lite)
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
-> This is the free Lite edition. For the complete rules, calculation workbooks, detailed review checks, and full deliverables, search [Agensi.io](https://agensi.io/skills/windia-qs-piling-final-account-review-tool-full) for **WINDIA QS** and select **WINDIA QS Piling Final Account Review Tool (Full)**. Contact esofanwentao@gmail.com.
+# Piling Final Account Review Lite | WINDIA QS
 
-WINDIA QS Piling Final Account Review Tool for Construction Closeout (Lite)
+Plan a piling final account review. List missing records and outline the review workbook for driven piles. For the complete review, search Windia QS on Agensi.io.
 
-This tool helps quantity surveyors, engineering consultants, EPC contractors and developers organise the first review of a driven piling package during construction closeout.
-
-## Editions
-
-| Free Lite (GitHub) | Full (Agensi.io) |
-| --- | --- |
-| Free and open source under MIT | Planned at USD 19.99 one-time |
-| Input checklist, workflow outline, finding headings and a draft skeleton | Detailed review rules, editable calculation workbooks, worked case and signed correction checks |
-| Preliminary intake and a reviewer handoff | Evidence-linked final-account review and draft adjustment register |
-
-## Install in Claude Code
-
-Run these commands in Claude Code.
+## Install Lite in Claude Code
 
 ```text
 /plugin marketplace add paulfan-windia/windia-skills
+/plugin marketplace update windia-skills
 /plugin install windia-piling-final-account-lite@windia-skills
 /windia-piling-final-account-lite:windia-piling-final-account-lite
 ```
 
-If the marketplace is already registered, run `/plugin marketplace update windia-skills` before installing. For a client with a standalone skill upload flow, download the [Lite ZIP](https://github.com/paulfan-windia/windia-skills/blob/main/downloads/windia-piling-final-account-lite-1.0.0.zip) or [Lite .skill](https://github.com/paulfan-windia/windia-skills/blob/main/downloads/windia-piling-final-account-lite-1.0.0.skill) and use the format it accepts.
+Alternatively, import the Lite ZIP in a compatible Skills manager.
 
-## Start a review
+| Free Lite (GitHub) | Full (Agensi.io) |
+| --- | --- |
+| Intake checklist and blank headings | Workbook, rules, worked example and sign-off checks |
 
-> Use WINDIA QS Piling Final Account Review Tool Lite. Review the initial file inventory and provide a first-pass closeout brief. Flag incomplete revisions, possible missing pile records and questions for the quantity surveyor.
 
-Original pile installation logs and the submitted final-account schedule, latest approved pile layout and foundation or pile-cap details, survey datums and levels, approved changes, site sign-offs, the executed contract, the BOQ, and adopted measurement rules. Confirm the project zero datum, embedment, units, and separate quantity and level tolerances. Add drive-down, cut-off, pile-segment and splice or weld records, and the basis for payable length or supported weight where relevant.
+[Lite on Agensi.io](https://agensi.io/skills/piling-final-account-review-lite-windia-qs) · [Full on Agensi.io](https://agensi.io/skills/piling-final-account-review-full-windia-qs)
 
-For the closeout of residential, industrial and commercial construction packages involving driven precast square piles, prestressed high-strength concrete (PHC) spun piles, and driven steel pipe piles with verifiable installation and measurement records. Bored and other cast-in-place piles are out of scope. Ask for a scope note, a source checklist, issue headings and a review workbook outline. Closed-out reconciliation and formal sign-off require the Full edition and the authorised project team.
+## About this skill
 
-## Workflow
+Match piling records to the final account at construction closeout. Check whether the pile schedule, approved drawings and installation logs cover the same work. Identify missing pile IDs, potential duplicates, unclear measurement rules and gaps in the evidence for corrections.
 
-Intake, check, structure, de-identify, render, and capture reusable practice. Read [a synthetic Lite example](https://github.com/paulfan-windia/windia-skills/blob/main/docs/piling-final-account-lite.md#see-it-in-action) for the expected first-pass output.
+For quantity surveyors, cost consultants, estimators, procurement teams, EPC contractors, developers and owners reviewing residential, industrial and commercial works. Covers driven precast square piles, prestressed high-strength concrete (PHC) spun piles and driven steel pipe piles. Bored and cast-in-place piles are excluded.
 
-## About WINDIA
+Use the submitted account, signed logs, current layouts, cap details, survey datums, variations, BOQ and executed contract. Confirm units, embedment and tolerances. Obtain cutting, driving, splice, weld or mass records where applicable. Apply the project-adopted RICS NRM 2 measurement basis and relevant FIDIC provisions when incorporated.
 
-WINDIA skills are developed by an MRICS-led team backed by a quantity surveying and engineering consultancy group with more than 20 years of experience. The group operates in mainland China through Wanzhonglong, has its international headquarters in Hong Kong, and runs its Southeast Asia operations from Thailand. It has supported more than 6,000 projects with engineering consultancy and project management services for leading developers and manufacturers. WINDIA turns this project experience into AI-assisted tools for cost consultants, independent quantity surveyors, EPC contractors, developers, and project owners.
+Lite prepares an intake checklist, an outline of the review and blank workbook headings. The full calculation, determination and evidence register require Full. For example, a warehouse review starts by listing the missing cap detail and the records needed to establish the measurement basis.
 
-This is the third AI-assisted QS product in the WINDIA series. Planned tools include quantity take-off and rate build-ups using project-adopted RICS NRM2 measurement rules and applicable FIDIC terms, BOQ preparation and formatting, cost management, and further Bid Leveling workflows for construction, real estate, commercial and manufacturing projects.
+WINDIA QS Toolkit
+AI Tools for Quantity Surveyors
 
-Watch or star the repository for updates. The Lite skill and its text examples are [MIT licensed](https://github.com/paulfan-windia/windia-skills/blob/main/LICENSE).
+QS INTELLIGENCE
+Quantity Takeoff · BOQ · Cost Analysis
 
-[Full edition on Agensi.io](https://agensi.io/skills/windia-qs-piling-final-account-review-tool-full)
+Turn engineering consulting experience into reusable intelligence. WINDIA combines quantity surveying practice with AI. Across the toolkit, Quantity Takeoff turns drawings into quantities, BOQ Generator structures bills of quantities, Material Estimation forecasts orders, Cost Analysis benchmarks expenditure, Variation Tracking follows changes and Quantity Audit checks claims. These capabilities span design, procurement and final accounts. We help QS firms, independent consultants and owners put practical engineering experience to work. Each skill addresses a specific task.
 
-> This is the free Lite edition. For the complete rules, calculation workbooks, detailed review checks, and full deliverables, search [Agensi.io](https://agensi.io/skills/windia-qs-piling-final-account-review-tool-full) for **WINDIA QS** and select **WINDIA QS Piling Final Account Review Tool (Full)**. Contact esofanwentao@gmail.com.
+The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Our mission is to turn engineering consultancy experience into reusable AI skills. Our vision is to share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide. We value evidence, professional judgement and accountability.
+
+An MRICS member leads our team. The consulting group behind WINDIA has over 20 years of experience in quantity surveying and project management on more than 6,000 projects for clients including leading developers and manufacturers. Wanzhonglong operates in mainland China. Our overseas headquarters are in Hong Kong and our Southeast Asia operations centre is in Thailand.
+
+We are building tools for construction, property, commercial and manufacturing projects. Our roadmap includes tender review and bid levelling, contract risk, interim and final accounts, AI takeoff and pricing, budget checks, cost benchmarking, Chinese and Thai measurement comparisons, BOQs in Chinese, English and Thai, and consistent reporting and management templates. Our aim is to trace every quantity, rate and review decision, including RICS NRM 2 measurement and FIDIC variation and payment reviews where applicable.
+
+Watch or star paulfan-windia/windia-skills on GitHub for updates. Contact esofanwentao@gmail.com.
+
+Search terms
+Piling final account, Pile quantity audit, Driven pile records, Pile cut-off levels, Pile installation log, Precast concrete piles, PHC spun piles, Steel pipe piles, Construction closeout, Final account reconciliation, Quantity Surveying, RICS NRM2, FIDIC, Quantity Takeoff, BOQ, BOQ Generator, Material Estimation, Cost Analysis, Variation Tracking, Quantity Audit
+
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
