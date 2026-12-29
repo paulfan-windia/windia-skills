@@ -1,7 +1,7 @@
 {
   "name": "windia-civil-works-bid-levelling-lite",
-  "version": "1.0.1",
-  "description": "Plan a civil works bid comparison with a standard intake checklist, commercial review outline and evidence headings.",
+  "version": "1.1.0",
+  "description": "Plan a civil works bid comparison with an intake checklist, a blank BOQ comparison outline and evidence headings.",
   "author": {
     "name": "WINDIA Skills",
     "email": "esofanwentao@gmail.com"
