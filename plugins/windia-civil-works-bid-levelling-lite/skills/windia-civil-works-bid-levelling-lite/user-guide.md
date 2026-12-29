@@ -1,6 +1,6 @@
 This is the free Lite edition. For the complete version, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
-# WINDIA QS Civil Works Bid Levelling & Commercial Review Tool (Lite) user guide
+# Civil Works Bid Levelling Lite | WINDIA QS user guide
 
 ## Scope and output limit
 
