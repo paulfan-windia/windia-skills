@@ -1205,13 +1205,21 @@ For a workspace that accepts Skill ZIPs, import the ZIP as downloaded. Use the .
 
 This is the free Lite edition. For the complete version, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
-## Electrical Panelboard Pricing
+## Panelboard Pricing | WINDIA QS
 
-[Lite details](docs/electrical-panelboard-pricing-lite.md) · [ZIP](downloads/windia-panelboard-pricing-lite-v1.0.0.zip) · [.skill](downloads/windia-panelboard-pricing-lite-v1.0.0.skill) · [Agensi Lite](https://agensi.io/skills/windia-qs-electrical-panelboard-pricing-tool-lite) · [Agensi Full](https://agensi.io/skills/windia-qs-electrical-panelboard-pricing-tool-full)
+<img src="assets/panelboard-pricing.png" width="280" alt="Panelboard Pricing | WINDIA QS" />
 
-This is the free Lite edition. For the full rules, working papers, detailed checks and formal deliverables, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+[Watch the 60-second bilingual demonstration](https://www.youtube.com/watch?v=kUhvFT54uBc)
 
-## About this skill
+[Lite details](docs/electrical-panelboard-pricing-lite.md) · [ZIP](downloads/windia-panelboard-pricing-lite-v1.1.0.zip) · [.skill](downloads/windia-panelboard-pricing-lite-v1.1.0.skill) · [Agensi Lite](https://agensi.io/skills/panelboard-pricing-lite-windia-qs) · [Agensi Pro](https://agensi.io/skills/panelboard-pricing-pro-windia-qs)
+
+This is the free Lite edition. For Pro with the full rules, working papers, detailed checks and formal deliverables, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+
+### Panelboard Pricing Lite | WINDIA QS
+
+**Reconcile low-voltage circuits, trace approved supplier prices and build up the cost of each complete panel.**
+
+### About this skill
 
 **Verify each circuit, trace the supplier rate and build up the tender price panel by panel.**
 
@@ -1233,9 +1241,27 @@ WINDIA Skills are developed by a team led by an MRICS member. The team is backed
 WINDIA QS turns engineering experience into reusable AI skills for buildings, real estate, commercial developments and manufacturing projects. Planned tools cover takeoff, BOQ preparation and formatting, rate build-ups, estimate checks, bid levelling, contract review, interim valuations, final accounts, cost benchmarking and cross-border measurement, including Chinese–Thai measurement and multilingual BOQs.
 
 
-The Lite edition is released under the MIT License. The commercial Full edition is available separately on Agensi.io under its applicable purchase terms.
+| Free Lite (GitHub) | Pro (Agensi.io) |
+| --- | --- |
+| Free. Intake and draft review outline. MIT License. | USD 15.00 one-time. Detailed cost build-ups, Excel output and evidence workflow. |
 
-This is the free Lite edition. For the full rules, working papers, detailed checks and formal deliverables, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+The Lite edition is released under the MIT License. The commercial Pro edition is available separately on Agensi.io under its applicable purchase terms.
+
+### Install Lite
+
+In Claude Code, register the WINDIA GitHub marketplace and install Lite.
+
+~~~text
+/plugin marketplace add paulfan-windia/windia-skills
+/plugin install windia-panelboard-pricing-lite@windia-skills
+/windia-panelboard-pricing-lite:windia-panelboard-pricing-lite
+~~~
+
+In Claude with Skills enabled, use Customize → Skills and upload the ZIP. For other compatible agents use that agent's skill import interface.
+
+Pro on Agensi.io. [Agensi Lite](https://agensi.io/skills/panelboard-pricing-lite-windia-qs) · [Agensi Pro](https://agensi.io/skills/panelboard-pricing-pro-windia-qs).
+
+This is the free Lite edition. For Pro with the full rules, working papers, detailed checks and formal deliverables, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
 ## Product matrix
 
@@ -1269,8 +1295,8 @@ This is the free Lite edition. For the full rules, working papers, detailed chec
 | [Approximate BOQ Benchmarking Full &#124; WINDIA QS](https://agensi.io/skills/approximate-boq-benchmarking-full-windia-qs) | 1.1.0 | See Agensi.io | Agensi.io | Live | 2026-12-27 |
 | [Floodlighting Takeoff & Tender BOQ Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/floodlighting-boq-lite.md) | 1.1.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/floodlighting-takeoff-tender-boq-lite-windia-qs) | 2026-12-28 |
 | [Floodlighting Takeoff & Tender BOQ Full &#124; WINDIA QS](https://agensi.io/skills/floodlighting-takeoff-tender-boq-full-windia-qs) | 1.1.0 | See Agensi.io | Agensi.io | Live | 2026-12-28 |
-| [WINDIA QS Electrical Panelboard Pricing Tool (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/electrical-panelboard-pricing-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-electrical-panelboard-pricing-tool-lite) | 2026-12-11 |
-| [WINDIA QS Electrical Panelboard Pricing Tool (Full)](https://agensi.io/skills/windia-qs-electrical-panelboard-pricing-tool-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-11 |
+| [Panelboard Pricing Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/electrical-panelboard-pricing-lite.md) | 1.1.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/panelboard-pricing-lite-windia-qs) | 2026-12-29 |
+| [Panelboard Pricing Pro &#124; WINDIA QS](https://agensi.io/skills/panelboard-pricing-pro-windia-qs) | 1.1.0 | USD 15.00 one-time | Agensi.io | Live | 2026-12-29 |
 | [WINDIA QS Lighting Supply Final Account Review (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/lighting-supply-final-account-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-lighting-supply-final-account-review-lite) | 2026-12-11 |
 | [WINDIA QS Lighting Supply Final Account Review (Full)](https://agensi.io/skills/windia-qs-lighting-supply-final-account-review-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-11 |
 | [WINDIA QS Vietnam Electrical Takeoff & Review (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/vietnam-electrical-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-vietnam-electrical-takeoff-review-lite) | 2026-12-12 |
