@@ -1,8 +1,10 @@
 This is the free Lite edition. For the complete version, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
-# About this skill
+## About this skill
 
-Plan a civil works bid comparison with a standard intake checklist, commercial review outline and evidence headings. Compare civil works bids on an equal basis and trace every commercial finding to its source.
+Plan a civil works bid comparison with an intake checklist, a blank BOQ comparison outline and evidence headings.
+
+**For a roadworks tender, set up a blank comparison for three bids and list the documents needed to check a possible scope gap.**
 
 **Positioning.** An owner-side commercial tender review workflow for comparing returned bids against a controlled scope, pricing schedule and evaluation basis.
 **Product line.** Tender & Contract Cost | Bid Levelling.
@@ -17,11 +19,15 @@ Plan a civil works bid comparison with a standard intake checklist, commercial r
 
 Apply the issued bid rules and contract documents for the jurisdiction and lot. RICS tendering guidance informs like-for-like review and the distinction between a bid return and an evaluation finding. Apply RICS NRM 2 only to suitably scoped detailed measurement when adopted by the project. For FIDIC-based procurement, cite the actual form, edition, instructions, Particular Conditions and addenda. Project-specific thresholds and authorised corrections govern judgement.
 
+**WINDIA QS Toolkit | AI Tools for Quantity Surveyors**
+
+**QS INTELLIGENCE** brings practical quantity surveying experience to AI tools for Quantity Takeoff, BOQ preparation and Cost Analysis. The wider series covers material estimates, variations and quantity audits from drawings through final accounts. This skill focuses on commercial bid review.
+
 ## About WINDIA Skills
 
 **Turn engineering consultancy experience into reusable AI skills.**
 
-**Our origin.** The WINDIA name honours founder Paul Fan Yunfeng. Yun connects to Yundi, the name behind Windia, and Feng echoes the Chinese word for wind. Wind and the brand suffix IA form WINDIA. The team grew from project cost and contract work into a cross-border practice, guided by a practical question: can another reviewer reproduce a finding from the same records?
+**Our origin.** The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Yun connects to Yundi, the name behind Windia, and Feng echoes the Chinese word for wind. Wind and the brand suffix IA form WINDIA. The team grew from project cost and contract work into a cross-border practice, guided by a practical question: can another reviewer reproduce a finding from the same records?
 
 **Our mission.** Standardise repeatable cost consultancy tasks and produce results that another professional can trace and recalculate.
 
@@ -35,9 +41,13 @@ Apply the issued bid rules and contract documents for the jurisdiction and lot. 
 
 WINDIA QS is developing tools for buildings, real estate, commercial and manufacturing projects, spanning bid levelling, contract risk, interim and final accounts, AI takeoff, BOQ preparation and formatting, rate build-ups, estimate checks, cost benchmarking and operations. The roadmap includes China–Thailand measurement comparisons and Chinese–English–Thai BOQs. Where adopted, project workflows can use RICS NRM 2 measurement and the applicable FIDIC variation and payment provisions. Watch or star the WINDIA Skills repository for version updates.
 
+The Lite edition is released under the MIT License. The commercial Full edition is available separately on Agensi.io under its applicable purchase terms.
+
+[Full edition on Agensi.io](https://agensi.io/skills/windia-qs-civil-works-bid-levelling-tool-full)
+
 ## Search keywords
 
-civil works bid levelling, civil construction bid leveling, construction bid comparison, civil works tender analysis, commercial tender evaluation, bill of quantities comparison, construction bid tabulation, unbalanced bid pricing analysis, roadworks tender review, bid arithmetic check, unit price variance analysis, tender scope gap analysis, BOQ quantity reconciliation, tender clarification register, tender comparison workbook, engineer’s estimate comparison, bid evidence trail, earthworks tender review, drainage and utilities bid review, siteworks procurement, bid exclusions and qualifications, quantity surveying tender review, RICS NRM 2 BOQ review, FIDIC tender commercial review
+civil works bid levelling, civil construction bid leveling, construction bid comparison, civil works tender analysis, commercial tender evaluation, bill of quantities comparison, construction bid tabulation, unbalanced bid pricing analysis, roadworks tender review, bid arithmetic check, unit price variance analysis, tender scope gap analysis, BOQ quantity reconciliation, tender clarification register, tender comparison workbook, engineer’s estimate comparison, bid evidence trail, earthworks tender review, drainage and utilities bid review, siteworks procurement, bid exclusions and qualifications, quantity surveying tender review, RICS NRM 2 BOQ review, FIDIC tender commercial review, Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit
 
 Contact esofanwentao@gmail.com.
 
