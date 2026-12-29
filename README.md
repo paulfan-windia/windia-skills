@@ -2025,6 +2025,26 @@ civil works bid levelling, civil construction bid leveling, construction bid com
 
 Contact esofanwentao@gmail.com.
 
+#### Edition comparison
+
+| Free Lite (GitHub) | Full (Agensi.io) |
+| --- | --- |
+| MIT-licensed review outline, intake prompts and evidence headings. | Commercial bid comparison, arithmetic and rate checks, Excel workbook, evidence registers and three worked cases. |
+| Use the GitHub plugin or ZIP for a draft intake and review framework. | Obtain the commercial skill separately on Agensi.io under the applicable purchase terms. |
+
+#### Install Lite
+
+```text
+/plugin marketplace add paulfan-windia/windia-skills
+/plugin install windia-civil-works-bid-levelling-lite@windia-skills
+/windia-civil-works-bid-levelling-lite:windia-civil-works-bid-levelling-lite
+```
+
+For agents with a Skills upload option, use the [ZIP](downloads/windia-civil-works-bid-levelling-lite-v1.1.0.zip) or [.skill](downloads/windia-civil-works-bid-levelling-lite-v1.1.0.skill) if supported. Follow the agent's import instructions.
+
+- [Agensi Lite](https://agensi.io/skills/civil-works-bid-levelling-lite-windia-qs)
+- [Commercial Full on Agensi.io](https://agensi.io/skills/civil-works-bid-levelling-full-windia-qs)
+
 This is the free Lite edition. For the complete version, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
 ### Historical Metal Spot Price Verification & Evidence
