@@ -1894,6 +1894,10 @@ This is the free Lite edition. For the complete version, search for Windia QS in
 
 ### Vietnam Electrical Takeoff & Review
 
+<a href="https://www.youtube.com/watch?v=_nCriPaC9IE"><img src="https://geeduzbsatvodnlijqfs.supabase.co/storage/v1/object/public/product-media/3b67f44e-813e-4634-9dba-6757a535231d/7b9c44f9-c5ee-4072-862d-7c1fb2d82337/logo-1798636547389-0.png" alt="Vietnam Electrical Takeoff and Review" width="180"></a>
+
+[Watch the 60-second bilingual demo](https://www.youtube.com/watch?v=_nCriPaC9IE) · See how two circuits share one conduit and how drawing revisions affect the BOQ. English and Chinese on screen.
+
 ### About this skill
 
 Plan electrical quantity takeoff and BOQ review for Vietnam projects with a drawing checklist, circuit review outline and evidence headings. Trace every measured electrical quantity to a drawing, circuit or physical route.
