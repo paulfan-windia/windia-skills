@@ -34,8 +34,8 @@
 | [Panelboard Pricing Pro &#124; WINDIA QS](https://agensi.io/skills/panelboard-pricing-pro-windia-qs) | 1.1.0 | USD 15.00 one-time | Agensi.io | Live | 2026-12-29 |
 | [WINDIA QS Lighting Supply Final Account Review (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/lighting-supply-final-account-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-lighting-supply-final-account-review-lite) | 2026-12-11 |
 | [WINDIA QS Lighting Supply Final Account Review (Full)](https://agensi.io/skills/windia-qs-lighting-supply-final-account-review-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-11 |
-| [WINDIA QS Vietnam Electrical Takeoff & Review (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/vietnam-electrical-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-vietnam-electrical-takeoff-review-lite) | 2026-12-12 |
-| [WINDIA QS Vietnam Electrical Takeoff & Review (Full)](https://agensi.io/skills/windia-qs-vietnam-electrical-takeoff-review-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-12 |
+| [WINDIA QS Vietnam Electrical Takeoff & Review (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/vietnam-electrical-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-vietnam-electrical-takeoff-review-lite) | 2026-12-30 |
+| [WINDIA QS Vietnam Electrical Takeoff & Review (Full)](https://agensi.io/skills/windia-qs-vietnam-electrical-takeoff-review-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-30 |
 | [Civil Works Bid Levelling Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/civil-works-bid-levelling-lite.md) | 1.1.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/civil-works-bid-levelling-lite-windia-qs) | 2026-12-29 |
 | [Civil Works Bid Levelling Full &#124; WINDIA QS](https://agensi.io/skills/civil-works-bid-levelling-full-windia-qs) | 1.1.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-29 |
 | [WINDIA QS Metal Spot Price Evidence Tool (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/metal-spot-price-evidence-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-metal-spot-price-evidence-tool-lite) | 2026-12-12 |
@@ -800,10 +800,6 @@ WINDIA QS develops practical AI skills for buildings, real estate, commercial de
 
 ### WINDIA QS Vietnam Electrical Takeoff & Review (Lite)
 
-<a href="https://www.youtube.com/watch?v=_nCriPaC9IE"><img src="https://geeduzbsatvodnlijqfs.supabase.co/storage/v1/object/public/product-media/3b67f44e-813e-4634-9dba-6757a535231d/7b9c44f9-c5ee-4072-862d-7c1fb2d82337/logo-1798636547389-0.png" alt="Vietnam Electrical Takeoff and Review" width="180"></a>
-
-[Watch the 60-second bilingual demo](https://www.youtube.com/watch?v=_nCriPaC9IE) · See how two circuits share one conduit and how drawing revisions affect the BOQ. English and Chinese on screen.
-
 This is the free Lite edition. For the complete version, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
 Plan electrical quantity takeoff and BOQ review for Vietnam projects with a drawing checklist, circuit review outline and evidence headings. Trace every measured electrical quantity to a drawing, circuit or physical route.
@@ -851,10 +847,6 @@ Contact esofanwentao@gmail.com.
 This is the free Lite edition. For the complete version, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
 ### WINDIA QS Vietnam Electrical Takeoff & Review (Full)
-
-<a href="https://www.youtube.com/watch?v=_nCriPaC9IE"><img src="https://geeduzbsatvodnlijqfs.supabase.co/storage/v1/object/public/product-media/3b67f44e-813e-4634-9dba-6757a535231d/b9a1b929-20d9-417e-a1cb-4bedd55c40c0/logo-1798636635069-0.png" alt="Vietnam Electrical Takeoff and Review" width="180"></a>
-
-[Watch the 60-second bilingual demo](https://www.youtube.com/watch?v=_nCriPaC9IE) · See how two circuits share one conduit and how drawing revisions affect the BOQ. English and Chinese on screen.
 
 Measure and verify Vietnam electrical works from reviewed circuit and route records, then issue Excel BOQ checks, exceptions, revision comparisons and a source index. Trace every measured electrical quantity to a drawing, circuit or physical route.
 
