@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "WINDIA QS skills for quantity surveyors and tender teams",
-    "version": "1.24.0"
+    "version": "1.25.0"
   },
   "plugins": [
     {
@@ -311,17 +311,19 @@
     {
       "name": "windia-metal-spot-price-evidence-lite",
       "source": "./plugins/windia-metal-spot-price-evidence-lite",
-      "description": "Plan a traceable metal spot-price review with an intake checklist, price-record outline and evidence headings.",
-      "version": "1.0.0",
+      "description": "Plan a metal spot price review with a blank quote register and a source checklist for procurement.",
+      "version": "1.1.0",
       "keywords": [
-        "Metal Spot Price Evidence",
-        "Historical Metal Prices",
-        "Construction Material Price Benchmarking",
+        "Metal Spot Prices",
         "Metal Price Verification",
+        "Historical Metal Prices",
         "Aluminium Spot Price",
         "Copper Spot Price",
-        "Zinc Spot Price",
-        "Materials Procurement"
+        "Material Price Evidence",
+        "Construction Procurement",
+        "Quantity Surveying",
+        "Cost Analysis",
+        "BOQ"
       ]
     },
     {

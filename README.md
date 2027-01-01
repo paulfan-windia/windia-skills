@@ -1303,8 +1303,8 @@ This is the free Lite edition. For Pro with the full rules, working papers, deta
 | [WINDIA QS Vietnam Electrical Takeoff & Review (Full)](https://agensi.io/skills/windia-qs-vietnam-electrical-takeoff-review-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-30 |
 | [Civil Works Bid Levelling Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/civil-works-bid-levelling-lite.md) | 1.1.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/civil-works-bid-levelling-lite-windia-qs) | 2026-12-29 |
 | [Civil Works Bid Levelling Full &#124; WINDIA QS](https://agensi.io/skills/civil-works-bid-levelling-full-windia-qs) | 1.1.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-29 |
-| [WINDIA QS Metal Spot Price Evidence Tool (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/metal-spot-price-evidence-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-metal-spot-price-evidence-tool-lite) | 2026-12-12 |
-| [WINDIA QS Metal Spot Price Evidence Tool (Full)](https://agensi.io/skills/windia-qs-metal-spot-price-evidence-tool-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-12 |
+| [Metal Spot Price Evidence Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/metal-spot-price-evidence-lite.md) | 1.1.0 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/metal-spot-price-evidence-lite-windia-qs) | 2027-01-01 |
+| [Metal Spot Price Evidence Full &#124; WINDIA QS](https://agensi.io/skills/metal-spot-price-evidence-full-windia-qs) | 1.1.0 | See Agensi.io | Agensi.io | Live | 2027-01-01 |
 | [WINDIA QS Door & Window Takeoff and Review (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/door-window-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-door-window-takeoff-and-review-lite) | 2026-12-13 |
 | [WINDIA QS Door & Window Takeoff and Review (Full)](https://agensi.io/skills/windia-qs-door-window-takeoff-and-review-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-13 |
 | [WINDIA QS Earthwork Cut and Fill Takeoff Tool (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/earthwork-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-earthwork-cut-and-fill-takeoff-tool-lite) | 2026-12-13 |
@@ -2051,66 +2051,17 @@ For agents with a Skills upload option, use the [ZIP](downloads/windia-civil-wor
 
 This is the free Lite edition. For the complete version, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
-### Historical Metal Spot Price Verification & Evidence
+### Metal Spot Price Evidence Lite | WINDIA QS
 
-### About this skill
+[Lite guide](docs/metal-spot-price-evidence-lite.md)
 
-Plan a traceable metal spot-price review with an intake checklist, price-record outline and evidence headings. Trace each daily metal quote to its source and pricing basis.
+<img src="assets/metal-spot-price-evidence-lite.png" alt="Metal Spot Price Evidence" width="320" />
 
-**Positioning.** A source-led workflow for material price research and estimate review. It keeps quotes separated by market, grade, quote type, currency, unit, tax and delivery basis.
+[Download Lite .zip](https://github.com/paulfan-windia/windia-skills/raw/refs/heads/main/downloads/windia-metal-spot-price-evidence-lite-v1.1.0.zip) · [Download Lite .skill](https://github.com/paulfan-windia/windia-skills/raw/refs/heads/main/downloads/windia-metal-spot-price-evidence-lite-v1.1.0.skill) · [Agensi Lite](https://agensi.io/skills/metal-spot-price-evidence-lite-windia-qs) · [Full on Agensi.io](https://agensi.io/skills/metal-spot-price-evidence-full-windia-qs)
 
-**Project stage.** Materials market research, procurement pricing, rate build-up and tender estimate review. The evidence can also support approved contract price adjustment reviews.
+#### Install Lite
 
-**Scope and users.** Historical aluminium, copper, zinc and other metal quotations from publisher or supplier material the user is authorised to use. For quantity surveyors, cost engineers, procurement leads, consultants, EPC teams, owners, benchmarking staff and reviewers.
-
-**Inputs.** Date window, source and series identifier, market, metal and grade, quote type, currency, unit, tax and delivery basis, authorised publication or supplier records and optional evidence files.
-
-**Standard deliverables.** An intake checklist, draft price-register headings, source fields and an unpopulated example outline.
-
-**What to compare.** Compare observations for the same product specification, quote type, market, session, publisher, currency, unit and delivery and tax basis.
-
-**What to judge.** Check trading dates, revisions, coverage, quoted range and reported value, like-for-like status and attachment identity. Record missing or non-comparable observations.
-
-**How to use the result.** Support procurement, rate build-up, cost analysis and documented price reviews. An approved project rule governs adopted rates, conversions, contractual adjustment and sign-off.
-
-**Edition and limits.** Lite supports a draft framework and a blank demonstration only. Full provides calculation, validation, source reconciliation and complete project outputs.
-
-Use the project pricing and evidence rules. RICS NRM 2 governs detailed building measurement where adopted. Use the actual contract form, edition, Particular Conditions, price-adjustment provisions and approved series where FIDIC applies. For tender use, document comparable pricing assumptions and scope, consistent with RICS tendering guidance and item-level bid review practice.
-
-#### About WINDIA Skills
-
-**Turn engineering consultancy experience into reusable AI skills.**
-
-**Origin.** The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Yun is associated with Yundi, the name behind Windia. Feng echoes the word for wind. Wind and the brand suffix IA form WINDIA.
-
-**Mission.** Turn repeatable cost consultancy tasks into standard workflows with evidence a second professional can trace and reproduce.
-
-**Vision.** Help QS, consultancy and EPC teams share proven methods across China, Southeast Asia and the wider industry while applying their own project rules.
-
-**Values.** Professional rigour, traceable evidence, reusable deliverables and cross-border collaboration.
-
-**Visual identity.** The official geometric W and gold orbit are used against white clear space in the approved proportions. The WINDIA Skills palette uses navy #204E80, deep navy #1D3B57 and gold #A0874F. English display titles use serif typography.
-
-**Team.** WINDIA Skills is developed by a team led by a Member of the Royal Institution of Chartered Surveyors (MRICS) and supported by an engineering consultancy and quantity surveying group with over 20 years of experience on more than 6,000 projects, including assignments for major developers and manufacturers. Wanzhonglong operates in mainland China, with Shenzhen and Changsha teams, the overseas headquarters in Hong Kong and the Southeast Asia operations centre in Thailand.
-
-**QS INTELLIGENCE | Quantity Takeoff · BOQ · Cost Analysis**
-
-WINDIA QS builds professional AI workflows for global quantity surveyors, cost engineers and engineering consultants. The portfolio covers Quantity Takeoff from drawings, BOQ Generator workflows for bills of quantities, Material Estimation for key inputs, Cost Analysis for benchmarks and unit costs, Variation Tracking for changes and cost exposure, and Quantity Audit for payment and final account review. Its tools connect drawings, measurement, BOQ preparation and commercial review with source evidence.
-
-The WINDIA QS roadmap covers buildings, real estate, commercial and manufacturing projects. Planned tools cover bid levelling, contract risk, interim and final accounts, takeoff, BOQ formatting, rate build-ups, tender estimate checks, cost benchmarking and business operations. Planned cross-border workflows include China–Thailand measurement comparison and Chinese–English–Thai BOQs. Where adopted, project workflows can apply RICS NRM 2 measurement and agreed FIDIC variation and payment provisions. Watch or star the WINDIA Skills repository for updates.
-
-**Search keywords.** Metal Spot Price Evidence, Historical Metal Prices, Construction Material Price Benchmarking, Metal Price Verification, Aluminium Spot Price, Copper Spot Price, Zinc Spot Price, Materials Procurement, Commodity Price Register, Supplier Quote Comparison, Raw Material Cost Analysis, Bid Levelling, Material Price Escalation Evidence, Price Source Audit Trail, Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit.
-
-Contact esofanwentao@gmail.com.
-
-### Edition comparison
-
-| Free Lite (GitHub) | Full (Agensi.io) |
-| --- | --- |
-| MIT-licensed review outline, intake prompts and evidence headings. | Source reconciliation, scope and coverage checks, Excel and CSV evidence packs and three worked cases. |
-| Use the GitHub plugin or ZIP for a draft intake and review framework. | Obtain the commercial skill separately on Agensi.io under the applicable purchase terms. |
-
-### Install Lite
+In Claude Code, run the first two commands, then invoke the skill.
 
 ```text
 /plugin marketplace add paulfan-windia/windia-skills
@@ -2118,18 +2069,62 @@ Contact esofanwentao@gmail.com.
 /windia-metal-spot-price-evidence-lite:windia-metal-spot-price-evidence-lite
 ```
 
-For agents with a Skills upload option, use the [ZIP](downloads/windia-metal-spot-price-evidence-lite-v1.0.0.zip) or [.skill](downloads/windia-metal-spot-price-evidence-lite-v1.0.0.skill) if supported. Follow the agent's import instructions.
+Alternatively, import the Lite ZIP into a compatible Skills manager. Ask for a blank evidence checklist for an aluminium purchase.
 
-- [Agensi Lite](https://agensi.io/skills/windia-qs-metal-spot-price-evidence-tool-lite)
-- [Commercial Full on Agensi.io](https://agensi.io/skills/windia-qs-metal-spot-price-evidence-tool-full)
+| Free Lite (GitHub) | Full (Agensi.io) |
+| --- | --- |
+| Blank register and source prompts | Populated workbook and evidence index |
+| Draft outline only | Revision, coverage and pricing-basis checks |
 
-### Search keywords
+The Lite edition is released under the MIT License. The commercial Full edition is available separately on Agensi.io under its applicable purchase terms.
 
-Metal Spot Price Evidence, Historical Metal Prices, Construction Material Price Benchmarking, Metal Price Verification, Aluminium Spot Price, Copper Spot Price, Zinc Spot Price, Materials Procurement, Commodity Price Register, Supplier Quote Comparison, Raw Material Cost Analysis, Bid Levelling, Material Price Escalation Evidence, Price Source Audit Trail, Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit
+[Find Full on Agensi.io](https://agensi.io/skills/metal-spot-price-evidence-full-windia-qs)
+
+#### About this skill
+
+**Trace each metal quote to its source, date and pricing basis.**
+
+A price without its grade, date and delivery terms can distort a tender estimate. This tool helps quantity surveyors, cost engineers, procurement and benchmarking teams, EPC contractors, developers, owners and reviewers document historical metal quotations.
+
+**Stage and scope.** Use for material research, procurement, rate build-ups, tender checks and evidence supporting an agreed price review. Supply the authorised bulletin or supplier extract, date range, trading calendar, market, grade, unit, currency, tax and delivery basis. The tool includes no market feed or data licence.
+
+**What to compare.** Match aluminium, copper, zinc or other metals by publisher, market, grade, session, quote type and commercial terms.
+
+**Review questions.** Which revision applies? Are any sessions missing? Can a reviewer find the quoted figure in the source? Keep the date, row or page and source link or archive reference together.
+
+**Deliverables.** A blank price register, evidence headings and an intake checklist. Lite stops before calculations, populated examples, validation or issue-ready work.
+
+**Use and limits.** Support an estimate or procurement decision. The project reviewer approves any adopted rate. RICS NRM 2 applies to measurement where agreed. For FIDIC work check the signed edition, Particular Conditions and applicable adjustment and payment provisions. This tool cannot certify payment or determine entitlement.
+
+**Example.** Preparing an aluminium tender? List the evidence needed to compare a mill quote with a published price. Leave the prices blank and flag the freight and tax questions for procurement.
+
+#### About WINDIA Skills
+
+**Turn engineering consultancy experience into reusable AI skills.**
+
+The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Feng evokes wind. Wind and the suffix IA form WINDIA. Our geometric W and gold orbit appear on white, with navy and gold as the signature colours.
+
+**Mission.** Make proven cost consultancy methods reusable, with evidence another professional can check.
+
+**Vision.** Share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide.
+
+**Values.** Professional rigour, traceable evidence, reusable work and cross-border collaboration.
+
+An MRICS-led team develops WINDIA Skills. The group behind it has over 20 years of experience in quantity surveying and project management across more than 6,000 projects for leading developers, manufacturers and other clients. Wanzhonglong operates in mainland China. Our overseas headquarters is in Hong Kong and our Southeast Asia operations centre is in Thailand.
+
+**QS INTELLIGENCE · Quantity Takeoff · BOQ · Cost Analysis**
+
+AI tools for quantity surveyors, cost engineers and consultants connect drawing measurement, bills of quantities and final account review. The WINDIA QS portfolio covers Quantity Takeoff, BOQ Generator workflows, Material Estimation, Cost Analysis, Variation Tracking and Quantity Audit. Each tool has its own scope.
+
+Planned releases cover bid levelling, contract risk, interim and final accounts, rate build-ups, estimate checks, cost benchmarking, operations, BOQ formatting and handover for construction, real estate, commercial and manufacturing teams. Cross-border plans include China–Thailand measurement comparisons and Chinese, English and Thai BOQs. Watch or star the WINDIA Skills repository on GitHub for updates.
+
+**Search terms.** Metal Spot Prices, Metal Price Verification, Historical Metal Prices, Aluminium Spot Price, Copper Spot Price, Material Price Evidence, Construction Procurement, Quantity Surveying, Cost Analysis, BOQ, Aluminum Price History, Zinc Spot Price, Price Escalation Evidence, Supplier Quote Comparison, Price Audit Trail, Quantity Takeoff, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit, Bid Levelling, RICS NRM 2, FIDIC.
+
+Contact esofanwentao@gmail.com.
+
+[Watch the bilingual demo](https://www.youtube.com/watch?v=xxjyX_hrjKI)
 
 This is the free Lite edition. For the complete version, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
-
-This is the free Lite edition. Search for Windia QS in the Agensi.io Skill Marketplace for the complete version. Contact esofanwentao@gmail.com.
 
 ### Door and Window Takeoff and Review
 
