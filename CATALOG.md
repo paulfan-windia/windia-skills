@@ -40,8 +40,8 @@
 | [Civil Works Bid Levelling Full &#124; WINDIA QS](https://agensi.io/skills/civil-works-bid-levelling-full-windia-qs) | 1.1.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-29 |
 | [Metal Spot Price Evidence Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/metal-spot-price-evidence-lite.md) | 1.1.0 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/metal-spot-price-evidence-lite-windia-qs) | 2027-01-01 |
 | [Metal Spot Price Evidence Full &#124; WINDIA QS](https://agensi.io/skills/metal-spot-price-evidence-full-windia-qs) | 1.1.0 | See Agensi.io | Agensi.io | Live | 2027-01-01 |
-| [WINDIA QS Door & Window Takeoff and Review (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/door-window-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-door-window-takeoff-and-review-lite) | 2026-12-13 |
-| [WINDIA QS Door & Window Takeoff and Review (Full)](https://agensi.io/skills/windia-qs-door-window-takeoff-and-review-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-13 |
+| [Door & Window Takeoff and Review Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/door-window-takeoff-lite.md) | 1.1.0 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/door-window-takeoff-and-review-lite-windia-qs) | 2027-01-01 |
+| [Door & Window Takeoff and Review Full &#124; WINDIA QS](https://agensi.io/skills/door-window-takeoff-and-review-full-windia-qs) | 1.1.0 | See Agensi.io | Agensi.io | Live | 2027-01-01 |
 | [WINDIA QS Earthwork Cut and Fill Takeoff Tool (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/earthwork-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-earthwork-cut-and-fill-takeoff-tool-lite) | 2026-12-13 |
 | [WINDIA QS Earthwork Cut and Fill Takeoff Tool (Full)](https://agensi.io/skills/windia-qs-earthwork-cut-and-fill-takeoff-tool-full) | 1.0.0 | USD 19.99 one-time | Agensi.io | Live | 2026-12-13 |
 | [DWG & DXF Batch Conversion Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/cad-conversion-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/dwg-dxf-batch-conversion-lite-windia-qs) | 2026-12-15 |
@@ -121,8 +121,8 @@ Platform status and prices are recorded from the latest verified listing informa
 - **Civil Works Bid Levelling Full | WINDIA QS**: `Civil Works Bid Levelling Full | WINDIA QS`
 - **Metal Spot Price Evidence Lite | WINDIA QS**: `Windia QS Metal Spot Price Evidence Lite`
 - **Metal Spot Price Evidence Full | WINDIA QS**: `Windia QS Metal Spot Price Evidence Full`
-- **WINDIA QS Door & Window Takeoff and Review (Lite)**: `WINDIA QS Door & Window Takeoff and Review (Lite)`
-- **WINDIA QS Door & Window Takeoff and Review (Full)**: `WINDIA QS Door & Window Takeoff and Review (Full)`
+- **Door & Window Takeoff and Review Lite | WINDIA QS**: `Door & Window Takeoff and Review Lite | WINDIA QS`
+- **Door & Window Takeoff and Review Full | WINDIA QS**: `Door & Window Takeoff and Review Full | WINDIA QS`
 - **WINDIA QS Earthwork Cut and Fill Takeoff Tool (Lite)**: `WINDIA QS Earthwork Cut and Fill Takeoff Tool (Lite)`
 - **WINDIA QS Earthwork Cut and Fill Takeoff Tool (Full)**: `WINDIA QS Earthwork Cut and Fill Takeoff Tool (Full)`
 - **DWG & DXF Batch Conversion Lite | WINDIA QS**: `DWG & DXF Batch Conversion Lite | WINDIA QS`
@@ -1088,7 +1088,7 @@ Planned releases cover bid levelling, contract risk, interim and final accounts,
 
 Contact esofanwentao@gmail.com.
 
-### WINDIA QS Door & Window Takeoff and Review (Lite)
+### Door & Window Takeoff and Review Lite | WINDIA QS
 
 This is the free Lite edition. Search for Windia QS in the Agensi.io Skill Marketplace for the complete version. Contact esofanwentao@gmail.com.
 
@@ -1109,6 +1109,14 @@ Reconcile door and window counts and areas floor by floor, with each difference 
 
 Apply the project measurement basis. When adopted, map windows, screens and lights to RICS NRM 2 work section 23 and doors, shutters and hatches to work section 24. Apply the contract form, edition, Particular Conditions and written instructions to changes where the signed contract adopts FIDIC. Record scope and evidence under the tender package and governing procurement rules.
 
+The Lite edition is released under the MIT License. The commercial Full edition is available separately on Agensi.io under its applicable purchase terms.
+
+[Watch the 60-second bilingual demo](https://www.youtube.com/watch?v=fUEO_rh_5k0)
+
+## Featured example
+
+Plan a review of a revised office window schedule. List the drawings to request, the floors to check and the questions to resolve before measuring.
+
 ## About WINDIA Skills
 
 **Turn engineering consultancy experience into reusable AI skills.**
@@ -1117,7 +1125,7 @@ Apply the project measurement basis. When adopted, map windows, screens and ligh
 
 **Our mission.** Standardise repeatable quantity surveying tasks and produce results that another professional can trace and recalculate.
 
-**Our vision.** Share proven engineering consultancy workflows across China, Southeast Asia and the wider project community.
+**Our vision.** Share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide.
 
 **Our values.** Professional rigour, traceable evidence, reusable deliverables and cross-border collaboration guide our work.
 
@@ -1131,13 +1139,13 @@ The WINDIA roadmap covers bid levelling, contract risk, interim and final accoun
 
 ## Search keywords
 
-Door and Window Takeoff, Door Quantity Takeoff, Window Quantity Takeoff, Door and Window Schedule Review, Door Schedule Takeoff, Window Schedule Takeoff, Architectural Quantity Takeoff, Door and Window BOQ, Opening Schedule Reconciliation, Door Set Measurement, Window Area Calculation, Opening Area Takeoff, Door and Window Quantity Audit, Floor-by-Floor Takeoff, Drawing Revision Quantity Comparison, Door Schedule Excel, Construction Estimating, Quantity Surveying, RICS NRM 2, FIDIC, Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit
+Door and Window Takeoff, Door and Window Schedule Comparison, Door Quantity Takeoff, Window Quantity Takeoff, Door and Window Schedule Review, Door Schedule Takeoff, Window Schedule Takeoff, Architectural Quantity Takeoff, Door and Window BOQ, Opening Schedule Reconciliation, Door Set Measurement, Window Area Calculation, Opening Area Takeoff, Door and Window Quantity Audit, Floor-by-Floor Takeoff, Drawing Revision Quantity Comparison, Door Schedule Excel, Construction Estimating, Quantity Surveying, RICS NRM 2, FIDIC, Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit
 
 Contact esofanwentao@gmail.com.
 
 This is the free Lite edition. Search for Windia QS in the Agensi.io Skill Marketplace for the complete version. Contact esofanwentao@gmail.com.
 
-### WINDIA QS Door & Window Takeoff and Review (Full)
+### Door & Window Takeoff and Review Full | WINDIA QS
 
 Reconcile door and window counts, dimensions and areas against reviewed architectural drawing records. Generate an editable Excel review with discrepancies, evidence and revision changes.
 
@@ -1156,6 +1164,12 @@ Reconcile door and window counts and areas floor by floor, with each difference 
 
 Apply the project measurement basis. When adopted, map windows, screens and lights to RICS NRM 2 work section 23 and doors, shutters and hatches to work section 24. Apply the contract form, edition, Particular Conditions and written instructions to changes where the signed contract adopts FIDIC. Record scope and evidence under the tender package and governing procurement rules.
 
+[Watch the 60-second bilingual demo](https://www.youtube.com/watch?v=fUEO_rh_5k0)
+
+## Featured example
+
+One extra window adds 2.70 m² to the office takeoff. The existing opening grew by 0.45 m² and the new window added 2.25 m². Trace each change to the plan and detail in Opening Changes.
+
 ## About WINDIA Skills
 
 **Turn engineering consultancy experience into reusable AI skills.**
@@ -1164,7 +1178,7 @@ Apply the project measurement basis. When adopted, map windows, screens and ligh
 
 **Our mission.** Standardise repeatable quantity surveying tasks and produce results that another professional can trace and recalculate.
 
-**Our vision.** Share proven engineering consultancy workflows across China, Southeast Asia and the wider project community.
+**Our vision.** Share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide.
 
 **Our values.** Professional rigour, traceable evidence, reusable deliverables and cross-border collaboration guide our work.
 
@@ -1178,7 +1192,7 @@ The WINDIA roadmap covers bid levelling, contract risk, interim and final accoun
 
 ## Search keywords
 
-Door and Window Takeoff, Door Quantity Takeoff, Window Quantity Takeoff, Door and Window Schedule Review, Door Schedule Takeoff, Window Schedule Takeoff, Architectural Quantity Takeoff, Door and Window BOQ, Opening Schedule Reconciliation, Door Set Measurement, Window Area Calculation, Opening Area Takeoff, Door and Window Quantity Audit, Floor-by-Floor Takeoff, Drawing Revision Quantity Comparison, Door Schedule Excel, Construction Estimating, Quantity Surveying, RICS NRM 2, FIDIC, Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit
+Door and Window Takeoff, Door and Window Schedule Comparison, Door Quantity Takeoff, Window Quantity Takeoff, Door and Window Schedule Review, Door Schedule Takeoff, Window Schedule Takeoff, Architectural Quantity Takeoff, Door and Window BOQ, Opening Schedule Reconciliation, Door Set Measurement, Window Area Calculation, Opening Area Takeoff, Door and Window Quantity Audit, Floor-by-Floor Takeoff, Drawing Revision Quantity Comparison, Door Schedule Excel, Construction Estimating, Quantity Surveying, RICS NRM 2, FIDIC, Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit
 
 Contact esofanwentao@gmail.com.
 
