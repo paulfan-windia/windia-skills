@@ -1,11 +1,13 @@
 ---
 name: windia-metal-spot-price-evidence-lite
-description: Plan a traceable metal spot-price review with an intake checklist, price-record outline and evidence headings. For Full, search Windia QS in the Agensi.io Skill Marketplace.
+description: Plan a metal spot price review with a blank quote register and a source checklist for procurement. For the Full edition, search for Windia QS in the Agensi.io Skill Marketplace.
+metadata:
+  version: "1.1.0"
 ---
 
 This is the free Lite edition. For the complete version, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
-# WINDIA QS Historical Metal Spot Price Verification & Evidence Tool (Lite)
+# Metal Spot Price Evidence Lite | WINDIA QS
 
 ## Scope and response limit
 
@@ -19,54 +21,48 @@ Keep all examples unpopulated. When asked for calculation, price adjudication, f
 
 See the [user guide](user-guide.md), [blank review outline](templates/price-review-outline.md) and [example scenario](examples/scenario-outline.md).
 
-# About this skill
+## About this skill
 
-Plan a traceable metal spot-price review with an intake checklist, price-record outline and evidence headings. Trace each daily metal quote to its source and pricing basis.
+**Trace each metal quote to its source, date and pricing basis.**
 
-**Positioning.** A source-led workflow for material price research and estimate review. It keeps quotes separated by market, grade, quote type, currency, unit, tax and delivery basis.
+A price without its grade, date and delivery terms can distort a tender estimate. This tool helps quantity surveyors, cost engineers, procurement and benchmarking teams, EPC contractors, developers, owners and reviewers document historical metal quotations.
 
-**Project stage.** Materials market research, procurement pricing, rate build-up and tender estimate review. The evidence can also support approved contract price adjustment reviews.
+**Stage and scope.** Use for material research, procurement, rate build-ups, tender checks and evidence supporting an agreed price review. Supply the authorised bulletin or supplier extract, date range, trading calendar, market, grade, unit, currency, tax and delivery basis. The tool includes no market feed or data licence.
 
-**Scope and users.** Historical aluminium, copper, zinc and other metal quotations from publisher or supplier material the user is authorised to use. For quantity surveyors, cost engineers, procurement leads, consultants, EPC teams, owners, benchmarking staff and reviewers.
+**What to compare.** Match aluminium, copper, zinc or other metals by publisher, market, grade, session, quote type and commercial terms.
 
-**Inputs.** Date window, source and series identifier, market, metal and grade, quote type, currency, unit, tax and delivery basis, authorised publication or supplier records and optional evidence files.
+**Review questions.** Which revision applies? Are any sessions missing? Can a reviewer find the quoted figure in the source? Keep the date, row or page and source link or archive reference together.
 
-**Standard deliverables.** An intake checklist, draft price-register headings, source fields and an unpopulated example outline.
+**Deliverables.** A blank price register, evidence headings and an intake checklist. Lite stops before calculations, populated examples, validation or issue-ready work.
 
-**What to compare.** Compare observations for the same product specification, quote type, market, session, publisher, currency, unit and delivery and tax basis.
+**Use and limits.** Support an estimate or procurement decision. The project reviewer approves any adopted rate. RICS NRM 2 applies to measurement where agreed. For FIDIC work check the signed edition, Particular Conditions and applicable adjustment and payment provisions. This tool cannot certify payment or determine entitlement.
 
-**What to judge.** Check trading dates, revisions, coverage, quoted range and reported value, like-for-like status and attachment identity. Record missing or non-comparable observations.
-
-**How to use the result.** Support procurement, rate build-up, cost analysis and documented price reviews. An approved project rule governs adopted rates, conversions, contractual adjustment and sign-off.
-
-**Edition and limits.** Lite supports a draft framework and a blank demonstration only. Full provides calculation, validation, source reconciliation and complete project outputs.
-
-Use the project pricing and evidence rules. RICS NRM 2 governs detailed building measurement where adopted. Use the actual contract form, edition, Particular Conditions, price-adjustment provisions and approved series where FIDIC applies. For tender use, document comparable pricing assumptions and scope, consistent with RICS tendering guidance and item-level bid review practice.
+**Example.** Preparing an aluminium tender? List the evidence needed to compare a mill quote with a published price. Leave the prices blank and flag the freight and tax questions for procurement.
 
 ## About WINDIA Skills
 
 **Turn engineering consultancy experience into reusable AI skills.**
 
-**Origin.** The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Yun is associated with Yundi, the name behind Windia. Feng echoes the word for wind. Wind and the brand suffix IA form WINDIA.
+The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Feng evokes wind. Wind and the suffix IA form WINDIA. Our geometric W and gold orbit appear on white, with navy and gold as the signature colours.
 
-**Mission.** Turn repeatable cost consultancy tasks into standard workflows with evidence a second professional can trace and reproduce.
+**Mission.** Make proven cost consultancy methods reusable, with evidence another professional can check.
 
-**Vision.** Help QS, consultancy and EPC teams share proven methods across China, Southeast Asia and the wider industry while applying their own project rules.
+**Vision.** Share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide.
 
-**Values.** Professional rigour, traceable evidence, reusable deliverables and cross-border collaboration.
+**Values.** Professional rigour, traceable evidence, reusable work and cross-border collaboration.
 
-**Visual identity.** The official geometric W and gold orbit are used against white clear space in the approved proportions. The WINDIA Skills palette uses navy #204E80, deep navy #1D3B57 and gold #A0874F. English display titles use serif typography.
+An MRICS-led team develops WINDIA Skills. The group behind it has over 20 years of experience in quantity surveying and project management across more than 6,000 projects for leading developers, manufacturers and other clients. Wanzhonglong operates in mainland China. Our overseas headquarters is in Hong Kong and our Southeast Asia operations centre is in Thailand.
 
-**Team.** WINDIA Skills is developed by a team led by a Member of the Royal Institution of Chartered Surveyors (MRICS) and supported by an engineering consultancy and quantity surveying group with over 20 years of experience on more than 6,000 projects, including assignments for major developers and manufacturers. Wanzhonglong operates in mainland China, with Shenzhen and Changsha teams, the overseas headquarters in Hong Kong and the Southeast Asia operations centre in Thailand.
+**QS INTELLIGENCE · Quantity Takeoff · BOQ · Cost Analysis**
 
-**QS INTELLIGENCE | Quantity Takeoff · BOQ · Cost Analysis**
+AI tools for quantity surveyors, cost engineers and consultants connect drawing measurement, bills of quantities and final account review. The WINDIA QS portfolio covers Quantity Takeoff, BOQ Generator workflows, Material Estimation, Cost Analysis, Variation Tracking and Quantity Audit. Each tool has its own scope.
 
-WINDIA QS builds professional AI workflows for global quantity surveyors, cost engineers and engineering consultants. The portfolio covers Quantity Takeoff from drawings, BOQ Generator workflows for bills of quantities, Material Estimation for key inputs, Cost Analysis for benchmarks and unit costs, Variation Tracking for changes and cost exposure, and Quantity Audit for payment and final account review. Its tools connect drawings, measurement, BOQ preparation and commercial review with source evidence.
+Planned releases cover bid levelling, contract risk, interim and final accounts, rate build-ups, estimate checks, cost benchmarking, operations, BOQ formatting and handover for construction, real estate, commercial and manufacturing teams. Cross-border plans include China–Thailand measurement comparisons and Chinese, English and Thai BOQs. Watch or star the WINDIA Skills repository on GitHub for updates.
 
-The WINDIA QS roadmap covers buildings, real estate, commercial and manufacturing projects. Planned tools cover bid levelling, contract risk, interim and final accounts, takeoff, BOQ formatting, rate build-ups, tender estimate checks, cost benchmarking and business operations. Planned cross-border workflows include China–Thailand measurement comparison and Chinese–English–Thai BOQs. Where adopted, project workflows can apply RICS NRM 2 measurement and agreed FIDIC variation and payment provisions. Watch or star the WINDIA Skills repository for updates.
-
-**Search keywords.** Metal Spot Price Evidence, Historical Metal Prices, Construction Material Price Benchmarking, Metal Price Verification, Aluminium Spot Price, Copper Spot Price, Zinc Spot Price, Materials Procurement, Commodity Price Register, Supplier Quote Comparison, Raw Material Cost Analysis, Bid Levelling, Material Price Escalation Evidence, Price Source Audit Trail, Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit.
+**Search terms.** Metal Spot Prices, Metal Price Verification, Historical Metal Prices, Aluminium Spot Price, Copper Spot Price, Material Price Evidence, Construction Procurement, Quantity Surveying, Cost Analysis, BOQ, Aluminum Price History, Zinc Spot Price, Price Escalation Evidence, Supplier Quote Comparison, Price Audit Trail, Quantity Takeoff, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit, Bid Levelling, RICS NRM 2, FIDIC.
 
 Contact esofanwentao@gmail.com.
+
+For the Full edition, search for Windia QS in the Agensi.io Skill Marketplace.
 
 This is the free Lite edition. For the complete version, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
