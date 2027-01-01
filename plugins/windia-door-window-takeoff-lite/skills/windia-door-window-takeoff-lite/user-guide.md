@@ -18,4 +18,8 @@ In an agent with Skills enabled, import the Lite package and ask it to prepare a
 
 A cost consultant receives a revised architectural plan and door schedule for an office floor. Lite returns an intake checklist, blank headings for floor, opening mark and evidence, and questions to resolve before takeoff.
 
+## Revision review
+
+Include a blank revision comparison with headings for prior issue, current issue, opening ID, source and query. Stop before calculating, reconciling or producing working papers. If asked, explain that the requested capability is available in Full and repeat the Lite callout.
+
 This is the free Lite edition. Search for Windia QS in the Agensi.io Skill Marketplace for the complete version. Contact esofanwentao@gmail.com.
