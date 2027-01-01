@@ -19,6 +19,10 @@ Reconcile door and window counts and areas floor by floor, with each difference 
 
 Apply the project measurement basis. When adopted, map windows, screens and lights to RICS NRM 2 work section 23 and doors, shutters and hatches to work section 24. Apply the contract form, edition, Particular Conditions and written instructions to changes where the signed contract adopts FIDIC. Record scope and evidence under the tender package and governing procurement rules.
 
+## Featured example
+
+Plan a review of a revised office window schedule. List the drawings to request, the floors to check and the questions to resolve before measuring.
+
 ## About WINDIA Skills
 
 **Turn engineering consultancy experience into reusable AI skills.**
@@ -27,7 +31,7 @@ Apply the project measurement basis. When adopted, map windows, screens and ligh
 
 **Our mission.** Standardise repeatable quantity surveying tasks and produce results that another professional can trace and recalculate.
 
-**Our vision.** Share proven engineering consultancy workflows across China, Southeast Asia and the wider project community.
+**Our vision.** Share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide.
 
 **Our values.** Professional rigour, traceable evidence, reusable deliverables and cross-border collaboration guide our work.
 
@@ -41,7 +45,7 @@ The WINDIA roadmap covers bid levelling, contract risk, interim and final accoun
 
 ## Search keywords
 
-Door and Window Takeoff, Door Quantity Takeoff, Window Quantity Takeoff, Door and Window Schedule Review, Door Schedule Takeoff, Window Schedule Takeoff, Architectural Quantity Takeoff, Door and Window BOQ, Opening Schedule Reconciliation, Door Set Measurement, Window Area Calculation, Opening Area Takeoff, Door and Window Quantity Audit, Floor-by-Floor Takeoff, Drawing Revision Quantity Comparison, Door Schedule Excel, Construction Estimating, Quantity Surveying, RICS NRM 2, FIDIC, Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit
+Door and Window Takeoff, Door and Window Schedule Comparison, Door Quantity Takeoff, Window Quantity Takeoff, Door and Window Schedule Review, Door Schedule Takeoff, Window Schedule Takeoff, Architectural Quantity Takeoff, Door and Window BOQ, Opening Schedule Reconciliation, Door Set Measurement, Window Area Calculation, Opening Area Takeoff, Door and Window Quantity Audit, Floor-by-Floor Takeoff, Drawing Revision Quantity Comparison, Door Schedule Excel, Construction Estimating, Quantity Surveying, RICS NRM 2, FIDIC, Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit
 
 Contact esofanwentao@gmail.com.
 
