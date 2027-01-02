@@ -1,6 +1,10 @@
-This is the free Lite edition. For full calculations, checks and deliverables, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
 # Rebar Price Adjustment Review Lite | WINDIA QS
+
+[Watch the 60-second bilingual example](https://www.youtube.com/watch?v=901XELf7Vhk) · [Get Full on Agensi.io](https://agensi.io/skills/rebar-price-adjustment-review-full-windia-qs)
+
+**Intake example.** The return names a steel grade but omits its delivery basis. Ask for the signed price schedule and delivery terms. Record the gap in the draft and leave the rate blank.
 
 Set up a rebar price review with a draft schedule and a checklist of missing contract inputs.
 
@@ -38,4 +42,4 @@ Watch or star paulfan-windia/windia-skills on GitHub for updates. Contact esofan
 ## Search terms
 Rebar Price Adjustment · Reinforcing Steel Cost Adjustment · Rebar Price Verification · Steel Price Escalation · Material Price Adjustment · Steel Price Fluctuations · Rebar Rate Comparison · Reinforcement Price Schedule · Steel Mill Price Review · Construction Cost Escalation · Interim Valuation · Contract Price Adjustment · FIDIC Price Adjustment · RICS NRM 2 · Quantity Surveying · Quantity Takeoff · BOQ · Cost Analysis · BOQ Generator · Material Estimation · Variation Tracking · Quantity Audit
 
-This is the free Lite edition. For full calculations, checks and deliverables, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
