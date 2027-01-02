@@ -4,7 +4,11 @@ This is the free Lite edition. For the complete version, search for Windia QS in
 
 <img src="../assets/cad-conversion-lite.png" width="320" alt="DWG and DXF batch conversion planning" />
 
-[Download ZIP](../downloads/windia-cad-conversion-lite-v1.0.0.zip) · [Download .skill](../downloads/windia-cad-conversion-lite-v1.0.0.skill) · [Lite on Agensi.io](https://agensi.io/skills/dwg-dxf-batch-conversion-lite-windia-qs) · [Full on Agensi.io](https://agensi.io/skills/dwg-dxf-batch-conversion-full-windia-qs)
+[Watch the 60-second bilingual demo](https://www.youtube.com/watch?v=knkFe1_IL-Q) · v1.1.0
+
+Two buildings can have the same drawing name. Lite separates the issues in a draft checklist. The demo also shows the local conversion and review features available in Full.
+
+[Download ZIP](../downloads/windia-cad-conversion-lite-v1.1.0.zip) · [Download .skill](../downloads/windia-cad-conversion-lite-v1.1.0.skill) · [Lite on Agensi.io](https://agensi.io/skills/dwg-dxf-batch-conversion-lite-windia-qs) · [Full on Agensi.io](https://agensi.io/skills/dwg-dxf-batch-conversion-full-windia-qs)
 
 ## About this skill
 
