@@ -42,8 +42,8 @@
 | [Metal Spot Price Evidence Full &#124; WINDIA QS](https://agensi.io/skills/metal-spot-price-evidence-full-windia-qs) | 1.1.0 | See Agensi.io | Agensi.io | Live | 2027-01-01 |
 | [Door & Window Takeoff and Review Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/door-window-takeoff-lite.md) | 1.1.0 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/door-window-takeoff-and-review-lite-windia-qs) | 2027-01-01 |
 | [Door & Window Takeoff and Review Full &#124; WINDIA QS](https://agensi.io/skills/door-window-takeoff-and-review-full-windia-qs) | 1.1.0 | See Agensi.io | Agensi.io | Live | 2027-01-01 |
-| [WINDIA QS Earthwork Cut and Fill Takeoff Tool (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/earthwork-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-earthwork-cut-and-fill-takeoff-tool-lite) | 2026-12-13 |
-| [WINDIA QS Earthwork Cut and Fill Takeoff Tool (Full)](https://agensi.io/skills/windia-qs-earthwork-cut-and-fill-takeoff-tool-full) | 1.0.0 | USD 19.99 one-time | Agensi.io | Live | 2026-12-13 |
+| [Earthwork Takeoff Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/earthwork-takeoff-lite.md) | 1.0.2 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/earthwork-takeoff-lite-windia-qs) | 2027-01-02 |
+| [Earthwork Takeoff Full &#124; WINDIA QS](https://agensi.io/skills/earthwork-takeoff-full-windia-qs) | 1.0.2 | See Agensi.io | Agensi.io | Live | 2027-01-02 |
 | [DWG & DXF Batch Conversion Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/cad-conversion-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/dwg-dxf-batch-conversion-lite-windia-qs) | 2026-12-15 |
 | [DWG & DXF Batch Conversion Full &#124; WINDIA QS](https://agensi.io/skills/dwg-dxf-batch-conversion-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-15 |
 | [Door & Window BOQ Pricing Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/door-window-boq-pricing-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/door-window-boq-pricing-lite-windia-qs) | 2026-12-15 |
@@ -123,8 +123,8 @@ Platform status and prices are recorded from the latest verified listing informa
 - **Metal Spot Price Evidence Full | WINDIA QS**: `Windia QS Metal Spot Price Evidence Full`
 - **Door & Window Takeoff and Review Lite | WINDIA QS**: `Door & Window Takeoff and Review Lite | WINDIA QS`
 - **Door & Window Takeoff and Review Full | WINDIA QS**: `Door & Window Takeoff and Review Full | WINDIA QS`
-- **WINDIA QS Earthwork Cut and Fill Takeoff Tool (Lite)**: `WINDIA QS Earthwork Cut and Fill Takeoff Tool (Lite)`
-- **WINDIA QS Earthwork Cut and Fill Takeoff Tool (Full)**: `WINDIA QS Earthwork Cut and Fill Takeoff Tool (Full)`
+- **Earthwork Takeoff Lite | WINDIA QS**: `Earthwork Takeoff Lite | WINDIA QS`
+- **Earthwork Takeoff Full | WINDIA QS**: `Earthwork Takeoff Full | WINDIA QS`
 - **DWG & DXF Batch Conversion Lite | WINDIA QS**: `DWG & DXF Batch Conversion Lite | WINDIA QS`
 - **DWG & DXF Batch Conversion Full | WINDIA QS**: `DWG & DXF Batch Conversion Full | WINDIA QS`
 - **Door & Window BOQ Pricing Lite | WINDIA QS**: `Door & Window BOQ Pricing Lite | WINDIA QS`
@@ -1196,15 +1196,21 @@ Door and Window Takeoff, Door and Window Schedule Comparison, Door Quantity Take
 
 Contact esofanwentao@gmail.com.
 
-### WINDIA QS Earthwork Cut and Fill Takeoff Tool (Lite)
+### Earthwork Takeoff Lite | WINDIA QS
+
+<img src="assets/earthwork-takeoff-lite.png" alt="Earthwork Takeoff by grid cell" width="320" />
 
 This is the free Lite edition. Search for Windia QS in the Agensi.io Skill Marketplace for the complete version. Contact esofanwentao@gmail.com.
 
-Scope a site grading or excavation takeoff. Get a survey intake checklist, blank grid review outline and a clear list of missing inputs.
+**WINDIA QS Toolkit · AI Tools for Quantity Surveyors**
 
-**Compare existing and proposed terrain to review cut, fill and net excavation, with every quantity traceable by grid cell.**
+**Plan a grid-based cut and fill review.** Lite helps you prepare the survey brief. Calculations and deliverables shown in the video require Full.
 
-**Positioning.** A grid-based review workflow that compares two terrain surfaces inside an agreed site boundary and keeps supporting evidence tied to the measured area.
+Plan a cut and fill takeoff with a survey checklist, blank grid schedule and missing-input list. For calculations, search Windia QS on Agensi.io.
+
+**Prepare the survey checklist, blank grid schedule and missing-input list for a cut and fill takeoff.**
+
+**Positioning.** A planning tool that documents the inputs and evidence needed for a grid-based terrain comparison.
 
 **Product line.** Quantity Takeoff and Review.
 
@@ -1216,9 +1222,9 @@ Scope a site grading or excavation takeoff. Get a survey intake checklist, blank
 
 **Inputs.** Reviewed existing and proposed or as-built survey points or triangulated surfaces, a closed scope boundary, the grid origin and spacing, the agreed units and datum, and the project measurement basis. Supply a verified DXF base for the overlay.
 
-**What to compare.** Compare the two terrain surfaces within the same agreed boundary, coordinate reference and vertical datum.
+**What to compare.** Review the two survey references for matching boundary, coordinate system and vertical datum.
 
-**What to judge.** Check cut, fill, net excavation, boundary coverage, gaps, duplicates and ambiguous survey evidence. Resolve material class, bulking or shrinkage, haul and overdig from project documents when applicable.
+**What to judge.** Identify missing survey references, conflicting revisions and open questions before quantities are measured. Resolve material class, bulking or shrinkage, haul and overdig from project documents when applicable.
 
 **How to use the result.** Support earthwork estimating, tender BOQ inputs and independent quantity review. The authorised project team approves quantities and contractual entitlement.
 
@@ -1228,7 +1234,7 @@ Where adopted, use RICS NRM 2 work section 5 to review excavation and filling de
 
 ## About WINDIA Skills
 
-**Turn engineering consultancy experience into reusable AI skills.**
+**Turn engineering consulting expertise into reusable AI assets.**
 
 **Our origin.** The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Yun connects to Yundi, the name behind Windia, and Feng echoes the Chinese word for wind. Wind and the brand suffix IA form WINDIA.
 
@@ -1246,19 +1252,29 @@ Where adopted, use RICS NRM 2 work section 5 to review excavation and filling de
 
 The WINDIA roadmap covers bid levelling, contract risk, interim and final accounts, quantity takeoff, rate build-ups, tender estimate checks, cost benchmarking and delivery standards. It includes China-Thailand measurement comparisons and Chinese-English-Thai BOQs. International workflows may use RICS NRM 2 and applicable FIDIC provisions where adopted. Watch or star the WINDIA Skills repository for updates.
 
-![Official WINDIA Skills product mark](https://geeduzbsatvodnlijqfs.supabase.co/storage/v1/object/public/product-media/3b67f44e-813e-4634-9dba-6757a535231d/8e5f3ed4-31e2-491a-81e6-9f21e014c905/logo-1797135111101-0.png)
+[Watch the bilingual demo](https://www.youtube.com/watch?v=uRgh4c4ldwg)
 
 ## Search keywords
 
-Earthwork Takeoff, Cut and Fill Calculation, Earthwork Volume Calculation, Site Grading Takeoff, Excavation Quantity Takeoff, Cut and Fill Grid, TIN Volume Calculation, Earthwork Quantity Review, Survey Surface Comparison, Earthwork Quantity Spreadsheet, Earthwork CAD Overlay, Site Preparation BOQ, Earthwork Estimate, Digital Terrain Model, Existing and Proposed Ground Levels, Earthwork Volume Report, Civil Sitework Estimating, Quantity Surveying, RICS NRM 2, FIDIC, Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit
+Earthwork Takeoff, Cut and Fill Calculation, Grid Method Earthworks, Site Grading Takeoff, Earthwork Volume Calculation, Excavation Quantity Takeoff, Cut and Fill Grid, TIN Volume Calculation, Earthwork Quantity Review, Survey Surface Comparison, Earthwork Quantity Spreadsheet, Earthwork CAD Overlay, Site Preparation BOQ, Earthwork Estimate, Digital Terrain Model, Existing and Proposed Ground Levels, Earthwork Volume Report, Civil Sitework Estimating, Quantity Surveying, RICS NRM 2, FIDIC, Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit
 
 Contact esofanwentao@gmail.com.
 
+## Featured use case
+
+A cost consultant receives existing and target level drawings for a warehouse site. Lite identifies the common datum, scope boundary and required survey records, then prepares a blank grid review and an evidence checklist.
+
 This is the free Lite edition. Search for Windia QS in the Agensi.io Skill Marketplace for the complete version. Contact esofanwentao@gmail.com.
 
-### WINDIA QS Earthwork Cut and Fill Takeoff Tool (Full)
+### Earthwork Takeoff Full | WINDIA QS
 
-Calculate site grading cut and fill from reviewed survey or TIN inputs. Generate traceable Excel quantities, a DXF overlay, an offline 3D view and a calculation record.
+<img src="assets/earthwork-takeoff-lite.png" alt="Earthwork Takeoff by grid cell" width="320" />
+
+**WINDIA QS Toolkit · AI Tools for Quantity Surveyors**
+
+**Check cut and fill by grid cell.** A balanced site can still involve significant excavation. Keep the gross quantities visible next to the net balance.
+
+Calculate cut and fill by grid cell from two terrain surfaces. Trace each volume in Excel, a DXF grid overlay and an offline 3D model.
 
 **Compare existing and proposed terrain to review cut, fill and net excavation, with every quantity traceable by grid cell.**
 
@@ -1286,7 +1302,7 @@ Where adopted, use RICS NRM 2 work section 5 to review excavation and filling de
 
 ## About WINDIA Skills
 
-**Turn engineering consultancy experience into reusable AI skills.**
+**Turn engineering consulting expertise into reusable AI assets.**
 
 **Our origin.** The name WINDIA derives from the name of its founder, Paul Fan Yunfeng. Yun connects to Yundi, the name behind Windia, and Feng echoes the Chinese word for wind. Wind and the brand suffix IA form WINDIA.
 
@@ -1304,13 +1320,17 @@ Where adopted, use RICS NRM 2 work section 5 to review excavation and filling de
 
 The WINDIA roadmap covers bid levelling, contract risk, interim and final accounts, quantity takeoff, rate build-ups, tender estimate checks, cost benchmarking and delivery standards. It includes China-Thailand measurement comparisons and Chinese-English-Thai BOQs. International workflows may use RICS NRM 2 and applicable FIDIC provisions where adopted. Watch or star the WINDIA Skills repository for updates.
 
-![Official WINDIA Skills product mark](https://geeduzbsatvodnlijqfs.supabase.co/storage/v1/object/public/product-media/3b67f44e-813e-4634-9dba-6757a535231d/8e5f3ed4-31e2-491a-81e6-9f21e014c905/logo-1797135111101-0.png)
+[Watch the bilingual demo](https://www.youtube.com/watch?v=uRgh4c4ldwg)
 
 ## Search keywords
 
-Earthwork Takeoff, Cut and Fill Calculation, Earthwork Volume Calculation, Site Grading Takeoff, Excavation Quantity Takeoff, Cut and Fill Grid, TIN Volume Calculation, Earthwork Quantity Review, Survey Surface Comparison, Earthwork Quantity Spreadsheet, Earthwork CAD Overlay, Site Preparation BOQ, Earthwork Estimate, Digital Terrain Model, Existing and Proposed Ground Levels, Earthwork Volume Report, Civil Sitework Estimating, Quantity Surveying, RICS NRM 2, FIDIC, Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit
+Earthwork Takeoff, Cut and Fill Calculation, Grid Method Earthworks, Site Grading Takeoff, Earthwork Volume Calculation, Excavation Quantity Takeoff, Cut and Fill Grid, TIN Volume Calculation, Earthwork Quantity Review, Survey Surface Comparison, Earthwork Quantity Spreadsheet, Earthwork CAD Overlay, Site Preparation BOQ, Earthwork Estimate, Digital Terrain Model, Existing and Proposed Ground Levels, Earthwork Volume Report, Civil Sitework Estimating, Quantity Surveying, RICS NRM 2, FIDIC, Quantity Takeoff, BOQ, Cost Analysis, BOQ Generator, Material Estimation, Variation Tracking, Quantity Audit
 
 Contact esofanwentao@gmail.com.
+
+## Featured use case
+
+A fictional 10 m by 10 m logistics pad contains both cut and fill. Full generates 125 m³ cut, 125 m³ fill and zero net cut across the four grid cells. The workbook traces each cell to its partition calculations and matching CAD labels.
 
 ### DWG & DXF Batch Conversion Lite | WINDIA QS
 
