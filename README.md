@@ -1149,9 +1149,13 @@ Watch or star the windia-skills repository on GitHub for updates. Contact esofan
 
 <img src="assets/cad-conversion-lite.png" alt="WINDIA CAD conversion planning" width="240" />
 
+[Watch the 60-second bilingual demo](https://www.youtube.com/watch?v=knkFe1_IL-Q) · v1.1.0
+
+Two buildings can have the same drawing name. Lite separates the issues in a draft checklist. The demo also shows the local conversion and review features available in Full.
+
 This is the free Lite edition. For the complete version, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
-[Lite guide](docs/cad-conversion-lite.md) · [Download ZIP](downloads/windia-cad-conversion-lite-v1.0.0.zip) · [Download .skill](downloads/windia-cad-conversion-lite-v1.0.0.skill) · [Lite on Agensi.io](https://agensi.io/skills/dwg-dxf-batch-conversion-lite-windia-qs) · [Full on Agensi.io](https://agensi.io/skills/dwg-dxf-batch-conversion-full-windia-qs)
+[Lite guide](docs/cad-conversion-lite.md) · [Download ZIP](downloads/windia-cad-conversion-lite-v1.1.0.zip) · [Download .skill](downloads/windia-cad-conversion-lite-v1.1.0.skill) · [Lite on Agensi.io](https://agensi.io/skills/dwg-dxf-batch-conversion-lite-windia-qs) · [Full on Agensi.io](https://agensi.io/skills/dwg-dxf-batch-conversion-full-windia-qs)
 
 ### About this skill
 
@@ -1309,8 +1313,8 @@ This is the free Lite edition. For Pro with the full rules, working papers, deta
 | [Door & Window Takeoff and Review Full &#124; WINDIA QS](https://agensi.io/skills/door-window-takeoff-and-review-full-windia-qs) | 1.1.0 | See Agensi.io | Agensi.io | Live | 2027-01-01 |
 | [Earthwork Takeoff Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/earthwork-takeoff-lite.md) | 1.0.2 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/earthwork-takeoff-lite-windia-qs) | 2027-01-02 |
 | [Earthwork Takeoff Full &#124; WINDIA QS](https://agensi.io/skills/earthwork-takeoff-full-windia-qs) | 1.0.2 | See Agensi.io | Agensi.io | Live | 2027-01-02 |
-| [DWG & DXF Batch Conversion Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/cad-conversion-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/dwg-dxf-batch-conversion-lite-windia-qs) | 2026-12-15 |
-| [DWG & DXF Batch Conversion Full &#124; WINDIA QS](https://agensi.io/skills/dwg-dxf-batch-conversion-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-15 |
+| [DWG & DXF Batch Conversion Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/cad-conversion-lite.md) | 1.1.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/dwg-dxf-batch-conversion-lite-windia-qs) | 2027-01-02 |
+| [DWG & DXF Batch Conversion Full &#124; WINDIA QS](https://agensi.io/skills/dwg-dxf-batch-conversion-full-windia-qs) | 1.1.0 | USD 9.99 one-time | Agensi.io | Live | 2027-01-02 |
 | [Door & Window BOQ Pricing Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/door-window-boq-pricing-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/door-window-boq-pricing-lite-windia-qs) | 2026-12-15 |
 | [Door & Window BOQ Pricing Full &#124; WINDIA QS](https://agensi.io/skills/door-window-boq-pricing-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-15 |
 | [Rebar Price Adjustment Review Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/rebar-price-review-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/rebar-price-adjustment-review-lite-windia-qs) | 2026-12-16 |

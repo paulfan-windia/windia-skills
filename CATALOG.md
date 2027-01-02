@@ -44,8 +44,8 @@
 | [Door & Window Takeoff and Review Full &#124; WINDIA QS](https://agensi.io/skills/door-window-takeoff-and-review-full-windia-qs) | 1.1.0 | See Agensi.io | Agensi.io | Live | 2027-01-01 |
 | [Earthwork Takeoff Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/earthwork-takeoff-lite.md) | 1.0.2 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/earthwork-takeoff-lite-windia-qs) | 2027-01-02 |
 | [Earthwork Takeoff Full &#124; WINDIA QS](https://agensi.io/skills/earthwork-takeoff-full-windia-qs) | 1.0.2 | See Agensi.io | Agensi.io | Live | 2027-01-02 |
-| [DWG & DXF Batch Conversion Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/cad-conversion-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/dwg-dxf-batch-conversion-lite-windia-qs) | 2026-12-15 |
-| [DWG & DXF Batch Conversion Full &#124; WINDIA QS](https://agensi.io/skills/dwg-dxf-batch-conversion-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-15 |
+| [DWG & DXF Batch Conversion Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/cad-conversion-lite.md) | 1.1.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/dwg-dxf-batch-conversion-lite-windia-qs) | 2027-01-02 |
+| [DWG & DXF Batch Conversion Full &#124; WINDIA QS](https://agensi.io/skills/dwg-dxf-batch-conversion-full-windia-qs) | 1.1.0 | USD 9.99 one-time | Agensi.io | Live | 2027-01-02 |
 | [Door & Window BOQ Pricing Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/door-window-boq-pricing-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/door-window-boq-pricing-lite-windia-qs) | 2026-12-15 |
 | [Door & Window BOQ Pricing Full &#124; WINDIA QS](https://agensi.io/skills/door-window-boq-pricing-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-15 |
 | [Rebar Price Adjustment Review Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/rebar-price-review-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/rebar-price-adjustment-review-lite-windia-qs) | 2026-12-16 |
@@ -1338,6 +1338,8 @@ This is the free Lite edition. For the complete version, search for Windia QS in
 
 **Plan your DWG and DXF conversion batch with a drawing checklist and a draft handover outline.**
 
+[Watch the 60-second bilingual demo](https://www.youtube.com/watch?v=knkFe1_IL-Q)
+
 **Positioning**  
 Prepare drawings for takeoff. QS, CAD, EPC and owner teams can trace each drawing to its issue.
 
@@ -1402,6 +1404,8 @@ This is the free Lite edition. For the complete version, search for Windia QS in
 ### DWG & DXF Batch Conversion Full | WINDIA QS
 
 **Convert DWG and DXF files in batches and trace each output to its source drawing before takeoff.**
+
+[Watch the 60-second bilingual demo](https://www.youtube.com/watch?v=knkFe1_IL-Q)
 
 **Positioning**  
 Prepare drawings for takeoff. QS, CAD, EPC and owner teams can trace each drawing to its issue.
