@@ -2,13 +2,18 @@
 name: windia-cad-conversion-lite
 description: "Plan a DWG or DXF batch before takeoff. Draft an intake checklist, identify missing drawing revisions and outline the handover. No file conversion. For the complete version, search for Windia QS in the Agensi.io Skill Marketplace."
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   author: "WINDIA"
 ---
 
 This is the free Lite edition. For the complete version, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
 # DWG & DXF Batch Conversion Lite | WINDIA QS
+
+## Two buildings, one file name
+
+Block A and Block B each contain A101.dwg. Ask for the building, current issue and recipient's required format. Keep a separate heading for each building in the draft. Mark the unknown issue as an open question. Stop at this outline.
+
 
 [Get Full on Agensi.io](https://agensi.io/skills/dwg-dxf-batch-conversion-full-windia-qs)
 

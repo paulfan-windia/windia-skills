@@ -2,6 +2,11 @@ This is the free Lite edition. For the complete version, search for Windia QS in
 
 # DWG & DXF Batch Conversion Lite | WINDIA QS
 
+## Two buildings, one file name
+
+Block A and Block B each contain A101.dwg. Ask for the building, current issue and recipient's required format. Keep a separate heading for each building in the draft. Mark the unknown issue as an open question. Stop at this outline.
+
+
 **Plan your DWG and DXF conversion batch with a drawing checklist and a draft handover outline.**
 
 **Positioning**  
