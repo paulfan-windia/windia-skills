@@ -2,6 +2,11 @@ This is the free Lite edition. For the full workflow, calculation sheets, in-dep
 
 # Door & Window BOQ Pricing Lite | WINDIA QS
 
+**WINDIA QS Toolkit  /  Lite 1.1.0**  
+AI Tools for Quantity Surveyors
+
+When two buildings both use W01, give each opening type its own unpriced row. Lite lists the missing details and prepares questions for the estimator.
+
 ## Get started
 
 In Claude Code, run the following commands in order.
@@ -23,6 +28,10 @@ For a compatible Skills importer, upload the ZIP or .skill file and enable the s
 ## What to supply
 
 Identify the package, building, issue and scope. Supply the schedule, matching plans, details, tender units, exclusions and quotation basis. Flag missing or superseded documents.
+
+## Intake example
+
+The east schedule labels W01 as a casement. The west schedule uses W01 for a fixed light. Ask for both detail references and the tender unit for each. Record separate headings with no measurements.
 
 ## Workflow
 

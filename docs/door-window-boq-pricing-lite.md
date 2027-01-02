@@ -4,7 +4,11 @@ This is the free Lite edition. For the full workflow, calculation sheets, in-dep
 
 <img src="../assets/door-window-boq-pricing-lite.png" alt="Window mark linked to a BOQ row" width="340" />
 
-[Download ZIP](../downloads/windia-door-window-boq-pricing-lite-1.0.0.zip) · [Download .skill](../downloads/windia-door-window-boq-pricing-lite-1.0.0.skill) · [Lite on Agensi.io](https://agensi.io/skills/door-window-boq-pricing-lite-windia-qs) · [Full on Agensi.io](https://agensi.io/skills/door-window-boq-pricing-full-windia-qs)
+[Watch the 60-second bilingual demo](https://www.youtube.com/watch?v=VVpvkNj3sYM) · v1.1.0
+
+Two buildings use the same window mark. Lite keeps their unpriced rows separate. The video shows how Full checks which bill lines change after a revised glazing quote.
+
+[Download ZIP](../downloads/windia-door-window-boq-pricing-lite-v1.1.0.zip) · [Download .skill](../downloads/windia-door-window-boq-pricing-lite-v1.1.0.skill) · [Lite on Agensi.io](https://agensi.io/skills/door-window-boq-pricing-lite-windia-qs) · [Full on Agensi.io](https://agensi.io/skills/door-window-boq-pricing-full-windia-qs)
 
 | Free Lite (GitHub) | Full (Agensi.io) |
 | --- | --- |

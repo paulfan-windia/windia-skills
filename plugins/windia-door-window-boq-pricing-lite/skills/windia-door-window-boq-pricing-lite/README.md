@@ -2,6 +2,11 @@ This is the free Lite edition. For the full workflow, calculation sheets, in-dep
 
 # Door & Window BOQ Pricing Lite | WINDIA QS
 
+**WINDIA QS Toolkit  /  Lite 1.1.0**  
+AI Tools for Quantity Surveyors
+
+When two buildings both use W01, give each opening type its own unpriced row. Lite lists the missing details and prepares questions for the estimator.
+
 ## About this skill
 
 **Organise door and window schedules into a draft BOQ outline and flag missing pricing inputs.**

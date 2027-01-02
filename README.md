@@ -1065,9 +1065,13 @@ This is the free Lite edition. For the full workflow, calculation sheets, in-dep
 
 <img src="assets/door-window-boq-pricing-lite.png" alt="Door and Window BOQ Pricing Lite" width="300" />
 
+[Watch the 60-second bilingual demo](https://www.youtube.com/watch?v=VVpvkNj3sYM) · v1.1.0
+
+Two buildings use the same window mark. Lite keeps their unpriced rows separate. The video shows how Full checks which bill lines change after a revised glazing quote.
+
 This is the free Lite edition. For the full workflow, calculation sheets, in-depth checks and project deliverables, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
-[View the Lite guide](docs/door-window-boq-pricing-lite.md) · [Download ZIP](downloads/windia-door-window-boq-pricing-lite-1.0.0.zip) · [Download .skill](downloads/windia-door-window-boq-pricing-lite-1.0.0.skill) · [Lite on Agensi.io](https://agensi.io/skills/door-window-boq-pricing-lite-windia-qs) · [Full on Agensi.io](https://agensi.io/skills/door-window-boq-pricing-full-windia-qs)
+[View the Lite guide](docs/door-window-boq-pricing-lite.md) · [Download ZIP](downloads/windia-door-window-boq-pricing-lite-v1.1.0.zip) · [Download .skill](downloads/windia-door-window-boq-pricing-lite-v1.1.0.skill) · [Lite on Agensi.io](https://agensi.io/skills/door-window-boq-pricing-lite-windia-qs) · [Full on Agensi.io](https://agensi.io/skills/door-window-boq-pricing-full-windia-qs)
 
 | Free Lite (GitHub) | Full (Agensi.io) |
 | --- | --- |
@@ -1311,8 +1315,8 @@ This is the free Lite edition. For Pro with the full rules, working papers, deta
 | [Earthwork Takeoff Full &#124; WINDIA QS](https://agensi.io/skills/earthwork-takeoff-full-windia-qs) | 1.0.2 | See Agensi.io | Agensi.io | Live | 2027-01-02 |
 | [DWG & DXF Batch Conversion Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/cad-conversion-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/dwg-dxf-batch-conversion-lite-windia-qs) | 2026-12-15 |
 | [DWG & DXF Batch Conversion Full &#124; WINDIA QS](https://agensi.io/skills/dwg-dxf-batch-conversion-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-15 |
-| [Door & Window BOQ Pricing Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/door-window-boq-pricing-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/door-window-boq-pricing-lite-windia-qs) | 2026-12-15 |
-| [Door & Window BOQ Pricing Full &#124; WINDIA QS](https://agensi.io/skills/door-window-boq-pricing-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-15 |
+| [Door & Window BOQ Pricing Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/door-window-boq-pricing-lite.md) | 1.1.0 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/door-window-boq-pricing-lite-windia-qs) | 2027-01-02 |
+| [Door & Window BOQ Pricing Full &#124; WINDIA QS](https://agensi.io/skills/door-window-boq-pricing-full-windia-qs) | 1.1.0 | USD 9.99 one-time | Agensi.io | Live | 2027-01-02 |
 | [Rebar Price Adjustment Review Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/rebar-price-review-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/rebar-price-adjustment-review-lite-windia-qs) | 2026-12-16 |
 | [Rebar Price Adjustment Review Full &#124; WINDIA QS](https://agensi.io/skills/rebar-price-adjustment-review-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-16 |
 | [Paving Stone Yield & Waste Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/paving-stone-yield-waste-lite.md) | 1.0.1 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/paving-stone-yield-waste-lite-windia-qs) | 2026-12-23 |
