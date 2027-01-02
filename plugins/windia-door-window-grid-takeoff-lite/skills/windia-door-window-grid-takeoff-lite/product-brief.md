@@ -1,5 +1,12 @@
 This is the free Lite edition. For the full workflow, calculation sheets, in-depth checks and project deliverables, search for Windia QS on the Agensi.io Skills Marketplace. Contact esofanwentao@gmail.com.
 
+
+## Drawing requests · 1.1.0
+
+Start with the drawing request in examples/outline.md. Ask for the current floor plans, matching schedule and any missing details. Keep separate headings for the main floor and mezzanine. Leave all measurement fields blank.
+
+[Watch the 60-second Full demonstration](https://youtu.be/btZ2qWRljxg)
+
 ## About this skill
 
 **Set up a door and window takeoff by floor, outline grid references and list missing drawings before measurement.**
