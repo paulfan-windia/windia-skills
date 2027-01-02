@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "WINDIA QS skills for quantity surveyors and tender teams",
-    "version": "1.27.2"
+    "version": "1.27.3"
   },
   "plugins": [
     {
@@ -262,7 +262,7 @@
       "name": "windia-lighting-supply-final-account-lite",
       "source": "./plugins/windia-lighting-supply-final-account-lite",
       "description": "Plan a traceable closeout of owner-furnished lighting with a document checklist, scope prompts and blank review headings.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "keywords": [
         "lighting-supply-contract-closeout",
         "lighting-supply-final-account",
@@ -424,7 +424,7 @@
     },
     {
       "name": "windia-door-window-grid-takeoff-lite",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Set up a door and window takeoff by floor, outline grid references and list missing drawings before measurement.",
       "keywords": [
         "door-takeoff",
