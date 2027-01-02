@@ -52,8 +52,8 @@
 | [Rebar Price Adjustment Review Full &#124; WINDIA QS](https://agensi.io/skills/rebar-price-adjustment-review-full-windia-qs) | 1.1.0 | USD 9.99 one-time | Agensi.io | Live | 2027-01-02 |
 | [Paving Stone Yield & Waste Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/paving-stone-yield-waste-lite.md) | 1.0.1 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/paving-stone-yield-waste-lite-windia-qs) | 2026-12-23 |
 | [Paving Stone Yield & Waste Full &#124; WINDIA QS](https://agensi.io/skills/paving-stone-yield-waste-full-windia-qs) | 1.0.0 | See Agensi.io | Agensi.io | Live | 2026-12-23 |
-| [Door & Window Takeoff + Grid Checks Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/door-window-grid-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/door-window-takeoff-grid-checks-lite-windia-qs) | 2026-12-16 |
-| [Door & Window Takeoff + Grid Checks Full &#124; WINDIA QS](https://agensi.io/skills/door-window-takeoff-grid-checks-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-16 |
+| [Door & Window Takeoff + Grid Checks Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/door-window-grid-takeoff-lite.md) | 1.1.0 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/door-window-takeoff-grid-checks-lite-windia-qs) | 2027-01-02 |
+| [Door & Window Takeoff + Grid Checks Full &#124; WINDIA QS](https://agensi.io/skills/door-window-takeoff-grid-checks-full-windia-qs) | 1.1.0 | USD 9.99 one-time | Agensi.io | Live | 2027-01-02 |
 | [Site Variation Review Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/site-variation-review-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/site-variation-review-lite-windia-qs) | 2026-12-18 |
 | [Site Variation Review Full &#124; WINDIA QS](https://agensi.io/skills/site-variation-review-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-18 |
 | [Stair Railing Takeoff Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/stair-railing-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/stair-railing-takeoff-lite-windia-qs) | 2026-12-19 |
@@ -1742,6 +1742,8 @@ Paving Stone Waste Calculator, Stone Slab Yield Calculator, Paving Slab Wastage,
 
 ### Door & Window Takeoff + Grid Checks Lite | WINDIA QS
 
+[Watch the bilingual 60-second demo](https://youtu.be/btZ2qWRljxg)
+
 This is the free Lite edition. For the full workflow, calculation sheets, in-depth checks and project deliverables, search for Windia QS on the Agensi.io Skills Marketplace. Contact esofanwentao@gmail.com.
 
 
@@ -1790,6 +1792,8 @@ Door and Window Takeoff, Door Schedule Takeoff, Window Schedule Takeoff, Door an
 This is the free Lite edition. For the full workflow, calculation sheets, in-depth checks and project deliverables, search for Windia QS on the Agensi.io Skills Marketplace. Contact esofanwentao@gmail.com.
 
 ### Door & Window Takeoff + Grid Checks Full | WINDIA QS
+
+[Watch the bilingual 60-second demo](https://youtu.be/btZ2qWRljxg)
 
 **Count doors and windows by floor, locate each opening on the grid and reconcile areas with the schedule in Excel.**
 
