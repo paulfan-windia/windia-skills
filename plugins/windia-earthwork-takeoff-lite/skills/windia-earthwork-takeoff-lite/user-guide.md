@@ -1,6 +1,6 @@
 This is the free Lite edition. Search for Windia QS in the Agensi.io Skill Marketplace for the complete version. Contact esofanwentao@gmail.com.
 
-# WINDIA QS Earthwork Cut and Fill Takeoff Tool (Lite) user guide
+# Earthwork Takeoff Lite | WINDIA QS user guide
 
 ## Start here
 
@@ -17,9 +17,9 @@ Use the Claude Code marketplace commands below or import the Lite ZIP where Skil
 1. Confirm the intended use, the valid input revisions and the site boundary.
 2. Check that horizontal coordinates, vertical datum and units agree.
 3. Record the measurement basis and who owns each unresolved decision.
-4. A draft scoping checklist, blank grid headings, an evidence outline and clarification questions. Review source references before release.
+4. Prepare a draft scoping checklist, blank grid headings, an evidence outline and clarification questions. Review source references before release.
 
-**Invocation.** Use the WINDIA QS Earthwork Cut and Fill Takeoff Tool (Lite) to review the existing and target terrain inside the agreed boundary. Work from the agreed project measurement basis and record the evidence and open questions.
+**Invocation.** Use WINDIA QS Earthwork Takeoff Lite to list the survey references for existing and target terrain inside the agreed boundary. Work from the agreed project measurement basis and record the evidence and open questions.
 
 Lite supports intake, workflow planning and a blank example. The commercial Full edition adds computation, checks, cases and complete deliverables.
 
