@@ -1,6 +1,10 @@
-This is the free Lite edition. For full calculations, checks and deliverables, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
 # Rebar Price Adjustment Review Lite | WINDIA QS
+
+[Watch the 60-second bilingual example](https://www.youtube.com/watch?v=901XELf7Vhk) · [Get Full on Agensi.io](https://agensi.io/skills/rebar-price-adjustment-review-full-windia-qs)
+
+**Intake example.** The return names a steel grade but omits its delivery basis. Ask for the signed price schedule and delivery terms. Record the gap in the draft and leave the rate blank.
 
 Set up a rebar price review with a draft schedule and a checklist of missing contract inputs.
 
@@ -10,7 +14,7 @@ Set up a rebar price review with a draft schedule and a checklist of missing con
 | Blank outline | Executable workbook generator and three cases |
 | MIT License | Commercial purchase terms |
 
-From the Claude Code prompt, use the marketplace commands below once the plugin is listed.
+From the Claude Code prompt, use the marketplace commands below.
 
 ```text
 /plugin marketplace add paulfan-windia/windia-skills
@@ -59,4 +63,4 @@ Rebar Price Adjustment · Reinforcing Steel Cost Adjustment · Rebar Price Verif
 
 [Full on Agensi.io](https://agensi.io/skills/rebar-price-adjustment-review-full-windia-qs)
 
-This is the free Lite edition. For full calculations, checks and deliverables, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.

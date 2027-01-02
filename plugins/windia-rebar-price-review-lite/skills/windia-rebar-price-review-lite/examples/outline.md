@@ -1,4 +1,4 @@
-This is the free Lite edition. For full calculations, checks and deliverables, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
 # Example template | Draft
 
@@ -7,6 +7,8 @@ Contract and revision
 Pricing source and market  
 Product groups and scope  
 Return received  
+Evidence requested  
+Reviewer and follow-up date  
 Missing information  
 Questions for the reviewer  
 
@@ -14,4 +16,4 @@ Questions for the reviewer
 |---|---|---|
 | [Product] | [Publication] | [Question] |
 
-This is the free Lite edition. For full calculations, checks and deliverables, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
+This is the free Lite edition. For the Full edition, search for Windia QS on the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.

@@ -2,9 +2,11 @@ This is the free Lite edition. For full calculations, checks and deliverables, s
 
 # Rebar Price Adjustment Review Lite | WINDIA QS
 
+[Watch the 60-second bilingual demo](https://www.youtube.com/watch?v=901XELf7Vhk)
+
 <img src="../assets/rebar-price-review-lite.png" width="300" alt="Rebar and price evidence" />
 
-[Download ZIP](../downloads/windia-rebar-price-review-lite-1.0.0.zip) · [Download .skill](../downloads/windia-rebar-price-review-lite-1.0.0.skill) · [Lite on Agensi.io](https://agensi.io/skills/rebar-price-adjustment-review-lite-windia-qs) · [Full on Agensi.io](https://agensi.io/skills/rebar-price-adjustment-review-full-windia-qs)
+[Download ZIP](../downloads/windia-rebar-price-review-lite-1.1.0.zip) · [Download .skill](../downloads/windia-rebar-price-review-lite-1.1.0.skill) · [Lite on Agensi.io](https://agensi.io/skills/rebar-price-adjustment-review-lite-windia-qs) · [Full on Agensi.io](https://agensi.io/skills/rebar-price-adjustment-review-full-windia-qs)
 
 Set up a rebar price review with a draft schedule and a checklist of missing contract inputs.
 
@@ -14,7 +16,7 @@ Set up a rebar price review with a draft schedule and a checklist of missing con
 | Blank outline | Executable workbook generator and three cases |
 | MIT License | Commercial purchase terms |
 
-From the Claude Code prompt, use the marketplace commands below once the plugin is listed.
+From the Claude Code prompt, use the marketplace commands below.
 
 ```text
 /plugin marketplace add paulfan-windia/windia-skills

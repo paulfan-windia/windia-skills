@@ -836,9 +836,11 @@ This is the free Lite edition. For full calculations, checks and deliverables, s
 
 ## Rebar Price Adjustment Review Lite | WINDIA QS
 
+[Watch the 60-second bilingual demo](https://www.youtube.com/watch?v=901XELf7Vhk)
+
 <img src="assets/rebar-price-review-lite.png" width="300" alt="Rebar and price evidence" />
 
-[Lite guide](docs/rebar-price-review-lite.md) · [Download ZIP](downloads/windia-rebar-price-review-lite-1.0.0.zip) · [Download .skill](downloads/windia-rebar-price-review-lite-1.0.0.skill) · [Lite on Agensi.io](https://agensi.io/skills/rebar-price-adjustment-review-lite-windia-qs) · [Full on Agensi.io](https://agensi.io/skills/rebar-price-adjustment-review-full-windia-qs)
+[Lite guide](docs/rebar-price-review-lite.md) · [Download ZIP](downloads/windia-rebar-price-review-lite-1.1.0.zip) · [Download .skill](downloads/windia-rebar-price-review-lite-1.1.0.skill) · [Lite on Agensi.io](https://agensi.io/skills/rebar-price-adjustment-review-lite-windia-qs) · [Full on Agensi.io](https://agensi.io/skills/rebar-price-adjustment-review-full-windia-qs)
 
 Set up a rebar price review with a draft schedule and a checklist of missing contract inputs.
 
@@ -848,7 +850,7 @@ Set up a rebar price review with a draft schedule and a checklist of missing con
 | Blank outline | Executable workbook generator and three cases |
 | MIT License | Commercial purchase terms |
 
-From the Claude Code prompt, use the marketplace commands below once the plugin is listed.
+From the Claude Code prompt, use the marketplace commands below.
 
 ```text
 /plugin marketplace add paulfan-windia/windia-skills
@@ -1317,8 +1319,8 @@ This is the free Lite edition. For Pro with the full rules, working papers, deta
 | [DWG & DXF Batch Conversion Full &#124; WINDIA QS](https://agensi.io/skills/dwg-dxf-batch-conversion-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-15 |
 | [Door & Window BOQ Pricing Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/door-window-boq-pricing-lite.md) | 1.1.0 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/door-window-boq-pricing-lite-windia-qs) | 2027-01-02 |
 | [Door & Window BOQ Pricing Full &#124; WINDIA QS](https://agensi.io/skills/door-window-boq-pricing-full-windia-qs) | 1.1.0 | USD 9.99 one-time | Agensi.io | Live | 2027-01-02 |
-| [Rebar Price Adjustment Review Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/rebar-price-review-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/rebar-price-adjustment-review-lite-windia-qs) | 2026-12-16 |
-| [Rebar Price Adjustment Review Full &#124; WINDIA QS](https://agensi.io/skills/rebar-price-adjustment-review-full-windia-qs) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-16 |
+| [Rebar Price Adjustment Review Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/rebar-price-review-lite.md) | 1.1.0 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/rebar-price-adjustment-review-lite-windia-qs) | 2027-01-02 |
+| [Rebar Price Adjustment Review Full &#124; WINDIA QS](https://agensi.io/skills/rebar-price-adjustment-review-full-windia-qs) | 1.1.0 | USD 9.99 one-time | Agensi.io | Live | 2027-01-02 |
 | [Paving Stone Yield & Waste Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/paving-stone-yield-waste-lite.md) | 1.0.1 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/paving-stone-yield-waste-lite-windia-qs) | 2026-12-23 |
 | [Paving Stone Yield & Waste Full &#124; WINDIA QS](https://agensi.io/skills/paving-stone-yield-waste-full-windia-qs) | 1.0.0 | See Agensi.io | Agensi.io | Live | 2026-12-23 |
 | [Door & Window Takeoff + Grid Checks Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/door-window-grid-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Live on GitHub / [Agensi: Live](https://agensi.io/skills/door-window-takeoff-grid-checks-lite-windia-qs) | 2026-12-16 |
