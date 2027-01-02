@@ -32,6 +32,13 @@ A scope note, drawing checklist, blank floor and opening headings and questions 
 
 Reserve a source column for the plan and schedule. Request missing references. Use examples/outline.md for the blank layout. Full provides the measured register and cross-checks.
 
+
+## Drawing requests · 1.1.0
+
+Start with the drawing request in examples/outline.md. Ask for the current floor plans, matching schedule and any missing details. Keep separate headings for the main floor and mezzanine. Leave all measurement fields blank.
+
+[Watch the 60-second Full demonstration](https://youtu.be/btZ2qWRljxg)
+
 ## Try it
 
 Set up a takeoff outline for a warehouse and its mezzanine. List missing drawings and give me blank schedule headings.
