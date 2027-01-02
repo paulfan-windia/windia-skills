@@ -1,7 +1,7 @@
 {
   "name": "windia-earthwork-takeoff-lite",
-  "version": "1.0.0",
-  "description": "Scope a site grading or excavation takeoff. Get a survey intake checklist, blank grid review outline and a clear list of missing inputs.",
+  "version": "1.0.2",
+  "description": "Plan a cut and fill takeoff with a survey checklist, blank grid schedule and missing-input list. For calculations, search Windia QS on Agensi.io.",
   "author": {
     "name": "WINDIA Skills",
     "email": "esofanwentao@gmail.com"
@@ -9,12 +9,12 @@
   "keywords": [
     "Earthwork Takeoff",
     "Cut and Fill Calculation",
-    "Earthwork Volume Calculation",
+    "Grid Method Earthworks",
     "Site Grading Takeoff",
+    "Earthwork Volume Calculation",
     "Excavation Quantity Takeoff",
     "Cut and Fill Grid",
-    "TIN Volume Calculation",
-    "Earthwork Quantity Review"
+    "TIN Volume Calculation"
   ],
   "license": "MIT"
 }
