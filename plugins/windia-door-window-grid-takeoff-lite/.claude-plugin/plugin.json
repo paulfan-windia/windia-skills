@@ -1,6 +1,6 @@
 {
   "name": "windia-door-window-grid-takeoff-lite",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Set up a door and window takeoff by floor, outline grid references and list missing drawings before measurement.",
   "keywords": [
     "door-takeoff",
