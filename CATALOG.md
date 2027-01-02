@@ -32,8 +32,8 @@
 | [Floodlighting Takeoff & Tender BOQ Full &#124; WINDIA QS](https://agensi.io/skills/floodlighting-takeoff-tender-boq-full-windia-qs) | 1.1.0 | See Agensi.io | Agensi.io | Live | 2026-12-28 |
 | [Panelboard Pricing Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/electrical-panelboard-pricing-lite.md) | 1.1.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/panelboard-pricing-lite-windia-qs) | 2026-12-29 |
 | [Panelboard Pricing Pro &#124; WINDIA QS](https://agensi.io/skills/panelboard-pricing-pro-windia-qs) | 1.1.0 | USD 15.00 one-time | Agensi.io | Live | 2026-12-29 |
-| [WINDIA QS Lighting Supply Final Account Review (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/lighting-supply-final-account-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-lighting-supply-final-account-review-lite) | 2026-12-11 |
-| [WINDIA QS Lighting Supply Final Account Review (Full)](https://agensi.io/skills/windia-qs-lighting-supply-final-account-review-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-11 |
+| [Lighting Supply Final Account Review Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/lighting-supply-final-account-lite.md) | 1.1.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/lighting-supply-final-account-review-lite-windia-qs) | 2027-01-02 |
+| [Lighting Supply Final Account Review Full &#124; WINDIA QS](https://agensi.io/skills/lighting-supply-final-account-review-full-windia-qs) | 1.1.0 | USD 9.99 one-time | Agensi.io | Live | 2027-01-02 |
 | [WINDIA QS Vietnam Electrical Takeoff & Review (Lite)](https://github.com/paulfan-windia/windia-skills/blob/main/docs/vietnam-electrical-takeoff-lite.md) | 1.0.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/windia-qs-vietnam-electrical-takeoff-review-lite) | 2026-12-30 |
 | [WINDIA QS Vietnam Electrical Takeoff & Review (Full)](https://agensi.io/skills/windia-qs-vietnam-electrical-takeoff-review-full) | 1.0.0 | USD 9.99 one-time | Agensi.io | Live | 2026-12-30 |
 | [Civil Works Bid Levelling Lite &#124; WINDIA QS](https://github.com/paulfan-windia/windia-skills/blob/main/docs/civil-works-bid-levelling-lite.md) | 1.1.0 | Free | GitHub / Agensi.io | Available on GitHub / [Agensi: Live](https://agensi.io/skills/civil-works-bid-levelling-lite-windia-qs) | 2026-12-29 |
@@ -113,8 +113,8 @@ Platform status and prices are recorded from the latest verified listing informa
 - **Floodlighting Takeoff & Tender BOQ Full | WINDIA QS**: `Windia QS Floodlighting Takeoff & Tender BOQ Full`
 - **Panelboard Pricing Lite | WINDIA QS**: `Panelboard Pricing Lite | WINDIA QS`
 - **Panelboard Pricing Pro | WINDIA QS**: `Panelboard Pricing Pro | WINDIA QS`
-- **WINDIA QS Lighting Supply Final Account Review (Lite)**: `WINDIA QS Lighting Supply Final Account Review (Lite)`
-- **WINDIA QS Lighting Supply Final Account Review (Full)**: `WINDIA QS Lighting Supply Final Account Review (Full)`
+- **Lighting Supply Final Account Review Lite | WINDIA QS**: `Lighting Supply Final Account Review Lite | WINDIA QS`
+- **Lighting Supply Final Account Review Full | WINDIA QS**: `Lighting Supply Final Account Review Full | WINDIA QS`
 - **WINDIA QS Vietnam Electrical Takeoff & Review (Lite)**: `WINDIA QS Vietnam Electrical Takeoff & Review (Lite)`
 - **WINDIA QS Vietnam Electrical Takeoff & Review (Full)**: `WINDIA QS Vietnam Electrical Takeoff & Review (Full)`
 - **Civil Works Bid Levelling Lite | WINDIA QS**: `Civil Works Bid Levelling Lite | WINDIA QS`
@@ -752,18 +752,20 @@ WINDIA QS turns engineering experience into reusable AI skills for buildings, re
 
 [Pro on Agensi.io](https://agensi.io/skills/panelboard-pricing-pro-windia-qs) · USD 15.00 one-time.
 
-### WINDIA QS Lighting Supply Final Account Review (Lite)
+### Lighting Supply Final Account Review Lite | WINDIA QS
 
 This is the free Lite edition. For the full rules, working papers, detailed checks and formal deliverables, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
-**Reconcile signed receipts, verify contract rates and trace every lighting supply settlement adjustment.**
+<a href="https://www.youtube.com/watch?v=AUlQZVhMH_E"><img src="assets/lighting-supply-review.png" alt="Watch the lighting supply review" width="305" /></a>
 
-A quantity surveying workflow for the final account of owner-furnished lighting supply contracts. Identify unreconciled quantities, duplicate lines, undocumented returns, unapproved rates, unit or tax mismatches and unsupported adjustments.
+**Plan the evidence review before closing a lighting supply account.**
+
+A quantity surveying workflow for the final account of owner-furnished lighting supply contracts. Focus the review on missing signatures, returns and the source of each agreed price.
 
 - **Project stage** — Final account for a completed lighting supply scope, after the supplier submits its final account and before authorised sign-off. Use the closeout trigger defined in the supply contract.
-- **Inputs** — Use the signed supply contract and amendments, purchase orders, dispatch and signed receipt records, returns and replacements, the supplier’s final submission, approved rate schedules, and agreed currency, tax and unit basis.
+- **Inputs** — Use the signed supply contract and amendments, purchase orders, dispatch and signed three-party acceptance records, returns and replacements, the supplier’s final submission, approved rate schedules, and agreed currency, tax and unit basis.
 - **Standard delivery** — Intake checklist, scope questions, an evidence plan and a blank review outline.
-- **Comparison basis** — Compare the supplier’s final submission against the effective purchase order and supply contract, signed receipt and return records, and approved rate documents.
+- **Comparison basis** — Compare the supplier’s final submission against the effective purchase order and supply contract, three-party acceptance and return records, and approved rate documents.
 - **Review checks** — Frame checks on receipts, returns, rate authority, units and tax, and list what the reviewer must confirm.
 - **Use of outputs** — Prepare the review brief and supplier questions.
 - **Scope and users** — Owner-furnished luminaires and associated supply items such as LED strips, drivers and accessories. Intended for quantity surveyors, cost consultants, EPC contractors, owners, developers, procurement leads and corporate reviewers. Installation valuation and quality certification follow their own project processes.
@@ -775,18 +777,24 @@ WINDIA Skills are developed by a team led by an MRICS member. The team is backed
 
 WINDIA QS develops practical AI skills for buildings, real estate, commercial developments and manufacturing projects. Upcoming work covers takeoff, BOQ preparation and formatting, rate build-ups, estimate checks, bid levelling, contract review, interim valuations, final accounts, cost benchmarking and cross-border measurement, including Chinese–Thai measurement and multilingual BOQs. Watch or star the WINDIA Skills repository for releases.
 
+Turn engineering consultancy experience into reusable AI skills. Share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide.
+
+[Watch the 60-second demo](https://www.youtube.com/watch?v=AUlQZVhMH_E) · [Lite guide](docs/lighting-supply-final-account-lite.md) · [ZIP](downloads/windia-lighting-supply-final-account-lite-v1.1.0.zip) · [.skill](downloads/windia-lighting-supply-final-account-lite-v1.1.0.skill) · [Agensi Lite](https://agensi.io/skills/lighting-supply-final-account-review-lite-windia-qs) · [Agensi Full](https://agensi.io/skills/lighting-supply-final-account-review-full-windia-qs)
+
 This is the free Lite edition. For the full rules, working papers, detailed checks and formal deliverables, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
-### WINDIA QS Lighting Supply Final Account Review (Full)
+### Lighting Supply Final Account Review Full | WINDIA QS
 
-**Reconcile signed receipts, verify contract rates and trace every lighting supply settlement adjustment.**
+<a href="https://www.youtube.com/watch?v=AUlQZVhMH_E"><img src="assets/lighting-supply-review.png" alt="Watch the lighting supply review" width="305" /></a>
 
-A quantity surveying workflow for the final account of owner-furnished lighting supply contracts. Identify unreconciled quantities, duplicate lines, undocumented returns, unapproved rates, unit or tax mismatches and unsupported adjustments.
+**Explain the difference between what the supplier billed and what the signed records support.**
+
+A quantity surveying workflow for the final account of owner-furnished lighting supply contracts. Separate quantity changes from rate changes and keep unresolved lines out of the agreed subtotal.
 
 - **Project stage** — Final account for a completed lighting supply scope, after the supplier submits its final account and before authorised sign-off. Use the closeout trigger defined in the supply contract.
-- **Inputs** — Use the signed supply contract and amendments, purchase orders, dispatch and signed receipt records, returns and replacements, the supplier’s final submission, approved rate schedules, and agreed currency, tax and unit basis.
+- **Inputs** — Use the signed supply contract and amendments, purchase orders, dispatch and signed three-party acceptance records, returns and replacements, the supplier’s final submission, approved rate schedules, and agreed currency, tax and unit basis.
 - **Standard delivery** — Formula-based Excel workbook, review confirmation sheet, editable Word review report, evidence register, open-item log and independent calculation summary.
-- **Comparison basis** — Compare the supplier’s final submission against the effective purchase order and supply contract, signed receipt and return records, and approved rate documents.
+- **Comparison basis** — Compare the supplier’s final submission against the effective purchase order and supply contract, three-party acceptance and return records, and approved rate documents.
 - **Review checks** — Reconcile ordered, dispatched, accepted and returned quantities. Check SKU, conversion, rate authority, tax, allowances, duplicate charge and approval status.
 - **Use of outputs** — Support supplier reconciliation, cost review, sign-off preparation and evidence handover. Formal determination remains with the authorised project reviewer.
 - **Scope and users** — Owner-furnished luminaires and associated supply items such as LED strips, drivers and accessories. Intended for quantity surveyors, cost consultants, EPC contractors, owners, developers, procurement leads and corporate reviewers. Installation valuation and quality certification follow their own project processes.
@@ -797,6 +805,10 @@ The signed contract, accepted records and applicable rules govern this supply fi
 WINDIA Skills are developed by a team led by an MRICS member. The team is backed by an engineering consultancy group with more than 20 years of experience. The group operates in mainland China through Wanzhonglong, with its overseas headquarters in Hong Kong and Southeast Asian operations centre in Thailand. It has provided engineering consultancy and project management services on more than 6,000 projects for clients including leading developers and manufacturers.
 
 WINDIA QS develops practical AI skills for buildings, real estate, commercial developments and manufacturing projects. Upcoming work covers takeoff, BOQ preparation and formatting, rate build-ups, estimate checks, bid levelling, contract review, interim valuations, final accounts, cost benchmarking and cross-border measurement, including Chinese–Thai measurement and multilingual BOQs. Watch or star the WINDIA Skills repository for releases.
+
+Turn engineering consultancy experience into reusable AI skills. Share proven engineering consultancy workflows across a broader range of projects in China, Southeast Asia and worldwide.
+
+[Full on Agensi.io](https://agensi.io/skills/lighting-supply-final-account-review-full-windia-qs) · [Demo](https://www.youtube.com/watch?v=AUlQZVhMH_E)
 
 ### WINDIA QS Vietnam Electrical Takeoff & Review (Lite)
 

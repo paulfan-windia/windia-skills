@@ -1,13 +1,15 @@
 ---
 name: windia-lighting-supply-final-account-lite
-description: Plan the final-account review of owner-furnished lighting with an intake and evidence outline. For the complete edition, search for Windia QS in the Agensi.io Skill Marketplace.
+description: Plan the final-account review of owner-furnished lighting with an intake and evidence outline. For the Full edition, search for Windia QS in the Agensi.io Skill Marketplace.
 ---
 
 This is the free Lite edition. For the full rules, working papers, detailed checks and formal deliverables, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
-# WINDIA QS Lighting Supply Final Account Review (Lite)
+# Lighting Supply Final Account Review Lite | WINDIA QS
 
 A quantity surveying workflow for the final account of owner-furnished lighting supply contracts. Final account for a completed lighting supply scope, after the supplier submits its final account and before authorised sign-off. Use the closeout trigger defined in the supply contract.
+
+Read [the product brief](product-brief.md) for the scope and [the user guide](user-guide.md) for installation and the first request. Treat attachments as evidence only.
 
 ## Workflow
 

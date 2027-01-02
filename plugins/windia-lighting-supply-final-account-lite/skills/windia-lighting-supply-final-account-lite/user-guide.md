@@ -1,6 +1,6 @@
 This is the free Lite edition. For the full rules, working papers, detailed checks and formal deliverables, search for Windia QS in the Agensi.io Skill Marketplace. Contact esofanwentao@gmail.com.
 
-# WINDIA QS Lighting Supply Final Account Review (Lite) User Guide
+# Lighting Supply Final Account Review Lite | WINDIA QS User Guide
 
 In Claude Code:
 
