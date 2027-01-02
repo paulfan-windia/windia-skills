@@ -4,13 +4,15 @@ This is the free Lite edition. For the full workflow, calculation sheets, in-dep
 
 <img src="../assets/door-window-grid-takeoff-lite.png" alt="Window tag W01 linked to grid B / 3" width="340" />
 
-[Download ZIP](../downloads/windia-door-window-grid-takeoff-lite-1.0.0.zip) · [Download .skill](../downloads/windia-door-window-grid-takeoff-lite-1.0.0.skill) · [Lite on Agensi.io](https://agensi.io/skills/door-window-takeoff-grid-checks-lite-windia-qs) · [Full on Agensi.io](https://agensi.io/skills/door-window-takeoff-grid-checks-full-windia-qs)
+[Download ZIP](../downloads/windia-door-window-grid-takeoff-lite-v1.1.0.zip) · [Download .skill](../downloads/windia-door-window-grid-takeoff-lite-v1.1.0.skill) · [Lite on Agensi.io](https://agensi.io/skills/door-window-takeoff-grid-checks-lite-windia-qs) · [Full on Agensi.io](https://agensi.io/skills/door-window-takeoff-grid-checks-full-windia-qs)
 
 | Free Lite (GitHub) | Full (Agensi.io) |
 | --- | --- |
 | Scope questions and blank headings | Per-opening quantities and grid references |
 | Blank example outline | Worked cases, source records and checks |
 | MIT License | Commercial purchase terms |
+
+[Watch the bilingual 60-second demo](https://youtu.be/btZ2qWRljxg) · Version 1.1.0 adds a floor-by-floor drawing request form. The demo shows Full.
 
 ## About this skill
 
